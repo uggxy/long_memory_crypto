@@ -1,4 +1,4 @@
-"""Write results/manifest.json: SHA256 of every raw data file (and of each intraday symbol directory as a whole), Python/package versions,
+"""Write results/manifest.json: SHA256 of every raw data file and of every saved result file (all non-.md files under results/, excluding prev_guard_v1) (and of each intraday symbol directory as a whole), Python/package versions,
 the key config values, and the list of result folders with their spec_log command lines. Run after the pipeline; keep with the paper."""
 import hashlib, json, platform, sys, datetime as dt
 from pathlib import Path
@@ -20,7 +20,11 @@ for d in sorted((raw / "intraday").glob("*USDT")):
 import importlib.metadata as md
 pk = {x: md.version(x) for x in ("numpy", "pandas", "scipy", "arch", "statsmodels", "scikit-learn", "joblib") if x}
 cfg = {k: getattr(config, k) for k in ("WINDOW", "REFIT_EVERY", "ALPHAS", "TAILS", "EWMA_LAMBDA", "SIGMA_FLOOR_MULT", "SIGMA_CAP_MULT", "STATIONARITY_TOL", "EGARCH_ALPHA_RULE", "PORT_COST_BPS", "PORT_WINDOW", "UNIVERSES", "UNIVERSE_WMAX", "CLIP_MAD_COINS")}
+res = {}
+for f in sorted(Path("results").rglob("*")):
+    if f.is_file() and f.suffix != ".md" and f.name not in ("manifest.json", ".DS_Store") and "prev_guard_v1" not in f.parts:
+        res[str(f)] = sha(f)
 runs = [json.loads(l) for l in open("results/spec_log.jsonl")]
 json.dump(dict(created_utc=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), python=sys.version, platform=platform.platform(), packages=pk, config=cfg,
-               raw_files=files, intraday_symbol_dirs=dirs, n_logged_runs=len(runs)), open("results/manifest.json", "w"), indent=1, default=str)
-print(len(files), "raw files,", len(dirs), "intraday dirs,", len(runs), "logged runs ->", "results/manifest.json")
+               raw_files=files, result_files=res, n_result_files=len(res), n_result_csv=sum(k.endswith('.csv') for k in res), intraday_symbol_dirs=dirs, n_logged_runs=len(runs)), open("results/manifest.json", "w"), indent=1, default=str)
+print(len(files), "raw files,", len(res), "result files,", len(dirs), "intraday dirs,", len(runs), "logged runs ->", "results/manifest.json")

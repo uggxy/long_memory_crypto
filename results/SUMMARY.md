@@ -1,6 +1,6 @@
-# Run summary v2: core4 and 3iQ, window 500, causal guard + AAVE fix
+# Run summary v2: core4 and broad14, window 500, causal guard + AAVE fix
 
-> **Multi-day numbers in this file are superseded.** Every 5-day and 10-day figure below (core4 multi-day table, 3iQ multi-day lines, equity-control multi-day lines, multi-day DM/MCS and Kupiec/CC counts, and the multi-day parts of the H1 verdict) came from simulations that were not seeded and changed between runs. The corrected values are in the final section, "Addendum 6". 1-day results, portfolios, diagnostics and everything else are unaffected.
+> **Multi-day numbers in this file are superseded.** Every 5-day and 10-day figure below (core4 multi-day table, broad14 multi-day lines, equity-control multi-day lines, multi-day DM/MCS and Kupiec/CC counts, and the multi-day parts of the H1 verdict) came from simulations that were not seeded and changed between runs. The corrected values are in the final section, "Addendum 6". 1-day results, portfolios, diagnostics and everything else are unaffected.
 
 
 Supersedes the earlier summary (kept at `prev_guard_v1/SUMMARY_v1.md`, with all pre-fix result folders under `prev_guard_v1/`).
@@ -20,17 +20,17 @@ All tests pass (`test_backtests.py`, `test_portfolio.py`, `test_models.py`). All
 | `core4_w500_noalpha` | same, `EGARCH_ALPHA_RULE=0` |
 | `core4_w500_multiday` | `--horizons 5 10` |
 | `portfolio_core4` | `run_portfolio.py --universe core4 --freq M Q --window 500 --jobs 4` |
-| `3iq_w500_3iq` | `run_baseline.py --universe 3iq --window 500 --tag 3iq_w500 --jobs 4 --models EWMA GARCH_t GJR_t EGARCH_t FIGARCH_t GAS_t MS_var --horizons 1 5 10` |
+| `3iq_w500_3iq` | `run_baseline.py --universe broad14 --window 500 --tag 3iq_w500 --jobs 4 --models EWMA GARCH_t GJR_t EGARCH_t FIGARCH_t GAS_t MS_var --horizons 1 5 10` |
 | `diagnostics_3iq`, `diagnostics_core4` | `diagnostics.py --universe <u> --roll 500` (core4 not re-run: unaffected) |
-| `portfolio_3iq` | `run_portfolio.py --universe 3iq --freq W M Q --window 500 --jobs 4` |
+| `portfolio_3iq` | `run_portfolio.py --universe broad14 --freq W M Q --window 500 --jobs 4` |
 
-Prices were not re-downloaded in this round (same data as v1 Step B and the 3iQ run).
+Prices were not re-downloaded in this round (same data as v1 Step B and the broad14 run).
 
 ## Effect of the fixes
-- **GARCH and GJR replaced share fell from 14% and 10% to 0%** (core4, 1-day), and from 6.6% / 4.9% to 0% in 3iQ. FZ0 changes are small (GARCH 1% FHS -1.983 to -1.965; GJR 5% param -2.481 to -2.479). FIGARCH, EWMA and EGARCH 1-day results are unchanged.
-- **Remaining asymmetry: only EGARCH** is still replaced (9.1% core4, 6.6% 3iQ), from the alpha rule and non-convergence. FIGARCH 0%.
-- **Multi-day EGARCH blow-ups are gone.** 3iQ EGARCH 5-day 1% param FZ0 went from +2.00 to -1.01; 10-day from +1.42 to -0.72. Rows with positive FZ0 fell from 19 to 3 (all EWMA 10-day: AVAX 2, SOL 1).
-- **Portfolio results:** FIGARCH-scaled rows are identical to v1 (no FIGARCH block was ever replaced). GARCH-scaled rows improved (e.g. core4 Q MINVAR Sharpe 0.185 to 0.267; Q MINCVAR -0.034 to 0.103; 3iQ Q MINVAR 0.820 to 0.869), which shrinks FIGARCH's earlier advantage over GARCH-scaled. Only 6 of 40 core4 and 4 of 60 3iQ portfolio rows moved by more than 0.02 Sharpe.
+- **GARCH and GJR replaced share fell from 14% and 10% to 0%** (core4, 1-day), and from 6.6% / 4.9% to 0% in broad14. FZ0 changes are small (GARCH 1% FHS -1.983 to -1.965; GJR 5% param -2.481 to -2.479). FIGARCH, EWMA and EGARCH 1-day results are unchanged.
+- **Remaining asymmetry: only EGARCH** is still replaced (9.1% core4, 6.6% broad14), from the alpha rule and non-convergence. FIGARCH 0%.
+- **Multi-day EGARCH blow-ups are gone.** broad14 EGARCH 5-day 1% param FZ0 went from +2.00 to -1.01; 10-day from +1.42 to -0.72. Rows with positive FZ0 fell from 19 to 3 (all EWMA 10-day: AVAX 2, SOL 1).
+- **Portfolio results:** FIGARCH-scaled rows are identical to v1 (no FIGARCH block was ever replaced). GARCH-scaled rows improved (e.g. core4 Q MINVAR Sharpe 0.185 to 0.267; Q MINCVAR -0.034 to 0.103; broad14 Q MINVAR 0.820 to 0.869), which shrinks FIGARCH's earlier advantage over GARCH-scaled. Only 6 of 40 core4 and 4 of 60 broad14 portfolio rows moved by more than 0.02 Sharpe.
 - **Alpha-rule sensitivity (core4, w500):** only EGARCH rows for BTC, ETH, SOL change (12 of 80). SOL EGARCH is the big one: with the rule off, 1% FHS FZ0 is -0.26 and Kupiec p = 0.0003; with it on, -1.74 and 0.30. Rule-fired blocks are listed in `prev_guard_v1/SUMMARY_v1.md`.
 
 ## core4: data and 1-day backtests
@@ -91,7 +91,7 @@ Equal weight Sharpe: M 0.381, Q 0.396. Full table: `portfolio_core4/portfolio_re
 - **FIGARCH vs GARCH-scaled:** M Sharpe +0.03 to +0.07 (p = 0.23 to 0.66), Q between -0.085 and +0.026 (p = 0.43 to 0.88). Not significant, and no consistent sign.
 - **Break-even:** scaled vs LW/sample is "never better" at any cost on the grid in 23 of 24 comparisons. The one exception is MINCVAR EWMA-scaled vs sample at M (better below 35.1 bps; Sharpe difference +0.013, p = 0.92). FIGARCH "dominates" GARCH-scaled at M for IVOL, MINVAR, RP and MINCVAR, but the differences are not significant.
 
-## 3iQ universe (14 of the 20 CoinDesk 20 constituents listed by 3iQ (weights dated 12 March 2025); hindsight bias; Missing from the list: NEAR, APT, DOT, ICP, POL, FIL (not added).)
+## broad14 universe (14 of the 20 CoinDesk 20 constituents of the CoinDesk 20 index (weights dated 12 March 2025); hindsight bias; Missing from the list: NEAR, APT, DOT, ICP, POL, FIL (not added).)
 Dynamic: 8 to 14 eligible coins per rebalance, 342 weekly / 79 monthly / 26 quarterly rebalances. Return data start 2019-01-02 (8 coins); 2020-05-16 is the first out-of-sample date and first rebalance at window 500 (500 returns needed). Later first out-of-sample dates: SOL 2021-08-24, AVAX 2022-02-03, SUI 2024-09-15, HBAR 2021-01-30, UNI 2022-02-01, AAVE 2022-02-16 (core4: 2021-08-24; equity control: 2013-12-31).
 
 Data flags (`3iq_w500_3iq/data_quality.csv`): AVAX 69 missing calendar days (history from 2020-07-13); HBAR 1 stale price and the largest abs log return (0.71); AAVE now starts 2020-10-03 (4 zero-volume days remain); extreme returns beyond 8 MAD: XRP 21, BCH 12, HBAR 11, XLM 10 (not cleaned). SUI has 1314 obs (from 2023-05-03).
@@ -132,20 +132,20 @@ Equal weight Sharpe: W 0.742, M 0.744, Q 0.660.
 - Break-even (scaled vs baseline): W 6 finite (5.4 to 48.2 bps) / 14 never; M 13 dominate / 1 finite (16.2 bps) / 6 never; Q 17 dominate / 3 never.
 
 ## H1: does FIGARCH give better-calibrated VaR/ES than GARCH-type models?
-**Verdict: not demonstrated.** FIGARCH is at least as good as the GARCH family and has the lowest mean 1-day FZ0 in 3iQ (all four cells) and in 2 of 4 core4 cells (1% param by 0.001, and 1% FHS). It has the fewest Kupiec/CC rejections. But the 90% MCS keeps GARCH, GJR, EGARCH and FIGARCH together in essentially every 1-day and 5-day cell, GJR is as good or better at 5% in core4 and at 10 days, and the pipeline has no pairwise DM test on FZ0. With the comparison now like for like for GARCH/GJR/FIGARCH (all about 0% replaced), the earlier FIGARCH edge over GARCH is smaller. Weak spots: EGARCH still has 7 to 9% replaced blocks; the multi-day tests have few observations; the diagnostics suggest the long memory is largely driven by variance breaks (core4 XRP and SOL keep only 4 to 12% of d after break adjustment).
+**Verdict: not demonstrated.** FIGARCH is at least as good as the GARCH family and has the lowest mean 1-day FZ0 in broad14 (all four cells) and in 2 of 4 core4 cells (1% param by 0.001, and 1% FHS). It has the fewest Kupiec/CC rejections. But the 90% MCS keeps GARCH, GJR, EGARCH and FIGARCH together in essentially every 1-day and 5-day cell, GJR is as good or better at 5% in core4 and at 10 days, and the pipeline has no pairwise DM test on FZ0. With the comparison now like for like for GARCH/GJR/FIGARCH (all about 0% replaced), the earlier FIGARCH edge over GARCH is smaller. Weak spots: EGARCH still has 7 to 9% replaced blocks; the multi-day tests have few observations; the diagnostics suggest the long memory is largely driven by variance breaks (core4 XRP and SOL keep only 4 to 12% of d after break adjustment).
 
 ## H2: lower realised tail risk at similar returns, net of costs, with break-even cost
 **core4: no.** CVaR95 is identical across covariance choices within a rule (0.075 for IVOL/RP, 0.071 to 0.073 for MINVAR). FIGARCH-scaled vol is 0.2 to 1.1 points lower (2.9 for MINCVAR) but not significantly, and returns drop 2.7 to 12 points, so Sharpe falls. Break-even: "never" (23 of 24 comparisons; exception 35 bps, Sharpe difference not significant).
 
-**3iQ: Sharpe is higher at monthly and quarterly rebalancing, but not because tail risk is lower.** FIGARCH-scaled gains come from higher returns; CVaR95 and realised vol are the same or slightly higher at M and Q (vol +0.2 to +3.1 points), and weekly Sharpe is lower. FIGARCH "dominates" LW (better at every cost on the grid) for monthly IVOL, MINVAR, RP and for 17 of 20 quarterly comparisons, but only 3 of 12 FIGARCH-vs-LW Sharpe tests are significant, and all at quarterly frequency. Turnover is 1.4 to 5 times higher. So H2 as stated (lower tail risk at similar returns) is not supported in either universe. A weaker claim, higher Sharpe at low rebalancing frequency in the larger universe, has some support and needs the robustness checks (windows, costs, crisis exclusion, drop-one-coin).
+**broad14: Sharpe is higher at monthly and quarterly rebalancing, but not because tail risk is lower.** FIGARCH-scaled gains come from higher returns; CVaR95 and realised vol are the same or slightly higher at M and Q (vol +0.2 to +3.1 points), and weekly Sharpe is lower. FIGARCH "dominates" LW (better at every cost on the grid) for monthly IVOL, MINVAR, RP and for 17 of 20 quarterly comparisons, but only 3 of 12 FIGARCH-vs-LW Sharpe tests are significant, and all at quarterly frequency. Turnover is 1.4 to 5 times higher. So H2 as stated (lower tail risk at similar returns) is not supported in either universe. A weaker claim, higher Sharpe at low rebalancing frequency in the larger universe, has some support and needs the robustness checks (windows, costs, crisis exclusion, drop-one-coin).
 
 ## Odd things and open issues
-1. **EGARCH remains the only model with substantial replaced blocks** (core4 9.1%, 3iQ 6.6%); GARCH/GJR/FIGARCH/EWMA/GAS/MS are at 0%. `nonconverged_share` still equals `replaced_share`.
-2. **MCS returned an empty set** in 6 cells: resolved, it was a bug (Addendum 7). 3iQ multi-day MCS has 52 (not 56) cells at 10 days because 4 cells have fewer than 100 common observations.
-3. **EWMA multi-day still has 3 positive-FZ0 rows** in 3iQ (AVAX 2, SOL 1, 10-day), and a UNI EGARCH 5-day origin showed a simulated sigma of 3.2 in the smoke test; the multi-day guard clips the filter, not the simulated paths.
-4. **Data:** AVAX 69 missing days; HBAR 1 stale price; 21 XRP returns beyond 8 MAD in 3iQ; none cleaned. AAVE's bad prints are masked but the 4 zero-volume days remain.
-5. **Prices come from one download** (core4 2432 obs, 3iQ to 2026-12-06). Keep `data/raw/` and `meta.json` with the paper.
-6. **The 3iQ coin list is 14 of 20 and not verified;** today's constituents are a hindsight choice, so portfolio comparisons mix a changing universe of 8 to 14 coins.
+1. **EGARCH remains the only model with substantial replaced blocks** (core4 9.1%, broad14 6.6%); GARCH/GJR/FIGARCH/EWMA/GAS/MS are at 0%. `nonconverged_share` still equals `replaced_share`.
+2. **MCS returned an empty set** in 6 cells: resolved, it was a bug (Addendum 7). broad14 multi-day MCS has 52 (not 56) cells at 10 days because 4 cells have fewer than 100 common observations.
+3. **EWMA multi-day still has 3 positive-FZ0 rows** in broad14 (AVAX 2, SOL 1, 10-day), and a UNI EGARCH 5-day origin showed a simulated sigma of 3.2 in the smoke test; the multi-day guard clips the filter, not the simulated paths.
+4. **Data:** AVAX 69 missing days; HBAR 1 stale price; 21 XRP returns beyond 8 MAD in broad14; none cleaned. AAVE's bad prints are masked but the 4 zero-volume days remain.
+5. **Prices come from one download** (core4 2432 obs, broad14 to 2026-12-06). Keep `data/raw/` and `meta.json` with the paper.
+6. **The broad14 coin list is 14 of 20 and not verified;** today's constituents are a hindsight choice, so portfolio comparisons mix a changing universe of 8 to 14 coins.
 7. **Not run yet:** pairwise DM on FZ0; the README robustness grid (windows 750 and 1000, costs 10 and 50 bps, crisis exclusion, drop-one-coin); the equity control universe; the power simulation.
 8. **Multiple testing:** about 100 portfolio tests were run across the two universes; the few significant ones are about what chance would give, apart from the consistently negative core4 differences.
 
@@ -160,37 +160,37 @@ Newey-West HAC DM (negative = FIGARCH better). "Pooled" averages the per-asset l
 
 - **core4 1-day (4 assets):** 16 pooled tests, none Holm-significant (smallest raw p = 0.014, vs EWMA at 1% param, Holm 0.056). Of 64 per-asset tests, 3 have p < 0.05 (all favour FIGARCH), 0 after Holm.
 - **core4 multi-day:** 32 pooled tests, none Holm-significant against GARCH or GJR (raw p 0.19 to 0.93); FIGARCH beats EGARCH in 4 cells at raw p 0.013 to 0.039 (Holm 0.05 to 0.15). Per-asset: 9 of 128 at p < 0.05 (6 favour FIGARCH, 3 the other model); 1 after Holm.
-- **3iQ 1-day (14 assets, 2396 days):** FIGARCH has lower mean FZ0 than every model in all 8 level x tail cells (pooled gaps 0.006 to 0.18; against GARCH 0.006 to 0.020). Statistically:
+- **broad14 1-day (14 assets, 2396 days):** FIGARCH has lower mean FZ0 than every model in all 8 level x tail cells (pooled gaps 0.006 to 0.18; against GARCH 0.006 to 0.020). Statistically:
   - 1% FHS: FIGARCH beats EGARCH, GARCH, GJR, MS_var (pooled p = 0.008, 0.0075, 0.011, 0.011; Holm 0.045 for each). Not significant against EWMA (Holm 0.14) or GAS (Holm 0.14).
   - 5% FHS: raw p = 0.045 (EGARCH), 0.024 (GARCH), 0.034 (GJR); Holm 0.12 to 0.14, not significant.
   - Parametric tail: only MS_var is Holm-significant at 5% (p = 0.0001; Holm 0.0006); at 1% param, EWMA and MS_var are borderline (Holm 0.097 and 0.084).
   - So the evidence for a FIGARCH edge in 1-day risk forecasts is real but modest: significant only for the FHS tail at 1%, against the GARCH family, in the 14-coin sample, with FZ0 differences of 0.02 to 0.03.
-- **3iQ 5 and 10-day:** no pooled test against GARCH, GJR or GAS is Holm-significant (smallest raw p = 0.024, against GAS at 5-day 1% FHS, Holm 0.12; against GARCH and GJR raw p is 0.21 to 0.99); FIGARCH vs EGARCH at 5-day 5% param raw p = 0.011 (Holm 0.056). Per-asset in 3iQ: 92 of 896 tests at p < 0.05 (66 favour FIGARCH, 26 the other model); 13 after Holm.
+- **broad14 5 and 10-day:** no pooled test against GARCH, GJR or GAS is Holm-significant (smallest raw p = 0.024, against GAS at 5-day 1% FHS, Holm 0.12; against GARCH and GJR raw p is 0.21 to 0.99); FIGARCH vs EGARCH at 5-day 5% param raw p = 0.011 (Holm 0.056). Per-asset in broad14: 92 of 896 tests at p < 0.05 (66 favour FIGARCH, 26 the other model); 13 after Holm.
 
-**H1 updated:** supported weakly for 3iQ at 1 day (1% FHS, Holm 0.045), not supported for core4 or at multi-day horizons. State it as a small improvement in the extreme tail of the filtered-historical distribution in a larger sample, not as general superiority.
+**H1 updated:** supported weakly for broad14 at 1 day (1% FHS, Holm 0.045), not supported for core4 or at multi-day horizons. State it as a small improvement in the extreme tail of the filtered-historical distribution in a larger sample, not as general superiority.
 
 ## Portfolio robustness (Sharpe of FIGARCH-scaled minus Ledoit-Wolf; sample for MINCVAR), M and Q, 15 bps
-| Config | core4 M IVOL / MINVAR / RP | core4 Q IVOL / MINVAR / RP | 3iQ M IVOL / MINVAR / RP | 3iQ Q IVOL / MINVAR / RP |
+| Config | core4 M IVOL / MINVAR / RP | core4 Q IVOL / MINVAR / RP | broad14 M IVOL / MINVAR / RP | broad14 Q IVOL / MINVAR / RP |
 |:--|:--|:--|:--|:--|
 | base (vol window 500) | -0.042 / -0.157 / -0.044 | -0.039 / -0.154 / -0.041 | +0.025 / +0.069 / +0.027 | +0.049 / +0.230 / +0.051 |
 | vol window 750 | +0.014 / +0.111 / +0.014 | +0.050 / +0.136 / +0.052 | +0.021 / +0.126 / +0.023 | +0.013 / +0.119 / +0.013 |
 | vol window 1000 | -0.125 / -0.371 / -0.128 | -0.124 / -0.313 / -0.130 | -0.028 / -0.093 / -0.028 | -0.040 / -0.267 / -0.041 |
 | exclude 2022-05 to 2022-12 | -0.047 / -0.203 / -0.049 | -0.034 / -0.148 / -0.036 | +0.025 / +0.038 / +0.026 | +0.049 / +0.236 / +0.051 |
 
-**The sign depends on the vol-model window.** In both universes FIGARCH-scaled is above LW at window 750, below it at window 1000, and the base window 500 gives a negative sign in core4 and a positive one in 3iQ. All 6 core4 cells at 750 are positive, all 6 at 1000 negative; in 3iQ, 6 of 6 at 750 positive, 6 of 6 at 1000 negative. The 2022 exclusion barely changes either universe. So neither the core4 "scaled covariances lose" result nor the 3iQ "FIGARCH-scaled gains" result is robust to the window choice. The window-500 3iQ gain should not be presented as a stable finding. Only 3 of 12 base-case FIGARCH-vs-LW Sharpe tests were significant to begin with.
+**The sign depends on the vol-model window.** In both universes FIGARCH-scaled is above LW at window 750, below it at window 1000, and the base window 500 gives a negative sign in core4 and a positive one in broad14. All 6 core4 cells at 750 are positive, all 6 at 1000 negative; in broad14, 6 of 6 at 750 positive, 6 of 6 at 1000 negative. The 2022 exclusion barely changes either universe. So neither the core4 "scaled covariances lose" result nor the broad14 "FIGARCH-scaled gains" result is robust to the window choice. The window-500 broad14 gain should not be presented as a stable finding. Only 3 of 12 base-case FIGARCH-vs-LW Sharpe tests were significant to begin with.
 
-**Drop-one-coin (3iQ only; core4 cannot lose a coin and keep 4):** FIGARCH minus LW is positive in every one of the 14 drops, M and Q, for IVOL, MINVAR and RP (M IVOL +0.018 to +0.032; M MINVAR +0.017 to +0.131; Q IVOL +0.035 to +0.067; Q MINVAR +0.070 to +0.271). FIGARCH minus GARCH-scaled across drops: +0.004 to +0.186, median +0.034. So the base-window result in 3iQ does not depend on a single coin (including AAVE), but the window dependence above still applies.
+**Drop-one-coin (broad14 only; core4 cannot lose a coin and keep 4):** FIGARCH minus LW is positive in every one of the 14 drops, M and Q, for IVOL, MINVAR and RP (M IVOL +0.018 to +0.032; M MINVAR +0.017 to +0.131; Q IVOL +0.035 to +0.067; Q MINVAR +0.070 to +0.271). FIGARCH minus GARCH-scaled across drops: +0.004 to +0.186, median +0.034. So the base-window result in broad14 does not depend on a single coin (including AAVE), but the window dependence above still applies.
 
-**Costs (from the cost curves, base window):** FIGARCH-minus-baseline Sharpe has the same sign at every cost from 0 to 100 bps in all rules and frequencies (core4 negative at every cost; 3iQ monthly and quarterly positive except MINCVAR at M, weekly negative). Costs shrink the 3iQ gains modestly (Q MINVAR +0.233 at 0 bps, +0.215 at 100 bps; M MINVAR +0.078 to +0.023) and deepen the weekly and MINCVAR losses. 10 and 50 bps are inside the grid: e.g. 3iQ Q MINVAR +0.231 and +0.224.
+**Costs (from the cost curves, base window):** FIGARCH-minus-baseline Sharpe has the same sign at every cost from 0 to 100 bps in all rules and frequencies (core4 negative at every cost; broad14 monthly and quarterly positive except MINCVAR at M, weekly negative). Costs shrink the broad14 gains modestly (Q MINVAR +0.233 at 0 bps, +0.215 at 100 bps; M MINVAR +0.078 to +0.023) and deepen the weekly and MINCVAR losses. 10 and 50 bps are inside the grid: e.g. broad14 Q MINVAR +0.231 and +0.224.
 
-**Tail risk, 3iQ (all robustness cells, IVOL/MINVAR/RP, M and Q, n = 102):** FIGARCH-scaled CVaR95 is higher than the baseline in 63 cells, lower in 6, and equal to three decimals in the rest; realised vol is lower in only 2. So the 3iQ Sharpe gains (where they exist) come with equal or slightly worse tail risk, which does not support "lower realised tail risk" (H2).
+**Tail risk, broad14 (all robustness cells, IVOL/MINVAR/RP, M and Q, n = 102):** FIGARCH-scaled CVaR95 is higher than the baseline in 63 cells, lower in 6, and equal to three decimals in the rest; realised vol is lower in only 2. So the broad14 Sharpe gains (where they exist) come with equal or slightly worse tail risk, which does not support "lower realised tail risk" (H2).
 
-**H2 updated:** not supported in either universe; the weaker Sharpe-only claim for 3iQ is window-dependent (positive at 500 and 750, negative at 1000) and comes with no tail-risk improvement.
+**H2 updated:** not supported in either universe; the weaker Sharpe-only claim for broad14 is window-dependent (positive at 500 and 750, negative at 1000) and comes with no tail-risk improvement.
 
 ## Still not done
 - Equity control universe (`equity_control`) and the power simulation (`simulation_power.py`), both in the README.
 - Weekly (W) rebalancing in the robustness runs (only M and Q were run for window, exclusion and drop-one).
-- Cleaning HBAR/AVAX/XRP data flags, verifying the 3iQ coin list, and the open MCS empty-set cells.
+- Cleaning HBAR/AVAX/XRP data flags, verifying the broad14 coin list, and the open MCS empty-set cells.
 
 ---
 
@@ -207,7 +207,7 @@ Runs (all exited 0): `run_baseline.py --universe equity_control --download --win
 - **MCS (1-day, 32 cells):** GARCH 32, GJR 32, EGARCH 31, FIGARCH 30, EWMA 19. 5-day: FIGARCH 32, GJR 32, EWMA 31, EGARCH 31, GARCH 30. 10-day (31 cells with a set): FIGARCH 31, EWMA 31, GARCH 31, GJR 31, EGARCH 29.
 - **Guard:** EGARCH is replaced 26% of the time (alpha rule and non-convergence), GJR 0.08%, the others 0. Equity EGARCH fits are clearly the weakest here; treat its rows as unreliable.
 - **No rows with positive FZ0** in any horizon.
-- **Pairwise DM (FIGARCH vs each, pooled over 8 ETFs, 48 tests):** FIGARCH beats EWMA at 1 day in 4 of 4 cells (Holm 0.039, 0.010, < 0.0001, 0.13) and at 5-day 1% FHS (Holm 0.008). Against GARCH, GJR and EGARCH the only Holm-significant result is 5-day 1% param vs GARCH (p = 0.012, Holm 0.047). 8 of 48 pooled tests have p < 0.05, 5 after Holm. Per-asset: 46 of 384 at p < 0.05 (32 favour FIGARCH), 8 after Holm. **So the equity control shows no FIGARCH advantage over the GARCH family, and the 1-day 3iQ edge does not replicate in equities.**
+- **Pairwise DM (FIGARCH vs each, pooled over 8 ETFs, 48 tests):** FIGARCH beats EWMA at 1 day in 4 of 4 cells (Holm 0.039, 0.010, < 0.0001, 0.13) and at 5-day 1% FHS (Holm 0.008). Against GARCH, GJR and EGARCH the only Holm-significant result is 5-day 1% param vs GARCH (p = 0.012, Holm 0.047). 8 of 48 pooled tests have p < 0.05, 5 after Holm. Per-asset: 46 of 384 at p < 0.05 (32 favour FIGARCH), 8 after Holm. **So the equity control shows no FIGARCH advantage over the GARCH family, and the 1-day broad14 edge does not replicate in equities.**
 
 ## Equity control: long-memory diagnostics
 GPH d on |r| 0.23 to 0.44. After break adjustment: SPY 0.27 (86% kept), QQQ 0.23 (69%), IWM 0.16 (39%), EFA 0.28 and EEM 0.23 (no breaks found), TLT 0.18 (44%), GLD 0.06 (13%), DBC -0.03. Mixed: broad equity ETFs keep long memory after break adjustment, GLD and DBC do not.
@@ -246,11 +246,11 @@ Mean realised-vol differences are tiny: FIGARCH minus GARCH between -0.002 and -
 
 ## Updated verdicts
 - **H1:** weakly supported only for 1-day tail forecasts in the 14-coin crypto sample (1% FHS, Holm 0.045); not in core4, not at multi-day horizons, and **not replicated in the equity control** (8 ETFs, 3252 days), where FIGARCH is indistinguishable from GARCH and GJR. The power study says a null FIGARCH-vs-GARCH result at portfolio level is expected at this sample length even if long memory exists.
-- **H2:** not supported in any of the three universes. Crypto: no tail-risk reduction; the 3iQ Sharpe gain flips sign with the vol window. Equities: lower realised vol but unchanged CVaR95 and lower Sharpe.
+- **H2:** not supported in any of the three universes. Crypto: no tail-risk reduction; the broad14 Sharpe gain flips sign with the vol window. Equities: lower realised vol but unchanged CVaR95 and lower Sharpe.
 
 ## Still open
 - Weekly (W) rebalancing in robustness runs; larger T and more replications in the power study (e.g. `--T 1800 3600 --reps 100`; slow).
-- Data flags (HBAR, AVAX, XRP), 3iQ list verification, MCS empty-set cells, EGARCH replaced share (equity 26%).
+- Data flags (HBAR, AVAX, XRP), broad14 list verification, MCS empty-set cells, EGARCH replaced share (equity 26%).
 
 ---
 
@@ -285,7 +285,7 @@ Mean realised-vol difference (annualised vol points): FIGARCH minus LW from 0.00
 
 # Addendum 4: bootstrap test, correct size check, and correction of Addendum 3
 
-New code: `backtests.vol_diff_bootstrap` (paired circular block bootstrap on 0.5*log(mean r1^2 / mean r2^2); block = max(10, 2*round(T^(1/3))) fixed in advance; negative = first series less volatile; unit-tested in `test_backtests.py`); `simulation_power.py --boot` and `--dgp {figarch,garch}`; `run_portfolio.py` tests now include `dlogvol`, `dlogvol_lo`, `dlogvol_hi`, `dlogvol_p`. Portfolio result tables were re-run for core4, 3iQ and equity (window 500) and are numerically identical to before in every pre-existing column; only the four new columns were added. All tests pass; all runs exited 0.
+New code: `backtests.vol_diff_bootstrap` (paired circular block bootstrap on 0.5*log(mean r1^2 / mean r2^2); block = max(10, 2*round(T^(1/3))) fixed in advance; negative = first series less volatile; unit-tested in `test_backtests.py`); `simulation_power.py --boot` and `--dgp {figarch,garch}`; `run_portfolio.py` tests now include `dlogvol`, `dlogvol_lo`, `dlogvol_hi`, `dlogvol_p`. Portfolio result tables were re-run for core4, broad14 and equity (window 500) and are numerically identical to before in every pre-existing column; only the four new columns were added. All tests pass; all runs exited 0.
 
 ## Correction of Addendum 3
 Addendum 3 concluded that the DM test on squared returns was oversized (FIGARCH "beat" GARCH in 17% to 24% of replications at d = 0). **That was wrong.** At d = 0 the simulated process has constant variance, because the link beta = phi + d makes the fractional filter cancel (all ARCH weights are 0; checked: sum of weights 0.0000 at d = 0, 0.70 at d = 0.2, 0.91 at d = 0.4, 0.97 at d = 0.6). The README's statement that "d = 0 rows are the size check" holds for FIGARCH vs the static LW covariance (constant variance is LW's correct model) but not for FIGARCH vs GARCH. The bootstrap gives the same rejection rates as DM at d = 0 (17% and 25%), which is consistent with the cause being the DGP, not the test.
@@ -309,22 +309,22 @@ GARCH(1,1) with alpha = 0.08, beta = 0.90, same factor structure and portfolio r
 - **The non-DGP bootstrap check (`power_boot_1800`, `power_boot_3600`)** reproduced the earlier DM columns exactly (same seeds; maximum absolute difference 0), so the reruns are consistent with `power_big`.
 
 ## Bootstrap test on the real portfolios (FIGARCH-scaled vs GARCH-scaled; `dlogvol_p`)
-No comparison is significant in any universe: core4 smallest p = 0.089 (M MINCVAR), 3iQ smallest 0.109 (W MINVAR), equity smallest 0.257. FIGARCH vs the static covariance: core4 0 of 8 at p < 0.05 (DM also 0), 3iQ 4 of 12 (DM 4), equity 6 of 8 (DM 6). Across all tests the bootstrap and DM agree except in 0 (core4), 3 (3iQ: 14 vs 15 at p < 0.05) and 1 (equity: 16 vs 15) of the 40, 60 and 40 tests. The bootstrap point estimates are small: FIGARCH-scaled vs GARCH-scaled log-vol ratio between -0.060 and +0.024 across universes (core4 monthly MINCVAR -0.060; monthly MINVAR -0.047, CI -0.12 to +0.005).
+No comparison is significant in any universe: core4 smallest p = 0.089 (M MINCVAR), broad14 smallest 0.109 (W MINVAR), equity smallest 0.257. FIGARCH vs the static covariance: core4 0 of 8 at p < 0.05 (DM also 0), broad14 4 of 12 (DM 4), equity 6 of 8 (DM 6). Across all tests the bootstrap and DM agree except in 0 (core4), 3 (broad14: 14 vs 15 at p < 0.05) and 1 (equity: 16 vs 15) of the 40, 60 and 40 tests. The bootstrap point estimates are small: FIGARCH-scaled vs GARCH-scaled log-vol ratio between -0.060 and +0.024 across universes (core4 monthly MINCVAR -0.060; monthly MINVAR -0.047, CI -0.12 to +0.005).
 
 ## Updated reading
 - The FIGARCH-vs-GARCH portfolio comparison is a **valid but low-power** test (12% to 36% power when long memory is present at T = 1800 to 3600). A null in the real data is weak evidence against long memory at the portfolio level, not uninformative, and not strong evidence either.
-- Combined with the ex-ante power, the portfolio results (no significant FIGARCH-over-GARCH gain in crypto or equities) and the 1-day FZ0 result (a small FIGARCH edge in the 14-coin crypto sample, not in core4 or equities) remain the main findings. The robustness result (3iQ Sharpe gain flips sign with the vol window) still applies.
+- Combined with the ex-ante power, the portfolio results (no significant FIGARCH-over-GARCH gain in crypto or equities) and the 1-day FZ0 result (a small FIGARCH edge in the 14-coin crypto sample, not in core4 or equities) remain the main findings. The robustness result (broad14 Sharpe gain flips sign with the vol window) still applies.
 - Caveats: one DGP per hypothesis, one portfolio rule and holding period, 100 replications (standard errors 1 to 5 points), no structural breaks in the DGP, and effective memory weaker than nominal d because of weight rescaling.
 
 
 ---
 ## Addendum 5 (see `SUMMARY_addendum5.md`): HAR-RV, multiple testing, weekly robustness, data flags
-- **HAR-RV matches or beats FIGARCH** on 1-day FZ0 (lower in 16/16 core4 and 53/56 3iQ cells; pooled raw p 0.04-0.05 for t tails; not significant after correction); no consistent winner at 5/10 days. The long-memory case is not supported against this baseline.
-- **Multiple testing: 10096 tests in total** (6436 primary, 3660 robustness; the first count of 9,296 omitted the bootstrap vol tests of the M/Q robustness grids). The 3iQ H1 headline (Holm 0.045 in its own grid) has Holm p = 0.47 in the full family: does not survive. No portfolio Sharpe difference survives. Equity-control vol reductions survive Holm (3 of 6); 3iQ vol reductions survive BH only.
+- **HAR-RV matches or beats FIGARCH** on 1-day FZ0 (lower in 16/16 core4 and 53/56 broad14 cells; pooled raw p 0.04-0.05 for t tails; not significant after correction); no consistent winner at 5/10 days. The long-memory case is not supported against this baseline.
+- **Multiple testing: 10096 tests in total** (6436 primary, 3660 robustness; the first count of 9,296 omitted the bootstrap vol tests of the M/Q robustness grids). The broad14 H1 headline (Holm 0.045 in its own grid) has Holm p = 0.47 in the full family: does not survive. No portfolio Sharpe difference survives. Equity-control vol reductions survive Holm (3 of 6); broad14 vol reductions survive BH only.
 | universe | headline | n | min_raw_p | min_holm_p | min_bh_q | holm_survive | bh_survive |
 |---|---|---|---|---|---|---|---|
-| 3iq | H1: 3iQ 1-day 1% FHS, FIGARCH vs EGARCH (pooled DM, FZ0) | 1 | 0.008 | 0.497 | 0.102 | 0 | 0 |
-| 3iq | H1: 3iQ 1-day 1% FHS, FIGARCH vs GARCH (pooled DM, FZ0) | 1 | 0.008 | 0.466 | 0.102 | 0 | 0 |
+| 3iq | H1: broad14 1-day 1% FHS, FIGARCH vs EGARCH (pooled DM, FZ0) | 1 | 0.008 | 0.497 | 0.102 | 0 | 0 |
+| 3iq | H1: broad14 1-day 1% FHS, FIGARCH vs GARCH (pooled DM, FZ0) | 1 | 0.008 | 0.466 | 0.102 | 0 | 0 |
 | 3iq | H2: 3iq FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP) | 9 | 0.015 | 1.000 | 0.370 | 0 | 0 |
 | 3iq | H2: 3iq FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP) | 9 | 0.002 | 0.160 | 0.013 | 0 | 4 |
 | 3iq | HAR: 3iq 1-day, FIGARCH vs HAR_RV (pooled DM, FZ0; positive = HAR_RV better) | 4 | 0.037 | 0.443 | 0.234 | 0 | 0 |
@@ -334,8 +334,8 @@ No comparison is significant in any universe: core4 smallest p = 0.089 (M MINCVA
 | equity_control | H2: equity_control FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP) | 6 | 0.069 | 1.000 | 0.192 | 0 | 0 |
 | equity_control | H2: equity_control FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP) | 6 | 0.000 | 0.001 | 0.001 | 3 | 5 |
 - **Weekly robustness:** same sign pattern as M/Q (FIGARCH > LW only at window 750); weekly FIGARCH-scaled has slightly lower vol/CVaR but lower Sharpe.
-- **Data flags:** all 35 verifiable flags on HBAR/AVAX/XRP are real moves (2 items unverifiable) (match Binance); nothing masked. Clipping at 8 MAD turns the 3iQ H1 Holm p from 0.045 to 0.054.
-- **Corrections:** 3iQ data start is 2019-01-02; 2020-05-16 is the first out-of-sample date at window 500. Label: "14 of the 20 CoinDesk 20 constituents listed by 3iQ (weights dated 12 March 2025); hindsight bias".
+- **Data flags:** all 35 verifiable flags on HBAR/AVAX/XRP are real moves (2 items unverifiable) (match Binance); nothing masked. Clipping at 8 MAD turns the broad14 H1 Holm p from 0.045 to 0.054.
+- **Corrections:** broad14 data start is 2019-01-02; 2020-05-16 is the first out-of-sample date at window 500. Label: "14 of the 20 CoinDesk 20 constituents of the CoinDesk 20 index (weights dated 12 March 2025); hindsight bias".
 - **Fixed:** multi-day arch simulations were not seeded (arch 9 ignores `random_state` for 'simulation'); now seeded and verified identical across runs. Multi-day results in `core4_w500_multiday` and the h5/h10 rows of `3iq_w500_3iq` are superseded by `md_fixed_a` / `md_fixed_3iq`. After the fix FIGARCH beats only EGARCH at 5/10 days (Holm 0.036-0.047); no win over GARCH, GJR, GAS or EWMA.
 
 
@@ -347,49 +347,49 @@ Runs: `md_fixed_a` (core4), `md_fixed_3iq`, `md_fixed_equity_control` (window 50
 |---|---|---|---|---|---|---|---|
 | core4 | 5 | -1.319 | -1.250 | -1.392 | -1.374 | -1.406 | n/a |
 | core4 | 10 | -0.984 | -0.891 | -1.067 | -1.058 | -1.094 | n/a |
-| 3iQ | 5 | -1.285 | -1.248 | -1.327 | -1.319 | -1.328 | -1.307 |
-| 3iQ | 10 | -0.995 | -0.950 | -1.060 | -1.065 | -1.059 | -1.069 |
+| broad14 | 5 | -1.285 | -1.248 | -1.327 | -1.319 | -1.328 | -1.307 |
+| broad14 | 10 | -0.995 | -0.950 | -1.060 | -1.065 | -1.059 | -1.069 |
 | equity | 5 | -2.437 | -2.361 | -2.438 | -2.414 | -2.456 | n/a |
 | equity | 10 | -2.351 | -2.270 | -2.356 | -2.336 | -2.359 | n/a |
 
-- **Ranking:** GJR is the best or tied-best in core4 and equity, and FIGARCH, GJR, GARCH and GAS are within 0.01-0.03 of each other in 3iQ at both horizons; EWMA and EGARCH are clearly worst. FIGARCH is not consistently first.
-- **MCS (90%, all cells; after the MCS fix in Addendum 7):** core4 5-day 16 cells (FIGARCH 16, GJR 16, GARCH 16, EGARCH 16, EWMA 15); core4 10-day 16 (EWMA 16, FIGARCH 15, GJR 15, GARCH 14, EGARCH 14); 3iQ 5-day 56 (EWMA 55, FIGARCH 55, GJR 53, EGARCH 52, GAS 52, GARCH 51); 3iQ 10-day 52 (EWMA 50, GJR 50, GAS 50, GARCH 49, FIGARCH 48, EGARCH 47); equity 5-day 32 (GJR 32, EWMA 31, FIGARCH 31, GARCH 30, EGARCH 30), 10-day 32 (EGARCH 31, EWMA 31, FIGARCH 31, GARCH 30, GJR 30).
-- **Kupiec / CC rejections at 5%:** core4 14 / 4 of 160 cells; 3iQ 65 / 28 of 672; equity 117 / 95 of 320 (the equity control is poorly calibrated at multi-day horizons for all models). Positive-FZ0 rows: core4 1, 3iQ 3, equity 0.
-- **Pooled DM, FIGARCH vs each model (Holm within horizon-level-tail):** core4 5-day and 10-day 5% param vs EGARCH only (Holm 0.036, 0.039; two more at raw p 0.03 and 0.013 are not Holm-significant); 3iQ 10-day 5% param vs EGARCH (Holm 0.047, and 0.075 after clipping HBAR/AVAX/XRP); equity 5-day 1% FHS vs EWMA (Holm 0.008); the earlier equity 5-day 1% param win over GARCH is no longer significant (Holm 0.047 to 0.055). No Holm-significant win over GARCH, GJR or GAS anywhere.
+- **Ranking:** GJR is the best or tied-best in core4 and equity, and FIGARCH, GJR, GARCH and GAS are within 0.01-0.03 of each other in broad14 at both horizons; EWMA and EGARCH are clearly worst. FIGARCH is not consistently first.
+- **MCS (90%, all cells; after the MCS fix in Addendum 7):** core4 5-day 16 cells (FIGARCH 16, GJR 16, GARCH 16, EGARCH 16, EWMA 15); core4 10-day 16 (EWMA 16, FIGARCH 15, GJR 15, GARCH 14, EGARCH 14); broad14 5-day 56 (EWMA 55, FIGARCH 55, GJR 53, EGARCH 52, GAS 52, GARCH 51); broad14 10-day 52 (EWMA 50, GJR 50, GAS 50, GARCH 49, FIGARCH 48, EGARCH 47); equity 5-day 32 (GJR 32, EWMA 31, FIGARCH 31, GARCH 30, EGARCH 30), 10-day 32 (EGARCH 31, EWMA 31, FIGARCH 31, GARCH 30, GJR 30).
+- **Kupiec / CC rejections at 5%:** core4 14 / 4 of 160 cells; broad14 65 / 28 of 672; equity 117 / 95 of 320 (the equity control is poorly calibrated at multi-day horizons for all models). Positive-FZ0 rows: core4 1, broad14 3, equity 0.
+- **Pooled DM, FIGARCH vs each model (Holm within horizon-level-tail):** core4 5-day and 10-day 5% param vs EGARCH only (Holm 0.036, 0.039; two more at raw p 0.03 and 0.013 are not Holm-significant); broad14 10-day 5% param vs EGARCH (Holm 0.047, and 0.075 after clipping HBAR/AVAX/XRP); equity 5-day 1% FHS vs EWMA (Holm 0.008); the earlier equity 5-day 1% param win over GARCH is no longer significant (Holm 0.047 to 0.055). No Holm-significant win over GARCH, GJR or GAS anywhere.
 - **H1 at multi-day horizons:** not supported. FIGARCH is roughly level with GARCH/GJR/GAS and beats EGARCH (the model with the most replaced fits) and EWMA only. The 1-day verdict (weak, not surviving multiple-testing correction) is unchanged.
 
 
 ---
 ## Addendum 7: why EGARCH fits are rejected, and the empty MCS sets
-**EGARCH rejections (`diag_egarch_rejects.py`, `results/egarch_rejects_*.csv`; guard unchanged).** Every 20-day refit block of EGARCH_t was refit and the first failing check recorded. Rejected blocks: core4 35 of 388 (9.0%), 3iQ 89 of 1471 (6.1%), equity 340 of 1304 (26.1%).
+**EGARCH rejections (`diag_egarch_rejects.py`, `results/egarch_rejects_*.csv`; guard unchanged).** Every 20-day refit block of EGARCH_t was refit and the first failing check recorded. Rejected blocks: core4 35 of 388 (9.0%), broad14 89 of 1471 (6.1%), equity 340 of 1304 (26.1%).
 
 | universe | not converged (exit 9 = iteration limit, 4 = constraints) | alpha <= 0 | beta >= 1 | sigma floor/cap |
 |---|---|---|---|---|
 | core4 | 21 | 12 | 1 | 1 |
-| 3iQ | 53 | 29 | 3 | 4 |
+| broad14 | 53 | 29 | 3 | 4 |
 | equity | 134 | 198 | 5 | 3 |
 
 - **Cause: weak identification, not a coding or optimiser-limit problem.** Rejected fits sit near a unit root (median beta 0.95-0.99 against 0.89-0.96 for accepted fits) with alpha near zero or negative (median -0.05 to -0.08; a few blow-ups between -2e4 and -4e7), and the windows have weak volatility clustering: lag-1 autocorrelation of |r| has a median of 0.08-0.15 in rejected blocks against 0.15-0.18 in accepted ones, and the rejection share falls from 13-40% in the lowest clustering quartiles to 2-5% in the top quartile. Rejection is persistent (lag-1 autocorrelation across blocks 0.40-0.41 crypto, 0.60 equity) and concentrated in calm periods (equity 2013-19 and 2023-24: 25-46% of blocks; crypto 2024: 16-22%).
-- **More iterations do not fix it:** raising the optimiser limit to 1000 or 5000 rescues only 11 of 53 (3iQ), 2 of 21 (core4) and 12 of 134 (equity) non-converged blocks, and none of the 239 alpha <= 0 blocks. The guard is behaving as designed.
-- **Effect on comparisons:** FIGARCH's FZ0 edge over EGARCH (1-day, mean over level and tail) is 2 to 4 times larger on replaced days than on the others (core4 -0.025 vs -0.008; 3iQ -0.083 vs -0.019; equity -0.042 vs -0.023), but it is negative on non-replaced days as well. So part of FIGARCH's advantage over EGARCH is a fallback effect, which is another reason not to read wins over EGARCH as evidence for long memory.
+- **More iterations do not fix it:** raising the optimiser limit to 1000 or 5000 rescues only 11 of 53 (broad14), 2 of 21 (core4) and 12 of 134 (equity) non-converged blocks, and none of the 239 alpha <= 0 blocks. The guard is behaving as designed.
+- **Effect on comparisons:** FIGARCH's FZ0 edge over EGARCH (1-day, mean over level and tail) is 2 to 4 times larger on replaced days than on the others (core4 -0.025 vs -0.008; broad14 -0.083 vs -0.019; equity -0.042 vs -0.023), but it is negative on non-replaced days as well. So part of FIGARCH's advantage over EGARCH is a fallback effect, which is another reason not to read wins over EGARCH as evidence for long memory.
 
-**Empty MCS sets: a bug, fixed.** `backtests.mcs` gave the last surviving model the running p-value instead of 1, so when every other model was eliminated the last survivor could fall below 0.10 and the set came back empty. By the Hansen-Lunde-Nason convention the last survivor has p = 1 and is always in the set. Fixed (`backtests.py`; regression test in `test_backtests.py`), and `mcs.csv` was recomputed for all baseline folders (`recompute_mcs.py`) and the HAR comparison refreshed. Only the six formerly empty cells changed: core4 XRP 10-day 1% param, 3iQ XLM and HBAR 10-day 1% param (all now {EWMA}; every other model is eliminated there, which probably means the arch Student-t tails do worse than EWMA's normal tail there; I did not check this further), and equity GLD 10-day 1% FHS (now {EGARCH}). All other cells and all in-set counts are unchanged, and no headline result is affected.
+**Empty MCS sets: a bug, fixed.** `backtests.mcs` gave the last surviving model the running p-value instead of 1, so when every other model was eliminated the last survivor could fall below 0.10 and the set came back empty. By the Hansen-Lunde-Nason convention the last survivor has p = 1 and is always in the set. Fixed (`backtests.py`; regression test in `test_backtests.py`), and `mcs.csv` was recomputed for all baseline folders (`recompute_mcs.py`) and the HAR comparison refreshed. Only the six formerly empty cells changed: core4 XRP 10-day 1% param, broad14 XLM and HBAR 10-day 1% param (all now {EWMA}; every other model is eliminated there, which probably means the arch Student-t tails do worse than EWMA's normal tail there; I did not check this further), and equity GLD 10-day 1% FHS (now {EGARCH}). All other cells and all in-set counts are unchanged, and no headline result is affected.
 
 
 ---
 ## Addendum 8: full rerun and reproducibility check
 The whole pipeline (baselines, multi-day, HAR-RV, diagnostics, DM/MCS, portfolios, all robustness grids, clip sensitivity, data-flag check, power simulations, multiple-testing accounting) was rerun from the same downloaded data on the final code, with the previous results compared file by file (the backup folders were deleted after the comparison) (`compare_runs.py`, tolerance 1e-9).
 - **Reproduced exactly (1,209 CSV files):** every arch-family (GARCH, GJR, EGARCH, FIGARCH), EWMA, GAS and HAR-RV forecast; 1-day and seeded multi-day backtests, MCS sets, DM tables; all portfolio results, tests and cost curves; diagnostics; and all five power simulations (identical to the last digit, which confirms the settings I used to rerun them).
-- **One model was not reproducible: MS_var.** The statsmodels random start search was not seeded (version 0.15 takes `rng`, not the global NumPy seed that the code set). All 56 MS_var 1-day rows moved between runs (mean FZ0 by up to 0.007; MS_var 3iQ FZ0 -2.0358 to -2.0359 after the fix, and pooled DM p-values against MS_var by up to 0.008). Fixed with `rng=0`, regression test added, and the 3iQ baseline, clip baseline, DM, HAR comparison and multiple-testing tables regenerated; a repeat MS_var run for three assets was identical to 0.0. No headline result changed (3iQ H1: raw p 0.0075, Holm 0.045 in its cell, 0.47 in the full family; 0.054 after clipping).
+- **One model was not reproducible: MS_var.** The statsmodels random start search was not seeded (version 0.15 takes `rng`, not the global NumPy seed that the code set). All 56 MS_var 1-day rows moved between runs (mean FZ0 by up to 0.007; MS_var broad14 FZ0 -2.0358 to -2.0359 after the fix, and pooled DM p-values against MS_var by up to 0.008). Fixed with `rng=0`, regression test added, and the broad14 baseline, clip baseline, DM, HAR comparison and multiple-testing tables regenerated; a repeat MS_var run for three assets was identical to 0.0. No headline result changed (broad14 H1: raw p 0.0075, Holm 0.045 in its cell, 0.47 in the full family; 0.054 after clipping).
 - **Corrected test count:** 10096 (6436 primary, 3660 robustness). The older robustness result files (monthly/quarterly) had no bootstrap-volatility columns, so the first count was too low by 800.
 - All four test files pass (`test_backtests`, `test_portfolio`, `test_models` incl. multi-day and MS_var reproducibility, `test_har`).
 
 
-## Addendum 9: short-memory realised-variance comparators (HAR_DW, AR1_RV), one-day, core4 and 3iQ
+## Addendum 9: short-memory realised-variance comparators (HAR_DW, AR1_RV), one-day, core4 and broad14
 
 Added `HAR_SPECS` in `models.py` (HAR_RV: daily, 5-day, 22-day; HAR_DW: daily and 5-day; AR1_RV: daily only), selected through a `cols` argument of `_har_ols` / `forecast_har` that defaults to the HAR-RV columns. Same OLS on the 500-day window refitted every 20 days, sigma = sqrt(exp(yhat + s2/2)), Student-t and FHS tails, same window-only sigma clip and common sample as HAR_RV. Multi-day use raises `NotImplementedError`. **No existing result changed:** HAR_RV forecasts regenerated for BTC and SOL are identical to the saved files, and `test_models.py`, `test_backtests.py`, `test_portfolio.py` and `test_har.py` (extended with comparator tests) pass. Runs: `results/har_extra_w500` (core4) and `results/har_extra_w500_3iq`; comparison script `run_har_extra.py` (asserts the common-sample T equals HAR_RV's per asset) writes `har_extra_{fz0,beats,cells,dm_pooled,replaced}.csv`. The guard replaced 0% of forecasts for both models.
 
-- **Mean one-day FZ0:** 3iQ FIGARCH -2.0733, HAR-RV -2.1125, HAR_DW -2.1145, AR1_RV -2.1122; core4 -2.2345, -2.2917, -2.2889, -2.2935.
-- **Cells with lower FZ0 than FIGARCH:** HAR_DW 56/56 (3iQ) and 16/16 (core4); AR1_RV 51/56 and 16/16 (HAR-RV 53/56 and 16/16). Against HAR-RV: HAR_DW 33/56 and 6/16; AR1_RV 20/56 and 7/16.
-- **Supplementary multiple-testing family (kept separate from `multiple_testing.csv`, which is unchanged and still totals 10,096):** 32 pooled DM tests (2 universes x 4 level-by-tail cells x {HAR_DW, AR1_RV} x {FIGARCH, HAR_RV}); Holm and Benjamini-Hochberg within universe (16 tests each; sensitivity across all 32). 3 of 32 raw p < 0.05, all against FIGARCH (3iQ 1% param HAR_DW 0.031, AR1_RV 0.034; core4 1% param HAR_DW 0.049); none survives (smallest within-universe Holm 0.49, BH 0.27; across 32: Holm 0.98, BH 0.36). Against HAR-RV the smallest raw p is 0.100. With this family the study ran 10,128 tests in total.
+- **Mean one-day FZ0:** broad14 FIGARCH -2.0733, HAR-RV -2.1125, HAR_DW -2.1145, AR1_RV -2.1122; core4 -2.2345, -2.2917, -2.2889, -2.2935.
+- **Cells with lower FZ0 than FIGARCH:** HAR_DW 56/56 (broad14) and 16/16 (core4); AR1_RV 51/56 and 16/16 (HAR-RV 53/56 and 16/16). Against HAR-RV: HAR_DW 33/56 and 6/16; AR1_RV 20/56 and 7/16.
+- **Supplementary multiple-testing family (kept separate from `multiple_testing.csv`, which is unchanged and still totals 10,096):** 32 pooled DM tests (2 universes x 4 level-by-tail cells x {HAR_DW, AR1_RV} x {FIGARCH, HAR_RV}); Holm and Benjamini-Hochberg within universe (16 tests each; sensitivity across all 32). 3 of 32 raw p < 0.05, all against FIGARCH (broad14 1% param HAR_DW 0.031, AR1_RV 0.034; core4 1% param HAR_DW 0.049); none survives (smallest within-universe Holm 0.49, BH 0.27; across 32: Holm 0.98, BH 0.36). Against HAR-RV the smallest raw p is 0.100. With this family the study ran 10,128 tests in total.
 - **Reading:** a one-lag AR(1) on log realised variance matches the three-lag HAR-RV and is lower than FIGARCH in point estimate, so HAR-RV's advantage over FIGARCH comes from the intraday information, not from long memory or a multi-horizon structure. The differences are not statistically significant.

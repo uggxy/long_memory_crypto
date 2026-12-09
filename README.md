@@ -46,5 +46,15 @@ Short, structurally changing sample; survivorship/hindsight in coin choice; Yaho
   5-minute bars are not included; rebuild them with `fetch_intraday.py` and `build_rv.py`. Use is subject to the Binance Vision
   terms of use (non-commercial).
 - **Large result folders** (per-day forecast files for each run) are not in this repository; see `REPRODUCE.md` for the commands
-  that regenerate them.
+  that regenerate them. [ARCHIVE LINK: add the Zenodo/Release URL here once uploaded]
+
+## What is reproduced exactly, and what is not
+
+- `results/manifest.json` records the SHA256 of every saved result file (1,339 files, 1,328 CSV) from the original run, the raw data
+  files used, package versions, key settings and the logged commands. Most of those result files are in the archive above, not in
+  this repository; the summary tables and figures here are included.
+- A rerun from the same code and the same downloaded data reproduced the saved forecasts, backtests, MCS sets and DM tables
+  exactly (`results/SUMMARY.md`, Addendum on the rerun: 1,209 CSV files compared).
+- Prices are downloaded from Yahoo Finance and depend on the download date; a later download can differ slightly. The raw-data
+  hashes in the manifest identify the files used for the paper.
 - The internal key and result filenames still use `3iq` for backward compatibility.
