@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+statsmodels
+arch>=7.0
+yfinance
+scikit-learn
+joblib

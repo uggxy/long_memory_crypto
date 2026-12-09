@@ -1,0 +1,9 @@
+universe,model,n_cells,beats_FIGARCH,beats_HAR_RV,kupiec_rej,cc_rej
+3iq,HAR_RV,56,53.0,,2,2
+3iq,HAR_DW,56,56.0,33.0,2,3
+3iq,AR1_RV,56,51.0,20.0,3,2
+3iq,FIGARCH_t,56,,3.0,1,8
+core4,HAR_RV,16,16.0,,2,3
+core4,HAR_DW,16,16.0,6.0,2,3
+core4,AR1_RV,16,16.0,7.0,2,1
+core4,FIGARCH_t,16,,0.0,0,4

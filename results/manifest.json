@@ -1,0 +1,208 @@
+{
+ "created_utc": "2026-12-08T09:15:26+00:00",
+ "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+ "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+ "packages": {
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "scipy": "1.18.1",
+  "arch": "9.0.0",
+  "statsmodels": "0.15.0",
+  "scikit-learn": "1.9.1",
+  "joblib": "1.6.0"
+ },
+ "config": {
+  "WINDOW": 1000,
+  "REFIT_EVERY": 20,
+  "ALPHAS": [
+   0.05,
+   0.01
+  ],
+  "TAILS": [
+   "param",
+   "fhs"
+  ],
+  "EWMA_LAMBDA": 0.94,
+  "SIGMA_FLOOR_MULT": 0.1,
+  "SIGMA_CAP_MULT": 3,
+  "STATIONARITY_TOL": 1e-06,
+  "EGARCH_ALPHA_RULE": true,
+  "PORT_COST_BPS": 15,
+  "PORT_WINDOW": 365,
+  "UNIVERSES": {
+   "core4": {
+    "BTC": "BTC-USD",
+    "ETH": "ETH-USD",
+    "SOL": "SOL-USD",
+    "XRP": "XRP-USD"
+   },
+   "3iq": {
+    "BTC": "BTC-USD",
+    "ETH": "ETH-USD",
+    "XRP": "XRP-USD",
+    "SOL": "SOL-USD",
+    "ADA": "ADA-USD",
+    "LINK": "LINK-USD",
+    "AVAX": "AVAX-USD",
+    "XLM": "XLM-USD",
+    "SUI": "SUI20947-USD",
+    "HBAR": "HBAR-USD",
+    "LTC": "LTC-USD",
+    "BCH": "BCH-USD",
+    "UNI": "UNI7083-USD",
+    "AAVE": "AAVE-USD"
+   },
+   "3iq_legacy": {
+    "BTC": "BTC-USD",
+    "ETH": "ETH-USD",
+    "LTC": "LTC-USD",
+    "ADA": "ADA-USD",
+    "LINK": "LINK-USD",
+    "AVAX": "AVAX-USD",
+    "XLM": "XLM-USD",
+    "DOT": "DOT-USD",
+    "SOL": "SOL-USD",
+    "XTZ": "XTZ-USD",
+    "ALGO": "ALGO-USD"
+   },
+   "equity_control": {
+    "SPY": "SPY",
+    "QQQ": "QQQ",
+    "IWM": "IWM",
+    "EFA": "EFA",
+    "EEM": "EEM",
+    "TLT": "TLT",
+    "GLD": "GLD",
+    "DBC": "DBC"
+   }
+  },
+  "UNIVERSE_WMAX": {
+   "core4": 0.5,
+   "3iq": 0.25,
+   "3iq_legacy": 0.3,
+   "equity_control": 0.4
+  },
+  "CLIP_MAD_COINS": []
+ },
+ "raw_files": {
+  "data/raw/3iq/meta.json": {
+   "sha256": "d319144c05d0705201e54db9f50a81d4e14c3c27ad5beaf99699510d75da0782",
+   "bytes": 545
+  },
+  "data/raw/3iq/prices.csv": {
+   "sha256": "c0159703a5678f76aa360f9b9e91bd36b9e900b86f3e44df76d13835ced1929c",
+   "bytes": 701946
+  },
+  "data/raw/3iq/volume.csv": {
+   "sha256": "75bd661152e6ef9e15fbdd0c64596921951d1c45bcf362720f67f4fdbb2d6f2f",
+   "bytes": 440427
+  },
+  "data/raw/equity_control/meta.json": {
+   "sha256": "87c2f60d4052fa3d8933fd0757a3262c0ecdc23d7aac63469bc8cf596b6e2791",
+   "bytes": 375
+  },
+  "data/raw/equity_control/prices.csv": {
+   "sha256": "ba7a5f82124254835d7fbe3f10a3706727f8a3922b6e86c5a4e142aae84bae7e",
+   "bytes": 579257
+  },
+  "data/raw/equity_control/volume.csv": {
+   "sha256": "cef32f9105a2145d75b1799d469d5d237e6e7c6ce601dc7b3442246e6b4b05ae",
+   "bytes": 303656
+  },
+  "data/raw/intraday/meta.json": {
+   "sha256": "535bf6371d60999ae1c5cb0db8d9eccdc1f4c070e5c9afbcc80b898fabf3965c",
+   "bytes": 3078
+  },
+  "data/raw/intraday_rv/close_utc.csv": {
+   "sha256": "7fba58fca4fd1bcf55e66e8f792f6a94d1fad5d71c42c3626435bf66b487c80c",
+   "bytes": 283069
+  },
+  "data/raw/intraday_rv/missing_days.csv": {
+   "sha256": "11989108b618ec4623641bce286099d7acd8ff7e9bf35e9095e724a3fbfef31a",
+   "bytes": 1072
+  },
+  "data/raw/intraday_rv/n_intervals.csv": {
+   "sha256": "84e1d21bddf3c1a81dd7e7c08c3f236e22a7e427d5691b5f34d58bbb20ccc6d8",
+   "bytes": 216953
+  },
+  "data/raw/intraday_rv/rv.csv": {
+   "sha256": "08ac47ef688b6982cea036e3ed059cfa16dc4d694b2b8f94a78dc964dafda264",
+   "bytes": 809043
+  },
+  "data/raw/meta.json": {
+   "sha256": "7c77489ec9823ce2a11879b2e0fafb8591010b390bf49c2268fbb146d8cd2fb7",
+   "bytes": 310
+  },
+  "data/raw/price_masks.json": {
+   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+   "bytes": 2
+  },
+  "data/raw/prices.csv": {
+   "sha256": "afefa73223516cfbdce542fbef535da2750e59b68fd7738a923cdf29a30934dd",
+   "bytes": 194564
+  },
+  "data/raw/volume.csv": {
+   "sha256": "94c31af0ac1e0ddfd7e0fad61d89098e38fe2923893147eb5bb5fe2d65924e19",
+   "bytes": 136507
+  }
+ },
+ "intraday_symbol_dirs": {
+  "AAVEUSDT": {
+   "files": 108,
+   "combined_sha256": "da4d80841013083069b3a4e72225c36ab6810360616d5625f21162e587b49f3f"
+  },
+  "ADAUSDT": {
+   "files": 129,
+   "combined_sha256": "16d3d199f1e8203d9665311b2c9dd33226913dbf72b100c8118e6769c0522c4d"
+  },
+  "AVAXUSDT": {
+   "files": 109,
+   "combined_sha256": "b88aa7e45cb340cedb0261e3bc0ba356b74b0db1332c72162772d7b8cd124f7f"
+  },
+  "BCHUSDT": {
+   "files": 119,
+   "combined_sha256": "c748d785966d7e983030492078144bfa3d0b266f1ef8f870bcebd188c21dd1d2"
+  },
+  "BTCUSDT": {
+   "files": 129,
+   "combined_sha256": "0681a9dd9c04d624f8ee60d8c68ea6d446a8e741e90b87b3055a316f7c145077"
+  },
+  "ETHUSDT": {
+   "files": 129,
+   "combined_sha256": "3235ff3a05bece4de4eb40652488697a283829fa18ef85969433bf6a1921be14"
+  },
+  "HBARUSDT": {
+   "files": 121,
+   "combined_sha256": "c1ee85309f969332ae386d02c48ca03aaec736efa44d5e3811225ac6bed8dc08"
+  },
+  "LINKUSDT": {
+   "files": 129,
+   "combined_sha256": "458075c17faae55e58c3485cee6837c50cf9157bf44d617743c8c49ce646b7b1"
+  },
+  "LTCUSDT": {
+   "files": 129,
+   "combined_sha256": "93e4c7b6b60dfacc7b7f067737d67df798cc49beb7a0e1c8e4ec277923f13c6e"
+  },
+  "SOLUSDT": {
+   "files": 110,
+   "combined_sha256": "4fa7ccff40d798b2e79310d6c23ab50f4f6f39a0cdd7fe31884b43ea18138698"
+  },
+  "SUIUSDT": {
+   "files": 77,
+   "combined_sha256": "627ecc65ed067b2802cf6be22b3baeaf3650d26f4c54c45a9629bce9b0f533e9"
+  },
+  "UNIUSDT": {
+   "files": 109,
+   "combined_sha256": "d9907ee488312ae7443f914eb472f3dbede9d64263a61defe41f8f102171daa7"
+  },
+  "XLMUSDT": {
+   "files": 129,
+   "combined_sha256": "84d6a367b41720bcc4ef7f847ce934f366d3007a2aab89dd44a3f62776037360"
+  },
+  "XRPUSDT": {
+   "files": 129,
+   "combined_sha256": "217a5b2efd5d96d4d9b23371f1c468b15f0e842325d8b44c86669e30e7b53f8a"
+  }
+ },
+ "n_logged_runs": 63
+}

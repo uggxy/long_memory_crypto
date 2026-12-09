@@ -1,0 +1,53 @@
+universe,headline,raw_p,p_holm,p_bh,survives_holm,survives_bh,family
+3iq,"H1: 3iQ 1-day 1% FHS, FIGARCH vs GARCH (pooled DM, FZ0)",0.007517195027037182,0.4660660916763053,0.09875694239699076,False,False,"VaR FZ0 DM, pooled over assets (FIGARCH vs each other model)"
+3iq,"H1: 3iQ 1-day 1% FHS, FIGARCH vs EGARCH (pooled DM, FZ0)",0.008139523981637975,0.4965109628799165,0.09875694239699076,False,False,"VaR FZ0 DM, pooled over assets (FIGARCH vs each other model)"
+core4,"HAR: core4 1-day, FIGARCH vs HAR_RV (pooled DM, FZ0; positive = HAR_RV better)",0.0795301558118533,0.8748317139303863,0.4731434213274994,False,False,"VaR FZ0 DM, FIGARCH vs HAR_RV, pooled"
+core4,"HAR: core4 1-day, FIGARCH vs HAR_RV (pooled DM, FZ0; positive = HAR_RV better)",0.15771447377583314,1.0,0.4731434213274994,False,False,"VaR FZ0 DM, FIGARCH vs HAR_RV, pooled"
+core4,"HAR: core4 1-day, FIGARCH vs HAR_RV (pooled DM, FZ0; positive = HAR_RV better)",0.047757938844583236,0.5730952661349988,0.4731434213274994,False,False,"VaR FZ0 DM, FIGARCH vs HAR_RV, pooled"
+core4,"HAR: core4 1-day, FIGARCH vs HAR_RV (pooled DM, FZ0; positive = HAR_RV better)",0.12543408578976267,1.0,0.4731434213274994,False,False,"VaR FZ0 DM, FIGARCH vs HAR_RV, pooled"
+3iq,"HAR: 3iq 1-day, FIGARCH vs HAR_RV (pooled DM, FZ0; positive = HAR_RV better)",0.03689300396253126,0.4427160475503751,0.23395572215355687,False,False,"VaR FZ0 DM, FIGARCH vs HAR_RV, pooled"
+3iq,"HAR: 3iq 1-day, FIGARCH vs HAR_RV (pooled DM, FZ0; positive = HAR_RV better)",0.11697786107677843,0.9209550278528962,0.23395572215355687,False,False,"VaR FZ0 DM, FIGARCH vs HAR_RV, pooled"
+3iq,"HAR: 3iq 1-day, FIGARCH vs HAR_RV (pooled DM, FZ0; positive = HAR_RV better)",0.04021270690791212,0.4427160475503751,0.23395572215355687,False,False,"VaR FZ0 DM, FIGARCH vs HAR_RV, pooled"
+3iq,"HAR: 3iq 1-day, FIGARCH vs HAR_RV (pooled DM, FZ0; positive = HAR_RV better)",0.14512517005345527,0.9209550278528962,0.2487860058059233,False,False,"VaR FZ0 DM, FIGARCH vs HAR_RV, pooled"
+core4,"H2: core4 FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.049,1.0,0.26133333333333336,False,False,Portfolio Sharpe-difference bootstrap tests
+core4,"H2: core4 FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.12,1.0,0.42666666666666664,False,False,Portfolio Sharpe-difference bootstrap tests
+core4,"H2: core4 FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.0455,1.0,0.26133333333333336,False,False,Portfolio Sharpe-difference bootstrap tests
+core4,"H2: core4 FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.1165,1.0,0.42666666666666664,False,False,Portfolio Sharpe-difference bootstrap tests
+core4,"H2: core4 FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.147,1.0,0.4951578947368421,False,False,Portfolio Sharpe-difference bootstrap tests
+core4,"H2: core4 FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.113,1.0,0.42666666666666664,False,False,Portfolio Sharpe-difference bootstrap tests
+3iq,"H2: 3iq FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.4635,1.0,0.8028695652173913,False,False,Portfolio Sharpe-difference bootstrap tests
+3iq,"H2: 3iq FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.3155,1.0,0.7644,False,False,Portfolio Sharpe-difference bootstrap tests
+3iq,"H2: 3iq FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.476,1.0,0.8028695652173913,False,False,Portfolio Sharpe-difference bootstrap tests
+3iq,"H2: 3iq FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.123,1.0,0.5740000000000001,False,False,Portfolio Sharpe-difference bootstrap tests
+3iq,"H2: 3iq FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.5175,1.0,0.8028695652173913,False,False,Portfolio Sharpe-difference bootstrap tests
+3iq,"H2: 3iq FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.1105,1.0,0.5740000000000001,False,False,Portfolio Sharpe-difference bootstrap tests
+3iq,"H2: 3iq FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.016,1.0,0.3696,False,False,Portfolio Sharpe-difference bootstrap tests
+3iq,"H2: 3iq FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.0485,1.0,0.4526666666666667,False,False,Portfolio Sharpe-difference bootstrap tests
+3iq,"H2: 3iq FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.0145,1.0,0.3696,False,False,Portfolio Sharpe-difference bootstrap tests
+equity_control,"H2: equity_control FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.7875,1.0,0.8076923076923077,False,False,Portfolio Sharpe-difference bootstrap tests
+equity_control,"H2: equity_control FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.102,1.0,0.212,False,False,Portfolio Sharpe-difference bootstrap tests
+equity_control,"H2: equity_control FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.4935,1.0,0.5737142857142857,False,False,Portfolio Sharpe-difference bootstrap tests
+equity_control,"H2: equity_control FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.092,1.0,0.20444444444444443,False,False,Portfolio Sharpe-difference bootstrap tests
+equity_control,"H2: equity_control FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.1315,1.0,0.23909090909090908,False,False,Portfolio Sharpe-difference bootstrap tests
+equity_control,"H2: equity_control FIGARCH-scaled vs LW, Sharpe (IVOL/MINVAR/RP)",0.0685,1.0,0.19199999999999998,False,False,Portfolio Sharpe-difference bootstrap tests
+core4,"H2: core4 FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.2000662868253178,1.0,0.4244593711235085,False,False,Portfolio vol tests: DM on squared returns
+core4,"H2: core4 FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.38445542856893256,1.0,0.6442978354462554,False,False,Portfolio vol tests: DM on squared returns
+core4,"H2: core4 FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.1632470746070651,1.0,0.41945131521113577,False,False,Portfolio vol tests: DM on squared returns
+core4,"H2: core4 FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.594645669059066,1.0,0.7012157570015001,False,False,Portfolio vol tests: DM on squared returns
+core4,"H2: core4 FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.7507071555476676,1.0,0.8391371384737243,False,False,Portfolio vol tests: DM on squared returns
+core4,"H2: core4 FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.5264030460225353,1.0,0.6765113427621668,False,False,Portfolio vol tests: DM on squared returns
+3iq,"H2: 3iq FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.008969175780444871,0.5829964257289166,0.03767053827786846,False,True,Portfolio vol tests: DM on squared returns
+3iq,"H2: 3iq FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.2241081305694277,1.0,0.34861264755244303,False,False,Portfolio vol tests: DM on squared returns
+3iq,"H2: 3iq FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.010509451436643946,0.6620954405085686,0.0401269963944587,False,True,Portfolio vol tests: DM on squared returns
+3iq,"H2: 3iq FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.18698847190313117,1.0,0.31802754646761994,False,False,Portfolio vol tests: DM on squared returns
+3iq,"H2: 3iq FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.6537334211381245,1.0,0.69510895412155,False,False,Portfolio vol tests: DM on squared returns
+3iq,"H2: 3iq FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.19308815321248352,1.0,0.31802754646761994,False,False,Portfolio vol tests: DM on squared returns
+3iq,"H2: 3iq FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.002282549729328842,0.15977848105301895,0.012782278484241516,False,True,Portfolio vol tests: DM on squared returns
+3iq,"H2: 3iq FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.07074867046052558,1.0,0.16061860320767968,False,False,Portfolio vol tests: DM on squared returns
+3iq,"H2: 3iq FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.002525539263678045,0.1742622091937851,0.013259081134309736,False,True,Portfolio vol tests: DM on squared returns
+equity_control,"H2: equity_control FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.008789143946193567,0.24609603049341988,0.027043519834441743,False,True,Portfolio vol tests: DM on squared returns
+equity_control,"H2: equity_control FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.01763027354411384,0.4583871121469598,0.04701406278430357,False,True,Portfolio vol tests: DM on squared returns
+equity_control,"H2: equity_control FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.00016050005440026993,0.0059385020128099875,0.0012851469413840042,True,True,Portfolio vol tests: DM on squared returns
+equity_control,"H2: equity_control FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",3.564038117365165e-05,0.001425615246946066,0.0012851469413840042,True,True,Portfolio vol tests: DM on squared returns
+equity_control,"H2: equity_control FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.732011100799941,1.0,0.8489925639235345,False,False,Portfolio vol tests: DM on squared returns
+equity_control,"H2: equity_control FIGARCH-scaled vs LW, realised vol (DM sq. returns; IVOL/MINVAR/RP)",0.0001927720412076006,0.006747021442266021,0.0012851469413840042,True,True,Portfolio vol tests: DM on squared returns

@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+cache/
+.env
+# raw 5-minute Binance data: rebuild with fetch_intraday.py + build_rv.py
+data/raw/intraday/
+# large per-day forecast runs: archive separately (GitHub Release / Zenodo)
+results/*_w500*/
+results/md_fixed_*/
+results/clip8_*/
+results/rob_*/
+results/robW_*/
+results/har_w500*/
+results/har_extra_w500*/
+results/prev_guard_v1/
+# Yahoo Finance price/volume files: not redistributed; recreate with `run_baseline.py --download`
+data/raw/prices.csv
+data/raw/volume.csv
+data/raw/*/prices.csv
+data/raw/*/volume.csv

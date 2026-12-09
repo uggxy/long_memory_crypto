@@ -1,0 +1,25 @@
+{
+  "source": "Yahoo Finance via yfinance",
+  "universe": "3iq",
+  "tickers": {
+    "BTC": "BTC-USD",
+    "ETH": "ETH-USD",
+    "XRP": "XRP-USD",
+    "SOL": "SOL-USD",
+    "ADA": "ADA-USD",
+    "LINK": "LINK-USD",
+    "AVAX": "AVAX-USD",
+    "XLM": "XLM-USD",
+    "SUI": "SUI20947-USD",
+    "HBAR": "HBAR-USD",
+    "LTC": "LTC-USD",
+    "BCH": "BCH-USD",
+    "UNI": "UNI7083-USD",
+    "AAVE": "AAVE-USD"
+  },
+  "failed": [],
+  "start": "2019-01-01",
+  "end": null,
+  "downloaded_utc": "2026-12-06T08:13:57+00:00",
+  "yfinance_version": "1.8.0"
+}

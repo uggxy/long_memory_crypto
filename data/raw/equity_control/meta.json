@@ -1,0 +1,19 @@
+{
+  "source": "Yahoo Finance via yfinance",
+  "universe": "equity_control",
+  "tickers": {
+    "SPY": "SPY",
+    "QQQ": "QQQ",
+    "IWM": "IWM",
+    "EFA": "EFA",
+    "EEM": "EEM",
+    "TLT": "TLT",
+    "GLD": "GLD",
+    "DBC": "DBC"
+  },
+  "failed": [],
+  "start": "2012-01-01",
+  "end": null,
+  "downloaded_utc": "2026-12-06T09:30:23+00:00",
+  "yfinance_version": "1.8.0"
+}
