@@ -33,6 +33,34 @@ The download dates, tickers and source versions are in the `meta.json` files und
    Outputs: portfolio_results.csv, cost_curve.csv, breakeven.csv (cost at which a scaled covariance stops/starts beating its baseline), tests.csv (DM on squared returns; bootstrap CI for Sharpe differences).
 4. **Power study** (slow, run overnight): `python simulation_power.py --reps 20 --d 0 0.2 0.4 0.6 --T 1800 --jobs 4`
 
+## Data sources and redistribution
+
+- **Daily prices and volume** (Yahoo Finance, via `yfinance`): **not included** in this repository. Recreate them with
+  `python run_baseline.py --universe core4 --download`, and likewise `--universe broad14` and `--universe equity_control`;
+  for the six extra all20 coins use `python all20_fetch.py yahoo`. Results depend on the download date; the `meta.json` files in
+  `data/raw/` record the tickers, source and date used.
+- **Intraday realised variance** (Binance public 5-minute spot klines, USDT pairs, from data.binance.vision): only derived daily
+  series are included (`data/raw/intraday_rv/` and `data/raw/all20/intraday_rv/`: realised variance and interval counts; broad14 also missing-day counts).
+  The raw 5-minute bars and the daily Binance close series (`close_utc.csv`) are **not** redistributed. Rebuild them with
+  `fetch_intraday.py` and `build_rv.py` (all20: `all20_fetch.py binance`); `check_flags.py` and `all20_build.py` read `close_utc.csv`.
+  Use of Binance data is subject to the Binance Vision terms of use (non-commercial).
+- **Large result folders** (per-day forecast files for each run) are not in this repository; `REPRODUCE.md` lists the commands that
+  regenerate them. [ARCHIVE LINK: add the Zenodo/Release URL here once uploaded]
+
+## What is reproduced exactly, and what is not
+
+- `results/manifest.json` records the SHA256 of every saved result file (1,521 files, 1,500 CSV, including the supplementary analyses),
+  the raw data files used, package versions, key settings and the logged commands. Most of those result files are in the archive above,
+  not in this repository; the summary tables and figures here are included.
+- A rerun from the same code and the same downloaded data reproduced the saved forecasts, backtests, MCS sets and DM tables exactly
+  (1,209 CSV files compared before the sample end was moved to 5 December 2026). After that change the pipeline and the supplementary
+  analyses were rerun; `results/extra/old_vs_new_csv_changes.csv` lists every file that changed.
+- Prices are downloaded from Yahoo Finance and depend on the download date; a later download can differ slightly. The raw-data hashes in
+  the manifest identify the files used for the paper.
+- The public name of the 14-coin universe is `broad14`. The internal key and result folder/file names (for example `results/3iq_w500_3iq`)
+  still use `3iq` for backward compatibility; `--universe 3iq` is accepted as a deprecated alias.
+- Superseded working drafts are kept locally in `archive/` (not tracked); the CSV tables are the source of truth.
+
 ## Supplementary analyses (results/extra/ and results/extra/all20/)
 These read the saved main-run forecasts (run steps 1-3 and `REPRODUCE.md` section 2 first) and write only to `results/extra/`. Full commands, runtimes and outputs are in `REPRODUCE.md`, section 6.
 * Cumulative FZ0 loss difference (FIGARCH vs GARCH and vs HAR-RV), with the 1 May-31 Dec 2022 window and a 4 December 2026 sensitivity: `run_extra_cumulative.py`, `run_extra_sensitivity.py`
