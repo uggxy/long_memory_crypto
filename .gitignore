@@ -40,3 +40,6 @@ data/raw/all20/volume.csv
 data/raw/all20/intraday/
 data/raw/all20/intraday_rv_new6/
 data/raw/all20/intraday_rv/close_utc.csv
+
+# Binance daily close prices (not redistributed; regenerate with build_rv.py)
+data/raw/intraday_rv/close_utc.csv
