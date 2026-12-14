@@ -86,5 +86,4 @@ once it has max(window, pwindow) days of history. Using today's constituents is 
 * GPH on |r| is biased upward for highly persistent short-memory GARCH; compare with a simulated GARCH benchmark before claiming long memory.
 * Every run is appended to results/spec_log.jsonl (specification log, guards against data-snooping criticism). `--synthetic` is for code testing only.
 
-## Limits to state in the paper
-Short, structurally changing sample; survivorship/hindsight in coin choice; Yahoo aggregate prices; simplified costs; results depend on crash episodes in the window; multi-day tests have few non-overlapping observations.
+
