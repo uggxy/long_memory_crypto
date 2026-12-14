@@ -20,3 +20,23 @@ data/raw/prices.csv
 data/raw/volume.csv
 data/raw/*/prices.csv
 data/raw/*/volume.csv
+
+# ---- submission housekeeping ----
+# superseded drafts (see archive/README.md), old-run backups and caches
+archive/
+longmem_results_before_dec5_cut/
+cache_before_dec5/
+prev_guard_v1/
+cache/
+# forecast caches / per-day forecast files of the supplementary analyses (regenerate with the run_extra_*.py / run_all20_*.py scripts)
+results/extra/*_forecasts/
+results/extra/all20/forecasts/
+results/extra/all20/cache/
+# all20 raw data: Yahoo prices and Binance 5-minute archives are not redistributed; scripts download them
+data/raw/all20/new6_prices.csv
+data/raw/all20/new6_volume.csv
+data/raw/all20/prices.csv
+data/raw/all20/volume.csv
+data/raw/all20/intraday/
+data/raw/all20/intraday_rv_new6/
+data/raw/all20/intraday_rv/close_utc.csv

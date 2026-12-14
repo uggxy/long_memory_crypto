@@ -17,6 +17,10 @@ for d in sorted((raw / "intraday").glob("*USDT")):
     h = hashlib.sha256()
     for z in sorted(d.glob("*.zip")): h.update(z.name.encode()); h.update(sha(z).encode())
     dirs[d.name] = dict(files=len(list(d.glob("*.zip"))), combined_sha256=h.hexdigest())
+for d in sorted((raw / "all20" / "intraday").glob("*USDT")):      # all20: Binance 5m archives of the six new coins
+    h = hashlib.sha256()
+    for z in sorted(d.glob("*.zip")): h.update(z.name.encode()); h.update(sha(z).encode())
+    dirs["all20/" + d.name] = dict(files=len(list(d.glob("*.zip"))), combined_sha256=h.hexdigest())
 import importlib.metadata as md
 pk = {x: md.version(x) for x in ("numpy", "pandas", "scipy", "arch", "statsmodels", "scikit-learn", "joblib") if x}
 cfg = {k: getattr(config, k) for k in ("WINDOW", "REFIT_EVERY", "ALPHAS", "TAILS", "EWMA_LAMBDA", "SIGMA_FLOOR_MULT", "SIGMA_CAP_MULT", "STATIONARITY_TOL", "EGARCH_ALPHA_RULE", "PORT_COST_BPS", "PORT_WINDOW", "UNIVERSES", "UNIVERSE_WMAX", "CLIP_MAD_COINS")}

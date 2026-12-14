@@ -14,7 +14,7 @@ M,RP,GARCH_t_scaled,LW,never,
 M,RP,FIGARCH_t_scaled,LW,never,
 M,RP,FIGARCH_t_scaled,EWMA_scaled,never,
 M,RP,FIGARCH_t_scaled,GARCH_t_scaled,dominates,
-M,MINCVAR,EWMA_scaled,sample,better below,35.05045954742937
+M,MINCVAR,EWMA_scaled,sample,better below,25.863236203414097
 M,MINCVAR,GARCH_t_scaled,sample,never,
 M,MINCVAR,FIGARCH_t_scaled,sample,never,
 M,MINCVAR,FIGARCH_t_scaled,EWMA_scaled,never,

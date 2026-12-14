@@ -1,0 +1,12 @@
+all20 run log (2026-12-14)
+commands, in order:
+  .venv/bin/python all20_fetch.py yahoo      # Yahoo daily prices, six new coins -> data/raw/all20/new6_*
+  .venv/bin/python all20_fetch.py binance    # Binance 5m klines + build_rv.py (about 2 min)
+  .venv/bin/python all20_build.py            # combined prices/volume/RV, Yahoo-vs-Binance cross-check, sample table
+  .venv/bin/python run_all20_oneday.py --jobs 10 --check    # part A, 50 s
+  .venv/bin/python run_all20_portfolio.py                   # part B, 19 s
+  .venv/bin/python make_manifest.py
+
+failures: none. skipped: POL has no 1,000-day run (813 returns < 1,250); no weekly portfolios (not requested).
+details: run_log_oneday.txt, run_log_portfolio.txt
+python 3.14.7 numpy 2.5.5 pandas 3.1.2 arch 9.0.0 statsmodels 0.15.0 yfinance 1.8.0

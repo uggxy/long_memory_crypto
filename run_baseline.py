@@ -31,7 +31,7 @@ res_dir = Path("results") / (a.tag + ("_SYNTHETIC" if a.synthetic else "") + (""
 if a.synthetic:
     px = data.synthetic_prices(universe=a.universe, start=config.UNIVERSE_START[a.universe]); print("!! SYNTHETIC DATA: results are meaningless")
 else:
-    px = data.download(a.universe) if a.download else data.load_prices(a.universe)
+    px = data.download(a.universe).loc[:config.SAMPLE_END] if a.download else data.load_prices(a.universe)
     vp = data.raw_dir(a.universe) / "volume.csv"; vol = pd.read_csv(vp, index_col=0, parse_dates=True) if vp.exists() else None
     q = data.quality_report(px, vol, cal); q.to_csv(res_dir / "data_quality.csv"); print(q.to_string())
 

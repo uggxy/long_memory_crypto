@@ -2,7 +2,20 @@
 
 ## Install and test
     pip install -r requirements.txt
-    python test_backtests.py && python test_portfolio.py && python test_models.py
+    python test_backtests.py && python test_portfolio.py && python test_models.py && python test_har.py && python test_hygarch.py
+
+Python 3.14; exact package versions in `requirements.lock.txt`.
+
+## Sample end and data vintage
+Every sample ends on **5 December 2026** (`config.SAMPLE_END`); it is applied when the raw files are read, so the raw files themselves are never edited. The Yahoo bar for 6 December was a partial day and is dropped.
+
+| Data | Downloaded | Used through |
+|---|---|---|
+| broad14 / core4 Yahoo daily prices (14 coins) | 6 December 2026 | 5 December 2026 |
+| broad14 Binance 5-minute data (realised variance) | 6 December 2026 | 5 December 2026 |
+| six additional all20 coins (NEAR, APT, DOT, ICP, POL, FIL): Yahoo prices and Binance 5-minute data | 14 December 2026 | 5 December 2026 |
+
+The download dates, tickers and source versions are in the `meta.json` files under `data/raw/`; a later download can differ slightly.
 
 ## Pipeline (run in this order)
 1. **Data + VaR/CVaR backtests** (downloads on first run with --download; data cached in data/raw/<universe>/)
@@ -20,8 +33,16 @@
    Outputs: portfolio_results.csv, cost_curve.csv, breakeven.csv (cost at which a scaled covariance stops/starts beating its baseline), tests.csv (DM on squared returns; bootstrap CI for Sharpe differences).
 4. **Power study** (slow, run overnight): `python simulation_power.py --reps 20 --d 0 0.2 0.4 0.6 --T 1800 --jobs 4`
 
+## Supplementary analyses (results/extra/ and results/extra/all20/)
+These read the saved main-run forecasts (run steps 1-3 and `REPRODUCE.md` section 2 first) and write only to `results/extra/`. Full commands, runtimes and outputs are in `REPRODUCE.md`, section 6.
+* Cumulative FZ0 loss difference (FIGARCH vs GARCH and vs HAR-RV), with the 1 May-31 Dec 2022 window and a 4 December 2026 sensitivity: `run_extra_cumulative.py`, `run_extra_sensitivity.py`
+* Second long-memory model, HYGARCH(1,d,1): `run_extra_second_lm.py` (model in `hygarch.py`, tested by `test_hygarch.py`)
+* 1,000-day estimation window: `run_extra_window1000.py`
+* all20 robustness universe (broad14 + NEAR, APT, DOT, ICP, POL, FIL; one-day forecasts at 500 and 1,000 days, and portfolios): `all20_fetch.py`, `all20_build.py`, `run_all20_oneday.py`, `run_all20_portfolio.py`
+
 ## Universes (config.py)
-`core4` (BTC ETH SOL XRP); `broad14`: 14 of the 20 CoinDesk 20 constituents (weights dated 12 March 2025); hindsight bias; the six excluded coins are NEAR, APT, DOT, ICP, POL, FIL (not added). The internal key and result filenames still use `3iq` for backward compatibility. Data start 2019-01-02 for 8 coins; first out-of-sample date at window 500 is 2020-05-16 for those, later for coins with shorter history);
+`core4` (BTC ETH SOL XRP); `broad14`: 14 of the 20 CoinDesk 20 constituents (weights dated 12 March 2025); hindsight bias; the six remaining constituents (NEAR, APT, DOT, ICP, POL, FIL) are added only in the `all20` robustness universe. The internal key and result filenames still use `3iq` for backward compatibility. Data start 2019-01-02 for 8 coins; first out-of-sample date at window 500 is 2020-05-16 for those, later for coins with shorter history);
+`all20` (robustness only): broad14 plus NEAR, APT, DOT, ICP, POL, FIL, i.e. all 20 CoinDesk 20 constituents (weights dated 12 March 2025); POL starts on 2024-09-13 (after the MATIC-to-POL migration, no stitching) and FIL on 2020-10-15 (mainnet launch);
 `3iq_legacy` (2022 Global Cryptoasset Fund holdings); `equity_control`. Dynamic universe: a coin enters a portfolio
 once it has max(window, pwindow) days of history. Using today's constituents is a survivorship/hindsight choice: state it.
 
@@ -35,26 +56,3 @@ once it has max(window, pwindow) days of history. Using today's constituents is 
 
 ## Limits to state in the paper
 Short, structurally changing sample; survivorship/hindsight in coin choice; Yahoo aggregate prices; simplified costs; results depend on crash episodes in the window; multi-day tests have few non-overlapping observations.
-
-## Data sources and redistribution
-
-- **Daily prices and volume** (Yahoo Finance, via `yfinance`): **not included** in this repository. Recreate them with
-  `python run_baseline.py --universe core4 --download`, and likewise `--universe broad14` and `--universe equity_control`.
-  Results depend on the download date; the `meta.json` files in `data/raw/` record the tickers, source and date used.
-- **Intraday realised variance** (Binance public 5-minute spot klines, USDT pairs, from data.binance.vision): only the derived
-  daily series are included (`data/raw/intraday_rv/`: realised variance, UTC close, interval counts, missing days). The raw
-  5-minute bars are not included; rebuild them with `fetch_intraday.py` and `build_rv.py`. Use is subject to the Binance Vision
-  terms of use (non-commercial).
-- **Large result folders** (per-day forecast files for each run) are not in this repository; see `REPRODUCE.md` for the commands
-  that regenerate them. [ARCHIVE LINK: add the Zenodo/Release URL here once uploaded]
-
-## What is reproduced exactly, and what is not
-
-- `results/manifest.json` records the SHA256 of every saved result file (1,339 files, 1,328 CSV) from the original run, the raw data
-  files used, package versions, key settings and the logged commands. Most of those result files are in the archive above, not in
-  this repository; the summary tables and figures here are included.
-- A rerun from the same code and the same downloaded data reproduced the saved forecasts, backtests, MCS sets and DM tables
-  exactly (`results/SUMMARY.md`, Addendum on the rerun: 1,209 CSV files compared).
-- Prices are downloaded from Yahoo Finance and depend on the download date; a later download can differ slightly. The raw-data
-  hashes in the manifest identify the files used for the paper.
-- The internal key and result filenames still use `3iq` for backward compatibility.

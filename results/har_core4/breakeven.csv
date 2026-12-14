@@ -38,7 +38,7 @@ M,MINCVAR,GARCH_t_scaled,sample,never,
 M,MINCVAR,FIGARCH_t_scaled,sample,never,
 M,MINCVAR,HAR_RV_scaled,sample,never,
 M,MINCVAR,FIGARCH_t_scaled,GARCH_t_scaled,dominates,
-M,MINCVAR,FIGARCH_t_scaled,HAR_RV_scaled,better below,50.973876576031856
+M,MINCVAR,FIGARCH_t_scaled,HAR_RV_scaled,better below,51.63574194813793
 Q,IVOL,GARCH_t_scaled,LW,never,
 Q,IVOL,FIGARCH_t_scaled,LW,never,
 Q,IVOL,HAR_RV_scaled,LW,never,

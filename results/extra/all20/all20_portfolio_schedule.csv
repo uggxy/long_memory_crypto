@@ -1,0 +1,5 @@
+universe,freq,hold_days,n_rebalances,first_rebalance,eligible_min,eligible_max,vol_sources
+all20,M,31,79,2020-05-16,8,20,"{'reused': 14, 'fitted': 6}"
+all20,Q,91,26,2020-05-16,8,20,"{'reused': 14, 'fitted': 6}"
+broad14_ref,M,31,79,2020-05-16,8,14,{'reused': 14}
+broad14_ref,Q,91,26,2020-05-16,8,14,{'reused': 14}

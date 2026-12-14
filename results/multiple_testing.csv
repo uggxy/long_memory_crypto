@@ -7,11 +7,11 @@ core4,"VaR FZ0 DM, FIGARCH vs HAR_RV, per asset",dm_fig_vs_har_p,48,3,1,1
 core4,"VaR FZ0 DM, FIGARCH vs HAR_RV, pooled",p,12,1,0,0
 core4,Portfolio Sharpe-difference bootstrap tests,d_sharpe_p,64,12,0,0
 core4,Portfolio vol tests: DM on squared returns,dm_sqret_p,64,6,2,2
-core4,Portfolio vol tests: block-bootstrap log vol ratio,dlogvol_p,64,8,2,4
+core4,Portfolio vol tests: block-bootstrap log vol ratio,dlogvol_p,64,8,2,2
 core4,Robustness grids: Sharpe-difference tests,d_sharpe_p,200,29,0,0
 core4,Robustness grids: vol tests (DM on squared returns),dm_sqret_p,200,23,0,0
 core4,Robustness grids: vol tests (bootstrap),dlogvol_p,200,22,0,0
-3iq,"VaR FZ0 DM, per asset (FIGARCH vs each other model)",p,896,100,7,15
+3iq,"VaR FZ0 DM, per asset (FIGARCH vs each other model)",p,896,98,7,15
 3iq,"VaR FZ0 DM, pooled over assets (FIGARCH vs each other model)",p,64,16,1,2
 3iq,"Kupiec UC, per cell (asset x model x horizon x level x tail), incl. HAR_RV",kupiec_p,1232,102,5,9
 3iq,"Christoffersen CC, per cell (asset x model x horizon x level x tail), incl. HAR_RV",cc_p,1232,102,5,5
@@ -19,10 +19,10 @@ core4,Robustness grids: vol tests (bootstrap),dlogvol_p,200,22,0,0
 3iq,"VaR FZ0 DM, FIGARCH vs HAR_RV, pooled",p,12,2,0,0
 3iq,Portfolio Sharpe-difference bootstrap tests,d_sharpe_p,84,9,0,0
 3iq,Portfolio vol tests: DM on squared returns,dm_sqret_p,84,31,10,23
-3iq,Portfolio vol tests: block-bootstrap log vol ratio,dlogvol_p,84,30,7,20
-3iq,Robustness grids: Sharpe-difference tests,d_sharpe_p,1020,48,0,0
+3iq,Portfolio vol tests: block-bootstrap log vol ratio,dlogvol_p,84,30,6,20
+3iq,Robustness grids: Sharpe-difference tests,d_sharpe_p,1020,49,0,0
 3iq,Robustness grids: vol tests (DM on squared returns),dm_sqret_p,1020,261,6,121
-3iq,Robustness grids: vol tests (bootstrap),dlogvol_p,1020,262,39,89
+3iq,Robustness grids: vol tests (bootstrap),dlogvol_p,1020,263,36,109
 equity_control,"VaR FZ0 DM, per asset (FIGARCH vs each other model)",p,384,47,4,10
 equity_control,"VaR FZ0 DM, pooled over assets (FIGARCH vs each other model)",p,48,8,1,3
 equity_control,"Kupiec UC, per cell (asset x model x horizon x level x tail), incl. HAR_RV",kupiec_p,480,199,60,152

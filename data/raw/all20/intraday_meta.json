@@ -1,0 +1,39 @@
+{
+ "source": "Binance public data (data.binance.vision), spot 5m klines, UTC",
+ "downloaded": "2026-12-14",
+ "counts": {
+  "APTUSDT": {
+   "missing": 45,
+   "ok": 92
+  },
+  "DOTUSDT": {
+   "missing": 19,
+   "ok": 118
+  },
+  "FILUSDT": {
+   "missing": 21,
+   "ok": 116
+  },
+  "ICPUSDT": {
+   "missing": 28,
+   "ok": 109
+  },
+  "NEARUSDT": {
+   "missing": 21,
+   "ok": 116
+  },
+  "POLUSDT": {
+   "missing": 68,
+   "ok": 69
+  }
+ },
+ "failed": {
+  "APTUSDT": [],
+  "DOTUSDT": [],
+  "FILUSDT": [],
+  "ICPUSDT": [],
+  "NEARUSDT": [],
+  "POLUSDT": []
+ },
+ "note": "USDT-quoted, not USD; SHA256 verified against .CHECKSUM"
+}

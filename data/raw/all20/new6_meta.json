@@ -1,0 +1,52 @@
+{
+ "source": "Yahoo Finance via yfinance",
+ "tickers": {
+  "NEAR": "NEAR-USD",
+  "APT": "APT21794-USD",
+  "DOT": "DOT-USD",
+  "ICP": "ICP-USD",
+  "POL": "POL28321-USD",
+  "FIL": "FIL-USD"
+ },
+ "series": {
+  "NEAR": {
+   "ticker": "NEAR-USD",
+   "first": "2020-10-14",
+   "last": "2026-12-14",
+   "n": 2252
+  },
+  "APT": {
+   "ticker": "APT21794-USD",
+   "first": "2022-10-19",
+   "last": "2026-12-14",
+   "n": 1517
+  },
+  "DOT": {
+   "ticker": "DOT-USD",
+   "first": "2020-08-20",
+   "last": "2026-12-14",
+   "n": 2307
+  },
+  "ICP": {
+   "ticker": "ICP-USD",
+   "first": "2021-05-10",
+   "last": "2026-12-14",
+   "n": 2044
+  },
+  "POL": {
+   "ticker": "POL28321-USD",
+   "first": "2023-10-30",
+   "last": "2026-12-14",
+   "n": 1141
+  },
+  "FIL": {
+   "ticker": "FIL-USD",
+   "first": "2019-01-01",
+   "last": "2026-12-14",
+   "n": 2904
+  }
+ },
+ "downloaded_utc": "2026-12-14T06:34:43+00:00",
+ "yfinance_version": "1.8.0",
+ "note": "last (partial) bar(s) after 2026-12-05 are dropped at read time by config.SAMPLE_END"
+}

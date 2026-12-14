@@ -1,0 +1,19 @@
+freq,rule,cov,sharpe_diff,ann_vol_diff,cvar95_diff,ann_turnover_diff,d_sharpe_diff,d_sharpe_p_diff,dm_sqret_p_diff,dm_sqret_stat_diff
+M,IVOL,LW,0.0,0.0,0.0,0.0,,,,
+M,IVOL,FIGARCH_t_scaled,0.0,0.0,0.0,0.0,,,,
+M,MINVAR,LW,0.0,0.0,0.0,0.0,,,,
+M,MINVAR,FIGARCH_t_scaled,0.0,0.0,0.0,0.0,,,,
+M,RP,LW,0.0,0.0,0.0,0.0,,,,
+M,RP,FIGARCH_t_scaled,0.0,0.0,0.0,0.0,,,,
+Q,IVOL,LW,0.0,0.0,0.0,0.0,,,,
+Q,IVOL,FIGARCH_t_scaled,0.0,0.0,0.0,0.0,,,,
+Q,MINVAR,LW,0.0,0.0,0.0,0.0,,,,
+Q,MINVAR,FIGARCH_t_scaled,0.0,0.0,0.0,0.0,,,,
+Q,RP,LW,0.0,0.0,0.0,0.0,,,,
+Q,RP,FIGARCH_t_scaled,0.0,0.0,0.0,0.0,,,,
+M,IVOL,test FIGARCH-LW,,,,,0.0,0.0,0.0,0.0
+M,MINVAR,test FIGARCH-LW,,,,,0.0,0.0,0.0,0.0
+M,RP,test FIGARCH-LW,,,,,0.0,0.0,0.0,0.0
+Q,IVOL,test FIGARCH-LW,,,,,0.0,0.0,0.0,0.0
+Q,MINVAR,test FIGARCH-LW,,,,,0.0,0.0,0.0,0.0
+Q,RP,test FIGARCH-LW,,,,,0.0,0.0,0.0,0.0

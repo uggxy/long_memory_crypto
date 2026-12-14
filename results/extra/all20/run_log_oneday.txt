@@ -1,0 +1,20 @@
+refit check BTC FIGARCH_t max rel diff sigma 0.0
+refit check BTC GJR_t max rel diff sigma 0.0
+refit check SOL FIGARCH_t max rel diff sigma 0.0
+refit check SOL GJR_t max rel diff sigma 0.0
+refit check UNI FIGARCH_t max rel diff sigma 0.0
+refit check UNI GJR_t max rel diff sigma 0.0
+elapsed 50s
+                                                      check  alpha  tail  T_mine  T_existing  gap_mine  gap_existing  p_mine  p_existing  max_abs_gap_diff  p_diff
+          500d FIGARCH-HAR vs results/har_dm_pooled_3iq.csv   0.05 param    2395        2395   0.02875       0.02875 0.03683     0.03683               0.0     0.0
+1000d FIGARCH-GARCH_t vs results/extra/table_window1000.csv   0.05 param    1895        1895  -0.01175      -0.01175 0.00102     0.00102               0.0     0.0
+ 1000d FIGARCH-HAR_RV vs results/extra/table_window1000.csv   0.05 param    1895        1895   0.01763       0.01763 0.21548     0.21548               0.0     0.0
+          500d FIGARCH-HAR vs results/har_dm_pooled_3iq.csv   0.05   fhs    2395        2395   0.02277       0.02277 0.11646     0.11646               0.0     0.0
+1000d FIGARCH-GARCH_t vs results/extra/table_window1000.csv   0.05   fhs    1895        1895  -0.01398      -0.01398 0.00006     0.00006               0.0     0.0
+ 1000d FIGARCH-HAR_RV vs results/extra/table_window1000.csv   0.05   fhs    1895        1895   0.01792       0.01792 0.23001     0.23001               0.0     0.0
+          500d FIGARCH-HAR vs results/har_dm_pooled_3iq.csv   0.01 param    2395        2395   0.06001       0.06001 0.04031     0.04031               0.0     0.0
+1000d FIGARCH-GARCH_t vs results/extra/table_window1000.csv   0.01 param    1895        1895  -0.01943      -0.01943 0.00110     0.00110               0.0     0.0
+ 1000d FIGARCH-HAR_RV vs results/extra/table_window1000.csv   0.01 param    1895        1895   0.03712       0.03712 0.22171     0.22171               0.0     0.0
+          500d FIGARCH-HAR vs results/har_dm_pooled_3iq.csv   0.01   fhs    2395        2395   0.04727       0.04727 0.14508     0.14508               0.0     0.0
+1000d FIGARCH-GARCH_t vs results/extra/table_window1000.csv   0.01   fhs    1895        1895  -0.02354      -0.02354 0.00043     0.00043               0.0     0.0
+ 1000d FIGARCH-HAR_RV vs results/extra/table_window1000.csv   0.01   fhs    1895        1895   0.04882       0.04882 0.16579     0.16579               0.0     0.0

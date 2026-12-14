@@ -1,0 +1,1329 @@
+file,status,cells,text_diff,diff_1e6,diff_3dp,diff_2dp
+3iq_w500_3iq/backtest_summary.csv,changed,7056.0,0.0,2703.0,1122.0,561.0
+3iq_w500_3iq/data_quality.csv,changed,154.0,14.0,28.0,15.0,15.0
+3iq_w500_3iq/dm_fz0.csv,changed,3696.0,0.0,1683.0,889.0,531.0
+3iq_w500_3iq/dm_fz0_pooled.csv,changed,240.0,0.0,120.0,61.0,31.0
+3iq_w500_3iq/forecast_AAVE_EGARCH_t_h1.csv,"shape (2255, 13)->(2254, 13)",,,,,
+3iq_w500_3iq/forecast_AAVE_EWMA_h1.csv,"shape (2255, 13)->(2254, 13)",,,,,
+3iq_w500_3iq/forecast_AAVE_FIGARCH_t_h1.csv,"shape (2255, 13)->(2254, 13)",,,,,
+3iq_w500_3iq/forecast_AAVE_GARCH_t_h1.csv,"shape (2255, 13)->(2254, 13)",,,,,
+3iq_w500_3iq/forecast_AAVE_GAS_t_h1.csv,"shape (2255, 13)->(2254, 13)",,,,,
+3iq_w500_3iq/forecast_AAVE_GJR_t_h1.csv,"shape (2255, 13)->(2254, 13)",,,,,
+3iq_w500_3iq/forecast_AAVE_MS_var_h1.csv,"shape (2255, 13)->(2254, 13)",,,,,
+3iq_w500_3iq/forecast_ADA_EGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_ADA_EWMA_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_ADA_FIGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_ADA_GARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_ADA_GAS_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_ADA_GJR_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_ADA_MS_var_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_AVAX_EGARCH_t_h1.csv,"shape (2268, 13)->(2267, 13)",,,,,
+3iq_w500_3iq/forecast_AVAX_EWMA_h1.csv,"shape (2268, 13)->(2267, 13)",,,,,
+3iq_w500_3iq/forecast_AVAX_FIGARCH_t_h1.csv,"shape (2268, 13)->(2267, 13)",,,,,
+3iq_w500_3iq/forecast_AVAX_GARCH_t_h1.csv,"shape (2268, 13)->(2267, 13)",,,,,
+3iq_w500_3iq/forecast_AVAX_GAS_t_h1.csv,"shape (2268, 13)->(2267, 13)",,,,,
+3iq_w500_3iq/forecast_AVAX_GJR_t_h1.csv,"shape (2268, 13)->(2267, 13)",,,,,
+3iq_w500_3iq/forecast_AVAX_MS_var_h1.csv,"shape (2268, 13)->(2267, 13)",,,,,
+3iq_w500_3iq/forecast_BCH_EGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_BCH_EWMA_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_BCH_FIGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_BCH_GARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_BCH_GAS_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_BCH_GJR_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_BCH_MS_var_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_BTC_EGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_BTC_EWMA_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_BTC_FIGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_BTC_GARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_BTC_GAS_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_BTC_GJR_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_BTC_MS_var_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_ETH_EGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_ETH_EWMA_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_ETH_FIGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_ETH_GARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_ETH_GAS_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_ETH_GJR_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_ETH_MS_var_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_HBAR_EGARCH_t_h1.csv,"shape (2637, 13)->(2636, 13)",,,,,
+3iq_w500_3iq/forecast_HBAR_EWMA_h1.csv,"shape (2637, 13)->(2636, 13)",,,,,
+3iq_w500_3iq/forecast_HBAR_FIGARCH_t_h1.csv,"shape (2637, 13)->(2636, 13)",,,,,
+3iq_w500_3iq/forecast_HBAR_GARCH_t_h1.csv,"shape (2637, 13)->(2636, 13)",,,,,
+3iq_w500_3iq/forecast_HBAR_GAS_t_h1.csv,"shape (2637, 13)->(2636, 13)",,,,,
+3iq_w500_3iq/forecast_HBAR_GJR_t_h1.csv,"shape (2637, 13)->(2636, 13)",,,,,
+3iq_w500_3iq/forecast_HBAR_MS_var_h1.csv,"shape (2637, 13)->(2636, 13)",,,,,
+3iq_w500_3iq/forecast_LINK_EGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_LINK_EWMA_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_LINK_FIGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_LINK_GARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_LINK_GAS_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_LINK_GJR_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_LINK_MS_var_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_LTC_EGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_LTC_EWMA_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_LTC_FIGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_LTC_GARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_LTC_GAS_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_LTC_GJR_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_LTC_MS_var_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_SOL_EGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+3iq_w500_3iq/forecast_SOL_EWMA_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+3iq_w500_3iq/forecast_SOL_FIGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+3iq_w500_3iq/forecast_SOL_GARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+3iq_w500_3iq/forecast_SOL_GAS_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+3iq_w500_3iq/forecast_SOL_GJR_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+3iq_w500_3iq/forecast_SOL_MS_var_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+3iq_w500_3iq/forecast_SUI_EGARCH_t_h1.csv,"shape (1313, 13)->(1312, 13)",,,,,
+3iq_w500_3iq/forecast_SUI_EWMA_h1.csv,"shape (1313, 13)->(1312, 13)",,,,,
+3iq_w500_3iq/forecast_SUI_FIGARCH_t_h1.csv,"shape (1313, 13)->(1312, 13)",,,,,
+3iq_w500_3iq/forecast_SUI_GARCH_t_h1.csv,"shape (1313, 13)->(1312, 13)",,,,,
+3iq_w500_3iq/forecast_SUI_GAS_t_h1.csv,"shape (1313, 13)->(1312, 13)",,,,,
+3iq_w500_3iq/forecast_SUI_GJR_t_h1.csv,"shape (1313, 13)->(1312, 13)",,,,,
+3iq_w500_3iq/forecast_SUI_MS_var_h1.csv,"shape (1313, 13)->(1312, 13)",,,,,
+3iq_w500_3iq/forecast_UNI_EGARCH_t_h1.csv,"shape (2270, 13)->(2269, 13)",,,,,
+3iq_w500_3iq/forecast_UNI_EWMA_h1.csv,"shape (2270, 13)->(2269, 13)",,,,,
+3iq_w500_3iq/forecast_UNI_FIGARCH_t_h1.csv,"shape (2270, 13)->(2269, 13)",,,,,
+3iq_w500_3iq/forecast_UNI_GARCH_t_h1.csv,"shape (2270, 13)->(2269, 13)",,,,,
+3iq_w500_3iq/forecast_UNI_GAS_t_h1.csv,"shape (2270, 13)->(2269, 13)",,,,,
+3iq_w500_3iq/forecast_UNI_GJR_t_h1.csv,"shape (2270, 13)->(2269, 13)",,,,,
+3iq_w500_3iq/forecast_UNI_MS_var_h1.csv,"shape (2270, 13)->(2269, 13)",,,,,
+3iq_w500_3iq/forecast_XLM_EGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_XLM_EWMA_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_XLM_FIGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_XLM_GARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_XLM_GAS_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_XLM_GJR_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_XLM_MS_var_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_XRP_EGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_XRP_EWMA_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_XRP_FIGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_XRP_GARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_XRP_GAS_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_XRP_GJR_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/forecast_XRP_MS_var_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+3iq_w500_3iq/mcs.csv,"shape (56, 20)->(56, 20)",,,,,
+clip8_3iq/M/horizon_vol_EWMA.csv,changed,1185.0,0.0,43.0,0.0,0.0
+clip8_3iq/M/horizon_vol_FIGARCH_t.csv,changed,1185.0,0.0,121.0,2.0,0.0
+clip8_3iq/M/horizon_vol_GARCH_t.csv,changed,1185.0,0.0,129.0,0.0,0.0
+clip8_3iq/Q/horizon_vol_EWMA.csv,changed,390.0,0.0,14.0,0.0,0.0
+clip8_3iq/Q/horizon_vol_FIGARCH_t.csv,changed,390.0,0.0,41.0,1.0,0.0
+clip8_3iq/Q/horizon_vol_GARCH_t.csv,changed,390.0,0.0,42.0,1.0,0.0
+clip8_3iq/W/horizon_vol_EWMA.csv,changed,5130.0,0.0,186.0,5.0,0.0
+clip8_3iq/W/horizon_vol_FIGARCH_t.csv,changed,5130.0,0.0,554.0,4.0,0.0
+clip8_3iq/W/horizon_vol_GARCH_t.csv,changed,5130.0,0.0,532.0,2.0,0.0
+clip8_3iq/breakeven.csv,changed,360.0,2.0,10.0,10.0,10.0
+clip8_3iq/cost_curve.csv,changed,3840.0,0.0,1833.0,967.0,220.0
+clip8_3iq/portfolio_results.csv,changed,1500.0,0.0,878.0,142.0,28.0
+clip8_3iq/tests.csv,changed,900.0,0.0,634.0,332.0,115.0
+clip8_md_3iq/backtest_summary.csv,changed,12096.0,0.0,1014.0,506.0,300.0
+clip8_md_3iq/data_quality.csv,changed,154.0,14.0,28.0,15.0,15.0
+clip8_md_3iq/dm_fz0.csv,changed,6160.0,0.0,790.0,444.0,253.0
+clip8_md_3iq/dm_fz0_pooled.csv,changed,400.0,0.0,183.0,119.0,74.0
+clip8_md_3iq/forecast_AAVE_EGARCH_t_h10.csv,same,2450.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_AAVE_EGARCH_t_h5.csv,"shape (351, 14)->(350, 14)",,,,,
+clip8_md_3iq/forecast_AAVE_EWMA_h10.csv,same,2450.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_AAVE_EWMA_h5.csv,"shape (351, 14)->(350, 14)",,,,,
+clip8_md_3iq/forecast_AAVE_FIGARCH_t_h10.csv,same,2450.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_AAVE_FIGARCH_t_h5.csv,"shape (351, 14)->(350, 14)",,,,,
+clip8_md_3iq/forecast_AAVE_GARCH_t_h10.csv,same,2450.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_AAVE_GARCH_t_h5.csv,"shape (351, 14)->(350, 14)",,,,,
+clip8_md_3iq/forecast_AAVE_GAS_t_h10.csv,same,2450.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_AAVE_GAS_t_h5.csv,"shape (351, 14)->(350, 14)",,,,,
+clip8_md_3iq/forecast_AAVE_GJR_t_h10.csv,same,2450.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_AAVE_GJR_t_h5.csv,"shape (351, 14)->(350, 14)",,,,,
+clip8_md_3iq/forecast_ADA_EGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ADA_EGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ADA_EWMA_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ADA_EWMA_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ADA_FIGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ADA_FIGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ADA_GARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ADA_GARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ADA_GAS_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ADA_GAS_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ADA_GJR_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ADA_GJR_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_AVAX_EGARCH_t_h10.csv,changed,2464.0,0.0,540.0,7.0,1.0
+clip8_md_3iq/forecast_AVAX_EGARCH_t_h5.csv,changed,4942.0,0.0,1025.0,10.0,1.0
+clip8_md_3iq/forecast_AVAX_EWMA_h10.csv,changed,2464.0,0.0,276.0,3.0,0.0
+clip8_md_3iq/forecast_AVAX_EWMA_h5.csv,changed,4942.0,0.0,506.0,10.0,1.0
+clip8_md_3iq/forecast_AVAX_FIGARCH_t_h10.csv,changed,2464.0,0.0,535.0,9.0,5.0
+clip8_md_3iq/forecast_AVAX_FIGARCH_t_h5.csv,changed,4942.0,0.0,1021.0,13.0,1.0
+clip8_md_3iq/forecast_AVAX_GARCH_t_h10.csv,changed,2464.0,0.0,556.0,6.0,6.0
+clip8_md_3iq/forecast_AVAX_GARCH_t_h5.csv,changed,4942.0,0.0,1063.0,23.0,7.0
+clip8_md_3iq/forecast_AVAX_GAS_t_h10.csv,changed,2464.0,0.0,558.0,7.0,0.0
+clip8_md_3iq/forecast_AVAX_GAS_t_h5.csv,changed,4942.0,0.0,1070.0,15.0,1.0
+clip8_md_3iq/forecast_AVAX_GJR_t_h10.csv,changed,2464.0,0.0,568.0,7.0,0.0
+clip8_md_3iq/forecast_AVAX_GJR_t_h5.csv,changed,4942.0,0.0,1055.0,12.0,0.0
+clip8_md_3iq/forecast_BCH_EGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BCH_EGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BCH_EWMA_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BCH_EWMA_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BCH_FIGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BCH_FIGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BCH_GARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BCH_GARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BCH_GAS_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BCH_GAS_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BCH_GJR_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BCH_GJR_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BTC_EGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BTC_EGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BTC_EWMA_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BTC_EWMA_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BTC_FIGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BTC_FIGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BTC_GARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BTC_GARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BTC_GAS_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BTC_GAS_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BTC_GJR_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_BTC_GJR_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ETH_EGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ETH_EGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ETH_EWMA_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ETH_EWMA_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ETH_FIGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ETH_FIGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ETH_GARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ETH_GARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ETH_GAS_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ETH_GAS_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ETH_GJR_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_ETH_GJR_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_HBAR_EGARCH_t_h10.csv,changed,2982.0,0.0,1278.0,53.0,18.0
+clip8_md_3iq/forecast_HBAR_EGARCH_t_h5.csv,changed,5978.0,0.0,2413.0,86.0,20.0
+clip8_md_3iq/forecast_HBAR_EWMA_h10.csv,changed,2982.0,0.0,763.0,23.0,2.0
+clip8_md_3iq/forecast_HBAR_EWMA_h5.csv,changed,5978.0,0.0,1387.0,22.0,4.0
+clip8_md_3iq/forecast_HBAR_FIGARCH_t_h10.csv,changed,2982.0,0.0,1295.0,74.0,19.0
+clip8_md_3iq/forecast_HBAR_FIGARCH_t_h5.csv,changed,5978.0,0.0,2496.0,77.0,18.0
+clip8_md_3iq/forecast_HBAR_GARCH_t_h10.csv,changed,2982.0,0.0,1270.0,68.0,22.0
+clip8_md_3iq/forecast_HBAR_GARCH_t_h5.csv,changed,5978.0,0.0,2456.0,88.0,19.0
+clip8_md_3iq/forecast_HBAR_GAS_t_h10.csv,changed,2982.0,0.0,1539.0,295.0,60.0
+clip8_md_3iq/forecast_HBAR_GAS_t_h5.csv,changed,5978.0,0.0,2784.0,320.0,64.0
+clip8_md_3iq/forecast_HBAR_GJR_t_h10.csv,changed,2982.0,0.0,1302.0,54.0,17.0
+clip8_md_3iq/forecast_HBAR_GJR_t_h5.csv,changed,5978.0,0.0,2432.0,62.0,19.0
+clip8_md_3iq/forecast_LINK_EGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LINK_EGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LINK_EWMA_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LINK_EWMA_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LINK_FIGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LINK_FIGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LINK_GARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LINK_GARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LINK_GAS_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LINK_GAS_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LINK_GJR_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LINK_GJR_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LTC_EGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LTC_EGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LTC_EWMA_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LTC_EWMA_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LTC_FIGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LTC_FIGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LTC_GARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LTC_GARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LTC_GAS_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LTC_GAS_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LTC_GJR_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_LTC_GJR_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SOL_EGARCH_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SOL_EGARCH_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SOL_EWMA_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SOL_EWMA_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SOL_FIGARCH_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SOL_FIGARCH_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SOL_GARCH_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SOL_GARCH_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SOL_GAS_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SOL_GAS_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SOL_GJR_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SOL_GJR_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SUI_EGARCH_t_h10.csv,same,1134.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SUI_EGARCH_t_h5.csv,same,2268.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SUI_EWMA_h10.csv,same,1134.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SUI_EWMA_h5.csv,same,2268.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SUI_FIGARCH_t_h10.csv,same,1134.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SUI_FIGARCH_t_h5.csv,same,2268.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SUI_GARCH_t_h10.csv,same,1134.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SUI_GARCH_t_h5.csv,same,2268.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SUI_GAS_t_h10.csv,same,1134.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SUI_GAS_t_h5.csv,same,2268.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SUI_GJR_t_h10.csv,same,1134.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_SUI_GJR_t_h5.csv,same,2268.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_UNI_EGARCH_t_h10.csv,"shape (177, 14)->(176, 14)",,,,,
+clip8_md_3iq/forecast_UNI_EGARCH_t_h5.csv,"shape (354, 14)->(353, 14)",,,,,
+clip8_md_3iq/forecast_UNI_EWMA_h10.csv,"shape (177, 14)->(176, 14)",,,,,
+clip8_md_3iq/forecast_UNI_EWMA_h5.csv,"shape (354, 14)->(353, 14)",,,,,
+clip8_md_3iq/forecast_UNI_FIGARCH_t_h10.csv,"shape (177, 14)->(176, 14)",,,,,
+clip8_md_3iq/forecast_UNI_FIGARCH_t_h5.csv,"shape (354, 14)->(353, 14)",,,,,
+clip8_md_3iq/forecast_UNI_GARCH_t_h10.csv,"shape (177, 14)->(176, 14)",,,,,
+clip8_md_3iq/forecast_UNI_GARCH_t_h5.csv,"shape (354, 14)->(353, 14)",,,,,
+clip8_md_3iq/forecast_UNI_GAS_t_h10.csv,"shape (177, 14)->(176, 14)",,,,,
+clip8_md_3iq/forecast_UNI_GAS_t_h5.csv,"shape (354, 14)->(353, 14)",,,,,
+clip8_md_3iq/forecast_UNI_GJR_t_h10.csv,"shape (177, 14)->(176, 14)",,,,,
+clip8_md_3iq/forecast_UNI_GJR_t_h5.csv,"shape (354, 14)->(353, 14)",,,,,
+clip8_md_3iq/forecast_XLM_EGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_XLM_EGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_XLM_EWMA_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_XLM_EWMA_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_XLM_FIGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_XLM_FIGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_XLM_GARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_XLM_GARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_XLM_GAS_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_XLM_GAS_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_XLM_GJR_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_XLM_GJR_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+clip8_md_3iq/forecast_XRP_EGARCH_t_h10.csv,changed,3346.0,0.0,2350.0,450.0,160.0
+clip8_md_3iq/forecast_XRP_EGARCH_t_h5.csv,changed,6706.0,0.0,4630.0,519.0,194.0
+clip8_md_3iq/forecast_XRP_EWMA_h10.csv,changed,3346.0,0.0,1529.0,85.0,7.0
+clip8_md_3iq/forecast_XRP_EWMA_h5.csv,changed,6706.0,0.0,2904.0,174.0,12.0
+clip8_md_3iq/forecast_XRP_FIGARCH_t_h10.csv,changed,3346.0,0.0,2338.0,244.0,45.0
+clip8_md_3iq/forecast_XRP_FIGARCH_t_h5.csv,changed,6706.0,0.0,4551.0,346.0,79.0
+clip8_md_3iq/forecast_XRP_GARCH_t_h10.csv,changed,3346.0,0.0,2315.0,314.0,96.0
+clip8_md_3iq/forecast_XRP_GARCH_t_h5.csv,changed,6706.0,0.0,4524.0,294.0,48.0
+clip8_md_3iq/forecast_XRP_GAS_t_h10.csv,changed,3346.0,0.0,2380.0,1020.0,296.0
+clip8_md_3iq/forecast_XRP_GAS_t_h5.csv,changed,6706.0,0.0,4743.0,1986.0,538.0
+clip8_md_3iq/forecast_XRP_GJR_t_h10.csv,changed,3346.0,0.0,2333.0,263.0,60.0
+clip8_md_3iq/forecast_XRP_GJR_t_h5.csv,changed,6706.0,0.0,4526.0,309.0,49.0
+clip8_md_3iq/mcs.csv,"shape (108, 18)->(108, 18)",,,,,
+clip8_w500_3iq/backtest_summary.csv,changed,7056.0,0.0,2852.0,1132.0,572.0
+clip8_w500_3iq/data_quality.csv,changed,154.0,14.0,28.0,15.0,15.0
+clip8_w500_3iq/dm_fz0.csv,changed,3696.0,0.0,1684.0,905.0,532.0
+clip8_w500_3iq/dm_fz0_pooled.csv,changed,240.0,0.0,120.0,63.0,33.0
+clip8_w500_3iq/forecast_AAVE_EGARCH_t_h1.csv,"shape (2255, 13)->(2254, 13)",,,,,
+clip8_w500_3iq/forecast_AAVE_EWMA_h1.csv,"shape (2255, 13)->(2254, 13)",,,,,
+clip8_w500_3iq/forecast_AAVE_FIGARCH_t_h1.csv,"shape (2255, 13)->(2254, 13)",,,,,
+clip8_w500_3iq/forecast_AAVE_GARCH_t_h1.csv,"shape (2255, 13)->(2254, 13)",,,,,
+clip8_w500_3iq/forecast_AAVE_GAS_t_h1.csv,"shape (2255, 13)->(2254, 13)",,,,,
+clip8_w500_3iq/forecast_AAVE_GJR_t_h1.csv,"shape (2255, 13)->(2254, 13)",,,,,
+clip8_w500_3iq/forecast_AAVE_MS_var_h1.csv,"shape (2255, 13)->(2254, 13)",,,,,
+clip8_w500_3iq/forecast_ADA_EGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_ADA_EWMA_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_ADA_FIGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_ADA_GARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_ADA_GAS_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_ADA_GJR_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_ADA_MS_var_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_AVAX_EGARCH_t_h1.csv,"shape (2268, 13)->(2267, 13)",,,,,
+clip8_w500_3iq/forecast_AVAX_EWMA_h1.csv,"shape (2268, 13)->(2267, 13)",,,,,
+clip8_w500_3iq/forecast_AVAX_FIGARCH_t_h1.csv,"shape (2268, 13)->(2267, 13)",,,,,
+clip8_w500_3iq/forecast_AVAX_GARCH_t_h1.csv,"shape (2268, 13)->(2267, 13)",,,,,
+clip8_w500_3iq/forecast_AVAX_GAS_t_h1.csv,"shape (2268, 13)->(2267, 13)",,,,,
+clip8_w500_3iq/forecast_AVAX_GJR_t_h1.csv,"shape (2268, 13)->(2267, 13)",,,,,
+clip8_w500_3iq/forecast_AVAX_MS_var_h1.csv,"shape (2268, 13)->(2267, 13)",,,,,
+clip8_w500_3iq/forecast_BCH_EGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_BCH_EWMA_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_BCH_FIGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_BCH_GARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_BCH_GAS_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_BCH_GJR_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_BCH_MS_var_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_BTC_EGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_BTC_EWMA_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_BTC_FIGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_BTC_GARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_BTC_GAS_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_BTC_GJR_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_BTC_MS_var_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_ETH_EGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_ETH_EWMA_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_ETH_FIGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_ETH_GARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_ETH_GAS_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_ETH_GJR_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_ETH_MS_var_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_HBAR_EGARCH_t_h1.csv,"shape (2637, 13)->(2636, 13)",,,,,
+clip8_w500_3iq/forecast_HBAR_EWMA_h1.csv,"shape (2637, 13)->(2636, 13)",,,,,
+clip8_w500_3iq/forecast_HBAR_FIGARCH_t_h1.csv,"shape (2637, 13)->(2636, 13)",,,,,
+clip8_w500_3iq/forecast_HBAR_GARCH_t_h1.csv,"shape (2637, 13)->(2636, 13)",,,,,
+clip8_w500_3iq/forecast_HBAR_GAS_t_h1.csv,"shape (2637, 13)->(2636, 13)",,,,,
+clip8_w500_3iq/forecast_HBAR_GJR_t_h1.csv,"shape (2637, 13)->(2636, 13)",,,,,
+clip8_w500_3iq/forecast_HBAR_MS_var_h1.csv,"shape (2637, 13)->(2636, 13)",,,,,
+clip8_w500_3iq/forecast_LINK_EGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_LINK_EWMA_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_LINK_FIGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_LINK_GARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_LINK_GAS_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_LINK_GJR_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_LINK_MS_var_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_LTC_EGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_LTC_EWMA_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_LTC_FIGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_LTC_GARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_LTC_GAS_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_LTC_GJR_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_LTC_MS_var_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_SOL_EGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+clip8_w500_3iq/forecast_SOL_EWMA_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+clip8_w500_3iq/forecast_SOL_FIGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+clip8_w500_3iq/forecast_SOL_GARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+clip8_w500_3iq/forecast_SOL_GAS_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+clip8_w500_3iq/forecast_SOL_GJR_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+clip8_w500_3iq/forecast_SOL_MS_var_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+clip8_w500_3iq/forecast_SUI_EGARCH_t_h1.csv,"shape (1313, 13)->(1312, 13)",,,,,
+clip8_w500_3iq/forecast_SUI_EWMA_h1.csv,"shape (1313, 13)->(1312, 13)",,,,,
+clip8_w500_3iq/forecast_SUI_FIGARCH_t_h1.csv,"shape (1313, 13)->(1312, 13)",,,,,
+clip8_w500_3iq/forecast_SUI_GARCH_t_h1.csv,"shape (1313, 13)->(1312, 13)",,,,,
+clip8_w500_3iq/forecast_SUI_GAS_t_h1.csv,"shape (1313, 13)->(1312, 13)",,,,,
+clip8_w500_3iq/forecast_SUI_GJR_t_h1.csv,"shape (1313, 13)->(1312, 13)",,,,,
+clip8_w500_3iq/forecast_SUI_MS_var_h1.csv,"shape (1313, 13)->(1312, 13)",,,,,
+clip8_w500_3iq/forecast_UNI_EGARCH_t_h1.csv,"shape (2270, 13)->(2269, 13)",,,,,
+clip8_w500_3iq/forecast_UNI_EWMA_h1.csv,"shape (2270, 13)->(2269, 13)",,,,,
+clip8_w500_3iq/forecast_UNI_FIGARCH_t_h1.csv,"shape (2270, 13)->(2269, 13)",,,,,
+clip8_w500_3iq/forecast_UNI_GARCH_t_h1.csv,"shape (2270, 13)->(2269, 13)",,,,,
+clip8_w500_3iq/forecast_UNI_GAS_t_h1.csv,"shape (2270, 13)->(2269, 13)",,,,,
+clip8_w500_3iq/forecast_UNI_GJR_t_h1.csv,"shape (2270, 13)->(2269, 13)",,,,,
+clip8_w500_3iq/forecast_UNI_MS_var_h1.csv,"shape (2270, 13)->(2269, 13)",,,,,
+clip8_w500_3iq/forecast_XLM_EGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_XLM_EWMA_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_XLM_FIGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_XLM_GARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_XLM_GAS_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_XLM_GJR_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_XLM_MS_var_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_XRP_EGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_XRP_EWMA_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_XRP_FIGARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_XRP_GARCH_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_XRP_GAS_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_XRP_GJR_t_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/forecast_XRP_MS_var_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+clip8_w500_3iq/mcs.csv,"shape (56, 20)->(56, 20)",,,,,
+core4_w500/backtest_summary.csv,changed,1440.0,0.0,562.0,207.0,106.0
+core4_w500/data_quality.csv,changed,44.0,4.0,8.0,4.0,4.0
+core4_w500/dm_fz0.csv,changed,704.0,0.0,324.0,157.0,90.0
+core4_w500/dm_fz0_pooled.csv,changed,160.0,0.0,74.0,43.0,20.0
+core4_w500/forecast_BTC_EGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_BTC_EWMA_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_BTC_FIGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_BTC_GARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_BTC_GJR_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_ETH_EGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_ETH_EWMA_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_ETH_FIGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_ETH_GARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_ETH_GJR_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_SOL_EGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_SOL_EWMA_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_SOL_FIGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_SOL_GARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_SOL_GJR_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_XRP_EGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_XRP_EWMA_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_XRP_FIGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_XRP_GARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/forecast_XRP_GJR_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500/mcs.csv,"shape (16, 16)->(16, 16)",,,,,
+core4_w500_noalpha/backtest_summary.csv,changed,1440.0,0.0,562.0,205.0,105.0
+core4_w500_noalpha/data_quality.csv,changed,44.0,4.0,8.0,4.0,4.0
+core4_w500_noalpha/forecast_BTC_EGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_BTC_EWMA_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_BTC_FIGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_BTC_GARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_BTC_GJR_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_ETH_EGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_ETH_EWMA_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_ETH_FIGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_ETH_GARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_ETH_GJR_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_SOL_EGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_SOL_EWMA_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_SOL_FIGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_SOL_GARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_SOL_GJR_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_XRP_EGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_XRP_EWMA_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_XRP_FIGARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_XRP_GARCH_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/forecast_XRP_GJR_t_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+core4_w500_noalpha/mcs.csv,"shape (16, 16)->(16, 16)",,,,,
+data_flags.csv,same,333.0,0.0,0.0,0.0,0.0
+diagnostics_3iq/memory_diagnostics.csv,changed,112.0,2.0,54.0,49.0,23.0
+diagnostics_3iq/rolling_d.csv,same,6330.0,0.0,0.0,0.0,0.0
+diagnostics_core4/memory_diagnostics.csv,changed,32.0,0.0,16.0,16.0,7.0
+diagnostics_core4/rolling_d.csv,same,325.0,0.0,0.0,0.0,0.0
+diagnostics_equity_control/memory_diagnostics.csv,changed,64.0,2.0,0.0,0.0,0.0
+diagnostics_equity_control/rolling_d.csv,same,981.0,0.0,0.0,0.0,0.0
+egarch_rejects_3iq.csv,same,19123.0,0.0,0.0,0.0,0.0
+egarch_rejects_core4.csv,same,5044.0,0.0,0.0,0.0,0.0
+egarch_rejects_equity_control.csv,same,16952.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/backtest_summary.csv,same,2880.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/data_quality.csv,same,88.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/dm_fz0.csv,same,1408.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/dm_fz0_pooled.csv,same,160.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_DBC_EGARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_DBC_EWMA_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_DBC_FIGARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_DBC_GARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_DBC_GJR_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_EEM_EGARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_EEM_EWMA_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_EEM_FIGARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_EEM_GARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_EEM_GJR_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_EFA_EGARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_EFA_EWMA_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_EFA_FIGARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_EFA_GARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_EFA_GJR_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_GLD_EGARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_GLD_EWMA_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_GLD_FIGARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_GLD_GARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_GLD_GJR_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_IWM_EGARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_IWM_EWMA_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_IWM_FIGARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_IWM_GARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_IWM_GJR_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_QQQ_EGARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_QQQ_EWMA_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_QQQ_FIGARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_QQQ_GARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_QQQ_GJR_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_SPY_EGARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_SPY_EWMA_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_SPY_FIGARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_SPY_GARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_SPY_GJR_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_TLT_EGARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_TLT_EWMA_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_TLT_FIGARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_TLT_GARCH_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/forecast_TLT_GJR_t_h1.csv,same,48776.0,0.0,0.0,0.0,0.0
+eq_w500_equity_control/mcs.csv,same,512.0,0.0,0.0,0.0,0.0
+har_3iq/M/horizon_vol_FIGARCH_t.csv,same,1185.0,0.0,0.0,0.0,0.0
+har_3iq/M/horizon_vol_GARCH_t.csv,same,1185.0,0.0,0.0,0.0,0.0
+har_3iq/M/horizon_vol_HAR_RV.csv,same,1185.0,0.0,0.0,0.0,0.0
+har_3iq/Q/horizon_vol_FIGARCH_t.csv,same,390.0,0.0,0.0,0.0,0.0
+har_3iq/Q/horizon_vol_GARCH_t.csv,same,390.0,0.0,0.0,0.0,0.0
+har_3iq/Q/horizon_vol_HAR_RV.csv,same,390.0,0.0,0.0,0.0,0.0
+har_3iq/W/horizon_vol_FIGARCH_t.csv,same,5130.0,0.0,0.0,0.0,0.0
+har_3iq/W/horizon_vol_GARCH_t.csv,same,5130.0,0.0,0.0,0.0,0.0
+har_3iq/W/horizon_vol_HAR_RV.csv,same,5130.0,0.0,0.0,0.0,0.0
+har_3iq/breakeven.csv,changed,360.0,0.0,3.0,3.0,3.0
+har_3iq/cost_curve.csv,changed,3840.0,0.0,1440.0,992.0,201.0
+har_3iq/portfolio_results.csv,changed,1500.0,0.0,180.0,124.0,24.0
+har_3iq/tests.csv,changed,900.0,0.0,628.0,324.0,131.0
+har_compare_3iq.csv,changed,3864.0,0.0,1152.0,657.0,259.0
+har_compare_core4.csv,changed,1104.0,0.0,272.0,121.0,33.0
+har_core4/M/horizon_vol_FIGARCH_t.csv,same,320.0,0.0,0.0,0.0,0.0
+har_core4/M/horizon_vol_GARCH_t.csv,same,320.0,0.0,0.0,0.0,0.0
+har_core4/M/horizon_vol_HAR_RV.csv,same,320.0,0.0,0.0,0.0,0.0
+har_core4/Q/horizon_vol_FIGARCH_t.csv,same,105.0,0.0,0.0,0.0,0.0
+har_core4/Q/horizon_vol_GARCH_t.csv,same,105.0,0.0,0.0,0.0,0.0
+har_core4/Q/horizon_vol_HAR_RV.csv,same,105.0,0.0,0.0,0.0,0.0
+har_core4/W/horizon_vol_FIGARCH_t.csv,same,1375.0,0.0,0.0,0.0,0.0
+har_core4/W/horizon_vol_GARCH_t.csv,same,1375.0,0.0,0.0,0.0,0.0
+har_core4/W/horizon_vol_HAR_RV.csv,same,1375.0,0.0,0.0,0.0,0.0
+har_core4/breakeven.csv,changed,360.0,0.0,1.0,1.0,1.0
+har_core4/cost_curve.csv,changed,3840.0,0.0,1440.0,975.0,753.0
+har_core4/portfolio_results.csv,changed,900.0,0.0,180.0,122.0,100.0
+har_core4/tests.csv,changed,900.0,0.0,644.0,327.0,127.0
+har_dm_pooled_3iq.csv,changed,120.0,0.0,48.0,31.0,17.0
+har_dm_pooled_core4.csv,changed,120.0,0.0,16.0,10.0,4.0
+har_extra_beats.csv,same,56.0,0.0,0.0,0.0,0.0
+har_extra_cells.csv,changed,1584.0,0.0,1220.0,544.0,174.0
+har_extra_dm_pooled.csv,changed,448.0,0.0,197.0,128.0,42.0
+har_extra_fz0.csv,changed,80.0,0.0,40.0,6.0,0.0
+har_extra_replaced.csv,changed,216.0,0.0,36.0,36.0,36.0
+har_extra_w500/backtest_summary.csv,changed,576.0,0.0,211.0,95.0,40.0
+har_extra_w500/data_quality.csv,changed,44.0,4.0,8.0,4.0,4.0
+har_extra_w500/forecast_BTC_AR1_RV_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+har_extra_w500/forecast_BTC_HAR_DW_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+har_extra_w500/forecast_ETH_AR1_RV_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+har_extra_w500/forecast_ETH_HAR_DW_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+har_extra_w500/forecast_SOL_AR1_RV_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+har_extra_w500/forecast_SOL_HAR_DW_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+har_extra_w500/forecast_XRP_AR1_RV_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+har_extra_w500/forecast_XRP_HAR_DW_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+har_extra_w500/mcs.csv,changed,160.0,0.0,80.0,54.0,44.0
+har_extra_w500_3iq/backtest_summary.csv,changed,2016.0,0.0,719.0,341.0,162.0
+har_extra_w500_3iq/data_quality.csv,changed,154.0,14.0,28.0,15.0,15.0
+har_extra_w500_3iq/forecast_AAVE_AR1_RV_h1.csv,"shape (2255, 13)->(2254, 13)",,,,,
+har_extra_w500_3iq/forecast_AAVE_HAR_DW_h1.csv,"shape (2255, 13)->(2254, 13)",,,,,
+har_extra_w500_3iq/forecast_ADA_AR1_RV_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_extra_w500_3iq/forecast_ADA_HAR_DW_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_extra_w500_3iq/forecast_AVAX_AR1_RV_h1.csv,"shape (2268, 13)->(2267, 13)",,,,,
+har_extra_w500_3iq/forecast_AVAX_HAR_DW_h1.csv,"shape (2268, 13)->(2267, 13)",,,,,
+har_extra_w500_3iq/forecast_BCH_AR1_RV_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_extra_w500_3iq/forecast_BCH_HAR_DW_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_extra_w500_3iq/forecast_BTC_AR1_RV_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_extra_w500_3iq/forecast_BTC_HAR_DW_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_extra_w500_3iq/forecast_ETH_AR1_RV_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_extra_w500_3iq/forecast_ETH_HAR_DW_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_extra_w500_3iq/forecast_HBAR_AR1_RV_h1.csv,"shape (2637, 13)->(2636, 13)",,,,,
+har_extra_w500_3iq/forecast_HBAR_HAR_DW_h1.csv,"shape (2637, 13)->(2636, 13)",,,,,
+har_extra_w500_3iq/forecast_LINK_AR1_RV_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_extra_w500_3iq/forecast_LINK_HAR_DW_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_extra_w500_3iq/forecast_LTC_AR1_RV_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_extra_w500_3iq/forecast_LTC_HAR_DW_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_extra_w500_3iq/forecast_SOL_AR1_RV_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+har_extra_w500_3iq/forecast_SOL_HAR_DW_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+har_extra_w500_3iq/forecast_SUI_AR1_RV_h1.csv,"shape (1313, 13)->(1312, 13)",,,,,
+har_extra_w500_3iq/forecast_SUI_HAR_DW_h1.csv,"shape (1313, 13)->(1312, 13)",,,,,
+har_extra_w500_3iq/forecast_UNI_AR1_RV_h1.csv,"shape (2270, 13)->(2269, 13)",,,,,
+har_extra_w500_3iq/forecast_UNI_HAR_DW_h1.csv,"shape (2270, 13)->(2269, 13)",,,,,
+har_extra_w500_3iq/forecast_XLM_AR1_RV_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_extra_w500_3iq/forecast_XLM_HAR_DW_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_extra_w500_3iq/forecast_XRP_AR1_RV_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_extra_w500_3iq/forecast_XRP_HAR_DW_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_extra_w500_3iq/mcs.csv,changed,560.0,2.0,270.0,171.0,134.0
+har_mcs_3iq.csv,changed,2296.0,0.0,203.0,95.0,79.0
+har_mcs_core4.csv,changed,672.0,0.0,48.0,19.0,17.0
+har_portfolio_table.csv,changed,672.0,0.0,493.0,320.0,158.0
+har_table_3iq.csv,changed,252.0,0.0,64.0,29.0,10.0
+har_table_core4.csv,changed,252.0,0.0,24.0,11.0,4.0
+har_w500/backtest_summary.csv,changed,864.0,0.0,107.0,48.0,19.0
+har_w500/data_quality.csv,changed,44.0,4.0,8.0,4.0,4.0
+har_w500/forecast_BTC_HAR_RV_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+har_w500/forecast_BTC_HAR_RV_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+har_w500/forecast_BTC_HAR_RV_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+har_w500/forecast_ETH_HAR_RV_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+har_w500/forecast_ETH_HAR_RV_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+har_w500/forecast_ETH_HAR_RV_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+har_w500/forecast_SOL_HAR_RV_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+har_w500/forecast_SOL_HAR_RV_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+har_w500/forecast_SOL_HAR_RV_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+har_w500/forecast_XRP_HAR_RV_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+har_w500/forecast_XRP_HAR_RV_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+har_w500/forecast_XRP_HAR_RV_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+har_w500/mcs.csv,same,,,,,
+har_w500_3iq/backtest_summary.csv,changed,3024.0,0.0,459.0,242.0,123.0
+har_w500_3iq/data_quality.csv,changed,154.0,14.0,28.0,15.0,15.0
+har_w500_3iq/forecast_AAVE_HAR_RV_h1.csv,"shape (2255, 13)->(2254, 13)",,,,,
+har_w500_3iq/forecast_AAVE_HAR_RV_h10.csv,same,2450.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_AAVE_HAR_RV_h5.csv,"shape (351, 14)->(350, 14)",,,,,
+har_w500_3iq/forecast_ADA_HAR_RV_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_w500_3iq/forecast_ADA_HAR_RV_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_ADA_HAR_RV_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_AVAX_HAR_RV_h1.csv,"shape (2268, 13)->(2267, 13)",,,,,
+har_w500_3iq/forecast_AVAX_HAR_RV_h10.csv,same,2464.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_AVAX_HAR_RV_h5.csv,same,4942.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_BCH_HAR_RV_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_w500_3iq/forecast_BCH_HAR_RV_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_BCH_HAR_RV_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_BTC_HAR_RV_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_w500_3iq/forecast_BTC_HAR_RV_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_BTC_HAR_RV_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_ETH_HAR_RV_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_w500_3iq/forecast_ETH_HAR_RV_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_ETH_HAR_RV_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_HBAR_HAR_RV_h1.csv,"shape (2637, 13)->(2636, 13)",,,,,
+har_w500_3iq/forecast_HBAR_HAR_RV_h10.csv,same,2982.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_HBAR_HAR_RV_h5.csv,same,5978.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_LINK_HAR_RV_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_w500_3iq/forecast_LINK_HAR_RV_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_LINK_HAR_RV_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_LTC_HAR_RV_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_w500_3iq/forecast_LTC_HAR_RV_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_LTC_HAR_RV_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_SOL_HAR_RV_h1.csv,"shape (2431, 13)->(2430, 13)",,,,,
+har_w500_3iq/forecast_SOL_HAR_RV_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_SOL_HAR_RV_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_SUI_HAR_RV_h1.csv,"shape (1313, 13)->(1312, 13)",,,,,
+har_w500_3iq/forecast_SUI_HAR_RV_h10.csv,same,1134.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_SUI_HAR_RV_h5.csv,same,2268.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_UNI_HAR_RV_h1.csv,"shape (2270, 13)->(2269, 13)",,,,,
+har_w500_3iq/forecast_UNI_HAR_RV_h10.csv,"shape (177, 14)->(176, 14)",,,,,
+har_w500_3iq/forecast_UNI_HAR_RV_h5.csv,"shape (354, 14)->(353, 14)",,,,,
+har_w500_3iq/forecast_XLM_HAR_RV_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_w500_3iq/forecast_XLM_HAR_RV_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_XLM_HAR_RV_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_XRP_HAR_RV_h1.csv,"shape (2896, 13)->(2895, 13)",,,,,
+har_w500_3iq/forecast_XRP_HAR_RV_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+har_w500_3iq/forecast_XRP_HAR_RV_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+har_w500_3iq/mcs.csv,same,,,,,
+md_fixed_3iq/backtest_summary.csv,changed,12096.0,0.0,596.0,426.0,272.0
+md_fixed_3iq/data_quality.csv,changed,154.0,14.0,28.0,15.0,15.0
+md_fixed_3iq/dm_fz0.csv,changed,6160.0,0.0,300.0,254.0,161.0
+md_fixed_3iq/dm_fz0_pooled.csv,changed,400.0,0.0,183.0,125.0,67.0
+md_fixed_3iq/forecast_AAVE_EGARCH_t_h10.csv,same,2450.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_AAVE_EGARCH_t_h5.csv,"shape (351, 14)->(350, 14)",,,,,
+md_fixed_3iq/forecast_AAVE_EWMA_h10.csv,same,2450.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_AAVE_EWMA_h5.csv,"shape (351, 14)->(350, 14)",,,,,
+md_fixed_3iq/forecast_AAVE_FIGARCH_t_h10.csv,same,2450.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_AAVE_FIGARCH_t_h5.csv,"shape (351, 14)->(350, 14)",,,,,
+md_fixed_3iq/forecast_AAVE_GARCH_t_h10.csv,same,2450.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_AAVE_GARCH_t_h5.csv,"shape (351, 14)->(350, 14)",,,,,
+md_fixed_3iq/forecast_AAVE_GAS_t_h10.csv,same,2450.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_AAVE_GAS_t_h5.csv,"shape (351, 14)->(350, 14)",,,,,
+md_fixed_3iq/forecast_AAVE_GJR_t_h10.csv,same,2450.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_AAVE_GJR_t_h5.csv,"shape (351, 14)->(350, 14)",,,,,
+md_fixed_3iq/forecast_ADA_EGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ADA_EGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ADA_EWMA_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ADA_EWMA_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ADA_FIGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ADA_FIGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ADA_GARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ADA_GARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ADA_GAS_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ADA_GAS_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ADA_GJR_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ADA_GJR_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_AVAX_EGARCH_t_h10.csv,same,2464.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_AVAX_EGARCH_t_h5.csv,same,4942.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_AVAX_EWMA_h10.csv,same,2464.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_AVAX_EWMA_h5.csv,same,4942.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_AVAX_FIGARCH_t_h10.csv,same,2464.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_AVAX_FIGARCH_t_h5.csv,same,4942.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_AVAX_GARCH_t_h10.csv,same,2464.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_AVAX_GARCH_t_h5.csv,same,4942.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_AVAX_GAS_t_h10.csv,same,2464.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_AVAX_GAS_t_h5.csv,same,4942.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_AVAX_GJR_t_h10.csv,same,2464.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_AVAX_GJR_t_h5.csv,same,4942.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BCH_EGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BCH_EGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BCH_EWMA_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BCH_EWMA_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BCH_FIGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BCH_FIGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BCH_GARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BCH_GARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BCH_GAS_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BCH_GAS_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BCH_GJR_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BCH_GJR_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BTC_EGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BTC_EGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BTC_EWMA_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BTC_EWMA_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BTC_FIGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BTC_FIGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BTC_GARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BTC_GARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BTC_GAS_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BTC_GAS_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BTC_GJR_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_BTC_GJR_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ETH_EGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ETH_EGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ETH_EWMA_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ETH_EWMA_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ETH_FIGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ETH_FIGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ETH_GARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ETH_GARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ETH_GAS_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ETH_GAS_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ETH_GJR_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_ETH_GJR_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_HBAR_EGARCH_t_h10.csv,same,2982.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_HBAR_EGARCH_t_h5.csv,same,5978.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_HBAR_EWMA_h10.csv,same,2982.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_HBAR_EWMA_h5.csv,same,5978.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_HBAR_FIGARCH_t_h10.csv,same,2982.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_HBAR_FIGARCH_t_h5.csv,same,5978.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_HBAR_GARCH_t_h10.csv,same,2982.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_HBAR_GARCH_t_h5.csv,same,5978.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_HBAR_GAS_t_h10.csv,same,2982.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_HBAR_GAS_t_h5.csv,same,5978.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_HBAR_GJR_t_h10.csv,same,2982.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_HBAR_GJR_t_h5.csv,same,5978.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LINK_EGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LINK_EGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LINK_EWMA_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LINK_EWMA_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LINK_FIGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LINK_FIGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LINK_GARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LINK_GARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LINK_GAS_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LINK_GAS_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LINK_GJR_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LINK_GJR_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LTC_EGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LTC_EGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LTC_EWMA_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LTC_EWMA_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LTC_FIGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LTC_FIGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LTC_GARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LTC_GARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LTC_GAS_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LTC_GAS_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LTC_GJR_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_LTC_GJR_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SOL_EGARCH_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SOL_EGARCH_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SOL_EWMA_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SOL_EWMA_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SOL_FIGARCH_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SOL_FIGARCH_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SOL_GARCH_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SOL_GARCH_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SOL_GAS_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SOL_GAS_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SOL_GJR_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SOL_GJR_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SUI_EGARCH_t_h10.csv,same,1134.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SUI_EGARCH_t_h5.csv,same,2268.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SUI_EWMA_h10.csv,same,1134.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SUI_EWMA_h5.csv,same,2268.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SUI_FIGARCH_t_h10.csv,same,1134.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SUI_FIGARCH_t_h5.csv,same,2268.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SUI_GARCH_t_h10.csv,same,1134.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SUI_GARCH_t_h5.csv,same,2268.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SUI_GAS_t_h10.csv,same,1134.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SUI_GAS_t_h5.csv,same,2268.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SUI_GJR_t_h10.csv,same,1134.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_SUI_GJR_t_h5.csv,same,2268.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_UNI_EGARCH_t_h10.csv,"shape (177, 14)->(176, 14)",,,,,
+md_fixed_3iq/forecast_UNI_EGARCH_t_h5.csv,"shape (354, 14)->(353, 14)",,,,,
+md_fixed_3iq/forecast_UNI_EWMA_h10.csv,"shape (177, 14)->(176, 14)",,,,,
+md_fixed_3iq/forecast_UNI_EWMA_h5.csv,"shape (354, 14)->(353, 14)",,,,,
+md_fixed_3iq/forecast_UNI_FIGARCH_t_h10.csv,"shape (177, 14)->(176, 14)",,,,,
+md_fixed_3iq/forecast_UNI_FIGARCH_t_h5.csv,"shape (354, 14)->(353, 14)",,,,,
+md_fixed_3iq/forecast_UNI_GARCH_t_h10.csv,"shape (177, 14)->(176, 14)",,,,,
+md_fixed_3iq/forecast_UNI_GARCH_t_h5.csv,"shape (354, 14)->(353, 14)",,,,,
+md_fixed_3iq/forecast_UNI_GAS_t_h10.csv,"shape (177, 14)->(176, 14)",,,,,
+md_fixed_3iq/forecast_UNI_GAS_t_h5.csv,"shape (354, 14)->(353, 14)",,,,,
+md_fixed_3iq/forecast_UNI_GJR_t_h10.csv,"shape (177, 14)->(176, 14)",,,,,
+md_fixed_3iq/forecast_UNI_GJR_t_h5.csv,"shape (354, 14)->(353, 14)",,,,,
+md_fixed_3iq/forecast_XLM_EGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XLM_EGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XLM_EWMA_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XLM_EWMA_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XLM_FIGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XLM_FIGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XLM_GARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XLM_GARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XLM_GAS_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XLM_GAS_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XLM_GJR_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XLM_GJR_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XRP_EGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XRP_EGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XRP_EWMA_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XRP_EWMA_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XRP_FIGARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XRP_FIGARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XRP_GARCH_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XRP_GARCH_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XRP_GAS_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XRP_GAS_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XRP_GJR_t_h10.csv,same,3346.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/forecast_XRP_GJR_t_h5.csv,same,6706.0,0.0,0.0,0.0,0.0
+md_fixed_3iq/mcs.csv,"shape (108, 18)->(108, 18)",,,,,
+md_fixed_a/backtest_summary.csv,same,2880.0,0.0,0.0,0.0,0.0
+md_fixed_a/data_quality.csv,changed,44.0,4.0,8.0,4.0,4.0
+md_fixed_a/dm_fz0.csv,same,1408.0,0.0,0.0,0.0,0.0
+md_fixed_a/dm_fz0_pooled.csv,same,320.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_BTC_EGARCH_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_BTC_EGARCH_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_BTC_EWMA_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_BTC_EWMA_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_BTC_FIGARCH_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_BTC_FIGARCH_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_BTC_GARCH_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_BTC_GARCH_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_BTC_GJR_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_BTC_GJR_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_ETH_EGARCH_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_ETH_EGARCH_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_ETH_EWMA_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_ETH_EWMA_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_ETH_FIGARCH_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_ETH_FIGARCH_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_ETH_GARCH_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_ETH_GARCH_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_ETH_GJR_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_ETH_GJR_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_SOL_EGARCH_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_SOL_EGARCH_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_SOL_EWMA_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_SOL_EWMA_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_SOL_FIGARCH_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_SOL_FIGARCH_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_SOL_GARCH_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_SOL_GARCH_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_SOL_GJR_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_SOL_GJR_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_XRP_EGARCH_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_XRP_EGARCH_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_XRP_EWMA_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_XRP_EWMA_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_XRP_FIGARCH_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_XRP_FIGARCH_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_XRP_GARCH_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_XRP_GARCH_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_XRP_GJR_t_h10.csv,same,2702.0,0.0,0.0,0.0,0.0
+md_fixed_a/forecast_XRP_GJR_t_h5.csv,same,5404.0,0.0,0.0,0.0,0.0
+md_fixed_a/mcs.csv,"shape (32, 16)->(32, 16)",,,,,
+md_fixed_equity_control/backtest_summary.csv,same,5760.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/data_quality.csv,same,88.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/dm_fz0.csv,same,2816.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/dm_fz0_pooled.csv,same,320.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_DBC_EGARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_DBC_EGARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_DBC_EWMA_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_DBC_EWMA_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_DBC_FIGARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_DBC_FIGARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_DBC_GARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_DBC_GARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_DBC_GJR_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_DBC_GJR_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EEM_EGARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EEM_EGARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EEM_EWMA_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EEM_EWMA_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EEM_FIGARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EEM_FIGARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EEM_GARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EEM_GARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EEM_GJR_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EEM_GJR_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EFA_EGARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EFA_EGARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EFA_EWMA_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EFA_EWMA_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EFA_FIGARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EFA_FIGARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EFA_GARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EFA_GARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EFA_GJR_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_EFA_GJR_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_GLD_EGARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_GLD_EGARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_GLD_EWMA_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_GLD_EWMA_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_GLD_FIGARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_GLD_FIGARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_GLD_GARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_GLD_GARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_GLD_GJR_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_GLD_GJR_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_IWM_EGARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_IWM_EGARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_IWM_EWMA_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_IWM_EWMA_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_IWM_FIGARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_IWM_FIGARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_IWM_GARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_IWM_GARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_IWM_GJR_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_IWM_GJR_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_QQQ_EGARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_QQQ_EGARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_QQQ_EWMA_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_QQQ_EWMA_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_QQQ_FIGARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_QQQ_FIGARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_QQQ_GARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_QQQ_GARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_QQQ_GJR_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_QQQ_GJR_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_SPY_EGARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_SPY_EGARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_SPY_EWMA_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_SPY_EWMA_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_SPY_FIGARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_SPY_FIGARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_SPY_GARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_SPY_GARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_SPY_GJR_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_SPY_GJR_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_TLT_EGARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_TLT_EGARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_TLT_EWMA_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_TLT_EWMA_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_TLT_FIGARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_TLT_FIGARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_TLT_GARCH_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_TLT_GARCH_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_TLT_GJR_t_h10.csv,same,4550.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/forecast_TLT_GJR_t_h5.csv,same,9100.0,0.0,0.0,0.0,0.0
+md_fixed_equity_control/mcs.csv,same,1024.0,0.0,0.0,0.0,0.0
+multiple_testing.csv,changed,217.0,0.0,7.0,7.0,7.0
+multiple_testing_headline.csv,changed,416.0,2.0,91.0,61.0,23.0
+portfolio_3iq/M/horizon_vol_EWMA.csv,same,1185.0,0.0,0.0,0.0,0.0
+portfolio_3iq/M/horizon_vol_FIGARCH_t.csv,same,1185.0,0.0,0.0,0.0,0.0
+portfolio_3iq/M/horizon_vol_GARCH_t.csv,same,1185.0,0.0,0.0,0.0,0.0
+portfolio_3iq/Q/horizon_vol_EWMA.csv,same,390.0,0.0,0.0,0.0,0.0
+portfolio_3iq/Q/horizon_vol_FIGARCH_t.csv,same,390.0,0.0,0.0,0.0,0.0
+portfolio_3iq/Q/horizon_vol_GARCH_t.csv,same,390.0,0.0,0.0,0.0,0.0
+portfolio_3iq/W/horizon_vol_EWMA.csv,same,5130.0,0.0,0.0,0.0,0.0
+portfolio_3iq/W/horizon_vol_FIGARCH_t.csv,same,5130.0,0.0,0.0,0.0,0.0
+portfolio_3iq/W/horizon_vol_GARCH_t.csv,same,5130.0,0.0,0.0,0.0,0.0
+portfolio_3iq/breakeven.csv,changed,360.0,0.0,7.0,7.0,7.0
+portfolio_3iq/cost_curve.csv,changed,3840.0,0.0,1440.0,965.0,192.0
+portfolio_3iq/portfolio_results.csv,changed,1500.0,0.0,180.0,121.0,18.0
+portfolio_3iq/tests.csv,changed,900.0,0.0,642.0,349.0,125.0
+portfolio_core4/M/horizon_vol_EWMA.csv,same,320.0,0.0,0.0,0.0,0.0
+portfolio_core4/M/horizon_vol_FIGARCH_t.csv,same,320.0,0.0,0.0,0.0,0.0
+portfolio_core4/M/horizon_vol_GARCH_t.csv,same,320.0,0.0,0.0,0.0,0.0
+portfolio_core4/Q/horizon_vol_EWMA.csv,same,105.0,0.0,0.0,0.0,0.0
+portfolio_core4/Q/horizon_vol_FIGARCH_t.csv,same,105.0,0.0,0.0,0.0,0.0
+portfolio_core4/Q/horizon_vol_GARCH_t.csv,same,105.0,0.0,0.0,0.0,0.0
+portfolio_core4/breakeven.csv,changed,240.0,0.0,1.0,1.0,1.0
+portfolio_core4/cost_curve.csv,changed,2560.0,0.0,960.0,655.0,507.0
+portfolio_core4/portfolio_results.csv,changed,600.0,0.0,120.0,82.0,63.0
+portfolio_core4/tests.csv,changed,600.0,0.0,432.0,246.0,95.0
+portfolio_equity_control/M/horizon_vol_EWMA.csv,same,1404.0,0.0,0.0,0.0,0.0
+portfolio_equity_control/M/horizon_vol_FIGARCH_t.csv,same,1404.0,0.0,0.0,0.0,0.0
+portfolio_equity_control/M/horizon_vol_GARCH_t.csv,same,1404.0,0.0,0.0,0.0,0.0
+portfolio_equity_control/Q/horizon_vol_EWMA.csv,same,468.0,0.0,0.0,0.0,0.0
+portfolio_equity_control/Q/horizon_vol_FIGARCH_t.csv,same,468.0,0.0,0.0,0.0,0.0
+portfolio_equity_control/Q/horizon_vol_GARCH_t.csv,same,468.0,0.0,0.0,0.0,0.0
+portfolio_equity_control/breakeven.csv,same,240.0,0.0,0.0,0.0,0.0
+portfolio_equity_control/cost_curve.csv,same,2560.0,0.0,0.0,0.0,0.0
+portfolio_equity_control/portfolio_results.csv,same,760.0,0.0,0.0,0.0,0.0
+portfolio_equity_control/tests.csv,same,600.0,0.0,0.0,0.0,0.0
+power/power_curve.csv,same,108.0,0.0,0.0,0.0,0.0
+power_big/power_curve.csv,same,216.0,0.0,0.0,0.0,0.0
+power_boot_1800/power_curve.csv,same,144.0,0.0,0.0,0.0,0.0
+power_boot_3600/power_curve.csv,same,72.0,0.0,0.0,0.0,0.0
+power_garch_dgp/power_curve.csv,same,72.0,0.0,0.0,0.0,0.0
+robW_base_core4/W/horizon_vol_EWMA.csv,same,1375.0,0.0,0.0,0.0,0.0
+robW_base_core4/W/horizon_vol_FIGARCH_t.csv,same,1375.0,0.0,0.0,0.0,0.0
+robW_base_core4/W/horizon_vol_GARCH_t.csv,same,1375.0,0.0,0.0,0.0,0.0
+robW_base_core4/breakeven.csv,changed,120.0,0.0,1.0,1.0,1.0
+robW_base_core4/cost_curve.csv,changed,1280.0,0.0,480.0,322.0,242.0
+robW_base_core4/portfolio_results.csv,changed,300.0,0.0,60.0,40.0,32.0
+robW_base_core4/tests.csv,changed,300.0,0.0,218.0,114.0,42.0
+robW_drop_AAVE_3iq/W/horizon_vol_EWMA.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_AAVE_3iq/W/horizon_vol_FIGARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_AAVE_3iq/W/horizon_vol_GARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_AAVE_3iq/breakeven.csv,changed,120.0,0.0,8.0,8.0,8.0
+robW_drop_AAVE_3iq/cost_curve.csv,changed,1280.0,0.0,480.0,326.0,57.0
+robW_drop_AAVE_3iq/portfolio_results.csv,changed,480.0,0.0,60.0,44.0,8.0
+robW_drop_AAVE_3iq/tests.csv,changed,300.0,0.0,211.0,115.0,48.0
+robW_drop_ADA_3iq/W/horizon_vol_EWMA.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_ADA_3iq/W/horizon_vol_FIGARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_ADA_3iq/W/horizon_vol_GARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_ADA_3iq/breakeven.csv,changed,120.0,0.0,5.0,5.0,5.0
+robW_drop_ADA_3iq/cost_curve.csv,changed,1280.0,0.0,480.0,333.0,71.0
+robW_drop_ADA_3iq/portfolio_results.csv,changed,480.0,0.0,60.0,41.0,9.0
+robW_drop_ADA_3iq/tests.csv,changed,300.0,0.0,216.0,104.0,48.0
+robW_drop_AVAX_3iq/W/horizon_vol_EWMA.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_AVAX_3iq/W/horizon_vol_FIGARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_AVAX_3iq/W/horizon_vol_GARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_AVAX_3iq/breakeven.csv,changed,120.0,0.0,6.0,6.0,6.0
+robW_drop_AVAX_3iq/cost_curve.csv,changed,1280.0,0.0,480.0,333.0,66.0
+robW_drop_AVAX_3iq/portfolio_results.csv,changed,480.0,0.0,60.0,42.0,9.0
+robW_drop_AVAX_3iq/tests.csv,changed,300.0,0.0,213.0,122.0,41.0
+robW_drop_BCH_3iq/W/horizon_vol_EWMA.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_BCH_3iq/W/horizon_vol_FIGARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_BCH_3iq/W/horizon_vol_GARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_BCH_3iq/breakeven.csv,changed,120.0,0.0,3.0,3.0,3.0
+robW_drop_BCH_3iq/cost_curve.csv,changed,1280.0,0.0,480.0,299.0,69.0
+robW_drop_BCH_3iq/portfolio_results.csv,changed,480.0,0.0,60.0,37.0,9.0
+robW_drop_BCH_3iq/tests.csv,changed,300.0,0.0,211.0,111.0,47.0
+robW_drop_BTC_3iq/W/horizon_vol_EWMA.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_BTC_3iq/W/horizon_vol_FIGARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_BTC_3iq/W/horizon_vol_GARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_BTC_3iq/breakeven.csv,changed,120.0,1.0,6.0,6.0,6.0
+robW_drop_BTC_3iq/cost_curve.csv,changed,1280.0,0.0,480.0,303.0,65.0
+robW_drop_BTC_3iq/portfolio_results.csv,changed,480.0,0.0,60.0,38.0,9.0
+robW_drop_BTC_3iq/tests.csv,changed,300.0,0.0,211.0,115.0,37.0
+robW_drop_ETH_3iq/W/horizon_vol_EWMA.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_ETH_3iq/W/horizon_vol_FIGARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_ETH_3iq/W/horizon_vol_GARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_ETH_3iq/breakeven.csv,changed,120.0,0.0,5.0,5.0,5.0
+robW_drop_ETH_3iq/cost_curve.csv,changed,1280.0,0.0,480.0,286.0,57.0
+robW_drop_ETH_3iq/portfolio_results.csv,changed,480.0,0.0,60.0,33.0,6.0
+robW_drop_ETH_3iq/tests.csv,changed,300.0,0.0,209.0,122.0,37.0
+robW_drop_HBAR_3iq/W/horizon_vol_EWMA.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_HBAR_3iq/W/horizon_vol_FIGARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_HBAR_3iq/W/horizon_vol_GARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_HBAR_3iq/breakeven.csv,changed,120.0,0.0,7.0,7.0,7.0
+robW_drop_HBAR_3iq/cost_curve.csv,changed,1280.0,0.0,480.0,321.0,95.0
+robW_drop_HBAR_3iq/portfolio_results.csv,changed,480.0,0.0,60.0,37.0,9.0
+robW_drop_HBAR_3iq/tests.csv,changed,300.0,0.0,213.0,112.0,34.0
+robW_drop_LINK_3iq/W/horizon_vol_EWMA.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_LINK_3iq/W/horizon_vol_FIGARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_LINK_3iq/W/horizon_vol_GARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_LINK_3iq/breakeven.csv,changed,120.0,0.0,9.0,9.0,9.0
+robW_drop_LINK_3iq/cost_curve.csv,changed,1280.0,0.0,480.0,310.0,70.0
+robW_drop_LINK_3iq/portfolio_results.csv,changed,480.0,0.0,60.0,39.0,13.0
+robW_drop_LINK_3iq/tests.csv,changed,300.0,0.0,212.0,116.0,42.0
+robW_drop_LTC_3iq/W/horizon_vol_EWMA.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_LTC_3iq/W/horizon_vol_FIGARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_LTC_3iq/W/horizon_vol_GARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_LTC_3iq/breakeven.csv,changed,120.0,0.0,5.0,5.0,5.0
+robW_drop_LTC_3iq/cost_curve.csv,changed,1280.0,0.0,480.0,335.0,71.0
+robW_drop_LTC_3iq/portfolio_results.csv,changed,480.0,0.0,60.0,41.0,11.0
+robW_drop_LTC_3iq/tests.csv,changed,300.0,0.0,211.0,117.0,40.0
+robW_drop_SOL_3iq/W/horizon_vol_EWMA.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_SOL_3iq/W/horizon_vol_FIGARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_SOL_3iq/W/horizon_vol_GARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_SOL_3iq/breakeven.csv,changed,120.0,0.0,8.0,8.0,8.0
+robW_drop_SOL_3iq/cost_curve.csv,changed,1280.0,0.0,480.0,299.0,72.0
+robW_drop_SOL_3iq/portfolio_results.csv,changed,480.0,0.0,60.0,36.0,12.0
+robW_drop_SOL_3iq/tests.csv,changed,300.0,0.0,214.0,120.0,46.0
+robW_drop_SUI_3iq/W/horizon_vol_EWMA.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_SUI_3iq/W/horizon_vol_FIGARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_SUI_3iq/W/horizon_vol_GARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_SUI_3iq/breakeven.csv,changed,120.0,0.0,6.0,6.0,6.0
+robW_drop_SUI_3iq/cost_curve.csv,changed,1280.0,0.0,480.0,320.0,67.0
+robW_drop_SUI_3iq/portfolio_results.csv,changed,480.0,0.0,60.0,40.0,6.0
+robW_drop_SUI_3iq/tests.csv,changed,300.0,0.0,214.0,122.0,43.0
+robW_drop_UNI_3iq/W/horizon_vol_EWMA.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_UNI_3iq/W/horizon_vol_FIGARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_UNI_3iq/W/horizon_vol_GARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_UNI_3iq/breakeven.csv,changed,120.0,0.0,7.0,7.0,7.0
+robW_drop_UNI_3iq/cost_curve.csv,changed,1280.0,0.0,480.0,321.0,57.0
+robW_drop_UNI_3iq/portfolio_results.csv,changed,480.0,0.0,60.0,41.0,4.0
+robW_drop_UNI_3iq/tests.csv,changed,300.0,0.0,213.0,108.0,42.0
+robW_drop_XLM_3iq/W/horizon_vol_EWMA.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_XLM_3iq/W/horizon_vol_FIGARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_XLM_3iq/W/horizon_vol_GARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_XLM_3iq/breakeven.csv,changed,120.0,0.0,12.0,12.0,12.0
+robW_drop_XLM_3iq/cost_curve.csv,changed,1280.0,0.0,480.0,333.0,66.0
+robW_drop_XLM_3iq/portfolio_results.csv,changed,480.0,0.0,60.0,41.0,11.0
+robW_drop_XLM_3iq/tests.csv,changed,300.0,0.0,216.0,124.0,40.0
+robW_drop_XRP_3iq/W/horizon_vol_EWMA.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_XRP_3iq/W/horizon_vol_FIGARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_XRP_3iq/W/horizon_vol_GARCH_t.csv,same,4788.0,0.0,0.0,0.0,0.0
+robW_drop_XRP_3iq/breakeven.csv,changed,120.0,1.0,4.0,4.0,4.0
+robW_drop_XRP_3iq/cost_curve.csv,changed,1280.0,0.0,480.0,340.0,70.0
+robW_drop_XRP_3iq/portfolio_results.csv,changed,480.0,0.0,60.0,43.0,14.0
+robW_drop_XRP_3iq/tests.csv,changed,300.0,0.0,208.0,107.0,44.0
+robW_excl2022_3iq/W/horizon_vol_EWMA.csv,same,5130.0,0.0,0.0,0.0,0.0
+robW_excl2022_3iq/W/horizon_vol_FIGARCH_t.csv,same,5130.0,0.0,0.0,0.0,0.0
+robW_excl2022_3iq/W/horizon_vol_GARCH_t.csv,same,5130.0,0.0,0.0,0.0,0.0
+robW_excl2022_3iq/breakeven.csv,changed,120.0,0.0,6.0,6.0,6.0
+robW_excl2022_3iq/cost_curve.csv,changed,1280.0,0.0,480.0,322.0,82.0
+robW_excl2022_3iq/portfolio_results.csv,changed,500.0,0.0,60.0,40.0,10.0
+robW_excl2022_3iq/tests.csv,changed,300.0,0.0,215.0,121.0,51.0
+robW_excl2022_core4/W/horizon_vol_EWMA.csv,same,1375.0,0.0,0.0,0.0,0.0
+robW_excl2022_core4/W/horizon_vol_FIGARCH_t.csv,same,1375.0,0.0,0.0,0.0,0.0
+robW_excl2022_core4/W/horizon_vol_GARCH_t.csv,same,1375.0,0.0,0.0,0.0,0.0
+robW_excl2022_core4/breakeven.csv,same,120.0,0.0,0.0,0.0,0.0
+robW_excl2022_core4/cost_curve.csv,changed,1280.0,0.0,480.0,321.0,270.0
+robW_excl2022_core4/portfolio_results.csv,changed,300.0,0.0,60.0,40.0,37.0
+robW_excl2022_core4/tests.csv,changed,300.0,0.0,207.0,121.0,43.0
+robW_w1000_3iq/W/horizon_vol_EWMA.csv,same,4050.0,0.0,0.0,0.0,0.0
+robW_w1000_3iq/W/horizon_vol_FIGARCH_t.csv,same,4050.0,0.0,0.0,0.0,0.0
+robW_w1000_3iq/W/horizon_vol_GARCH_t.csv,same,4050.0,0.0,0.0,0.0,0.0
+robW_w1000_3iq/breakeven.csv,changed,120.0,0.0,2.0,2.0,2.0
+robW_w1000_3iq/cost_curve.csv,changed,1280.0,0.0,480.0,297.0,81.0
+robW_w1000_3iq/portfolio_results.csv,changed,500.0,0.0,60.0,35.0,12.0
+robW_w1000_3iq/tests.csv,changed,300.0,0.0,207.0,105.0,30.0
+robW_w1000_core4/W/horizon_vol_EWMA.csv,same,1020.0,0.0,0.0,0.0,0.0
+robW_w1000_core4/W/horizon_vol_FIGARCH_t.csv,same,1020.0,0.0,0.0,0.0,0.0
+robW_w1000_core4/W/horizon_vol_GARCH_t.csv,same,1020.0,0.0,0.0,0.0,0.0
+robW_w1000_core4/breakeven.csv,changed,120.0,0.0,1.0,1.0,0.0
+robW_w1000_core4/cost_curve.csv,changed,1280.0,0.0,480.0,324.0,294.0
+robW_w1000_core4/portfolio_results.csv,changed,300.0,0.0,60.0,40.0,36.0
+robW_w1000_core4/tests.csv,changed,300.0,0.0,212.0,126.0,39.0
+robW_w750_3iq/W/horizon_vol_EWMA.csv,same,4590.0,0.0,0.0,0.0,0.0
+robW_w750_3iq/W/horizon_vol_FIGARCH_t.csv,same,4590.0,0.0,0.0,0.0,0.0
+robW_w750_3iq/W/horizon_vol_GARCH_t.csv,same,4590.0,0.0,0.0,0.0,0.0
+robW_w750_3iq/breakeven.csv,changed,120.0,2.0,9.0,9.0,9.0
+robW_w750_3iq/cost_curve.csv,changed,1280.0,0.0,480.0,325.0,57.0
+robW_w750_3iq/portfolio_results.csv,changed,500.0,0.0,60.0,42.0,6.0
+robW_w750_3iq/tests.csv,changed,300.0,0.0,211.0,117.0,43.0
+robW_w750_core4/W/horizon_vol_EWMA.csv,same,1200.0,0.0,0.0,0.0,0.0
+robW_w750_core4/W/horizon_vol_FIGARCH_t.csv,same,1200.0,0.0,0.0,0.0,0.0
+robW_w750_core4/W/horizon_vol_GARCH_t.csv,same,1200.0,0.0,0.0,0.0,0.0
+robW_w750_core4/breakeven.csv,changed,120.0,0.0,3.0,3.0,2.0
+robW_w750_core4/cost_curve.csv,changed,1280.0,0.0,480.0,328.0,276.0
+robW_w750_core4/portfolio_results.csv,changed,300.0,0.0,60.0,41.0,36.0
+robW_w750_core4/tests.csv,changed,300.0,0.0,212.0,112.0,48.0
+rob_drop_AAVE_3iq/M/horizon_vol_EWMA.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_AAVE_3iq/M/horizon_vol_FIGARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_AAVE_3iq/M/horizon_vol_GARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_AAVE_3iq/Q/horizon_vol_EWMA.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_AAVE_3iq/Q/horizon_vol_FIGARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_AAVE_3iq/Q/horizon_vol_GARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_AAVE_3iq/breakeven.csv,changed,240.0,1.0,1.0,1.0,1.0
+rob_drop_AAVE_3iq/cost_curve.csv,changed,2560.0,0.0,960.0,623.0,128.0
+rob_drop_AAVE_3iq/portfolio_results.csv,changed,960.0,0.0,120.0,77.0,16.0
+rob_drop_AAVE_3iq/tests.csv,changed,600.0,0.0,431.0,234.0,84.0
+rob_drop_ADA_3iq/M/horizon_vol_EWMA.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_ADA_3iq/M/horizon_vol_FIGARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_ADA_3iq/M/horizon_vol_GARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_ADA_3iq/Q/horizon_vol_EWMA.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_ADA_3iq/Q/horizon_vol_FIGARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_ADA_3iq/Q/horizon_vol_GARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_ADA_3iq/breakeven.csv,changed,240.0,0.0,2.0,2.0,2.0
+rob_drop_ADA_3iq/cost_curve.csv,changed,2560.0,0.0,960.0,643.0,133.0
+rob_drop_ADA_3iq/portfolio_results.csv,changed,960.0,0.0,120.0,81.0,17.0
+rob_drop_ADA_3iq/tests.csv,changed,600.0,0.0,432.0,238.0,87.0
+rob_drop_AVAX_3iq/M/horizon_vol_EWMA.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_AVAX_3iq/M/horizon_vol_FIGARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_AVAX_3iq/M/horizon_vol_GARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_AVAX_3iq/Q/horizon_vol_EWMA.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_AVAX_3iq/Q/horizon_vol_FIGARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_AVAX_3iq/Q/horizon_vol_GARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_AVAX_3iq/breakeven.csv,changed,240.0,1.0,1.0,1.0,1.0
+rob_drop_AVAX_3iq/cost_curve.csv,changed,2560.0,0.0,960.0,655.0,133.0
+rob_drop_AVAX_3iq/portfolio_results.csv,changed,960.0,0.0,120.0,82.0,21.0
+rob_drop_AVAX_3iq/tests.csv,changed,600.0,0.0,429.0,223.0,81.0
+rob_drop_BCH_3iq/M/horizon_vol_EWMA.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_BCH_3iq/M/horizon_vol_FIGARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_BCH_3iq/M/horizon_vol_GARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_BCH_3iq/Q/horizon_vol_EWMA.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_BCH_3iq/Q/horizon_vol_FIGARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_BCH_3iq/Q/horizon_vol_GARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_BCH_3iq/breakeven.csv,changed,240.0,1.0,5.0,5.0,5.0
+rob_drop_BCH_3iq/cost_curve.csv,changed,2560.0,0.0,960.0,635.0,122.0
+rob_drop_BCH_3iq/portfolio_results.csv,changed,960.0,0.0,120.0,80.0,16.0
+rob_drop_BCH_3iq/tests.csv,changed,600.0,0.0,424.0,207.0,77.0
+rob_drop_BTC_3iq/M/horizon_vol_EWMA.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_BTC_3iq/M/horizon_vol_FIGARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_BTC_3iq/M/horizon_vol_GARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_BTC_3iq/Q/horizon_vol_EWMA.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_BTC_3iq/Q/horizon_vol_FIGARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_BTC_3iq/Q/horizon_vol_GARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_BTC_3iq/breakeven.csv,changed,240.0,0.0,3.0,3.0,3.0
+rob_drop_BTC_3iq/cost_curve.csv,changed,2560.0,0.0,960.0,624.0,124.0
+rob_drop_BTC_3iq/portfolio_results.csv,changed,960.0,0.0,120.0,77.0,12.0
+rob_drop_BTC_3iq/tests.csv,changed,600.0,0.0,426.0,234.0,86.0
+rob_drop_ETH_3iq/M/horizon_vol_EWMA.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_ETH_3iq/M/horizon_vol_FIGARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_ETH_3iq/M/horizon_vol_GARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_ETH_3iq/Q/horizon_vol_EWMA.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_ETH_3iq/Q/horizon_vol_FIGARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_ETH_3iq/Q/horizon_vol_GARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_ETH_3iq/breakeven.csv,changed,240.0,0.0,1.0,1.0,1.0
+rob_drop_ETH_3iq/cost_curve.csv,changed,2560.0,0.0,960.0,653.0,114.0
+rob_drop_ETH_3iq/portfolio_results.csv,changed,960.0,0.0,120.0,81.0,12.0
+rob_drop_ETH_3iq/tests.csv,changed,600.0,0.0,424.0,213.0,62.0
+rob_drop_HBAR_3iq/M/horizon_vol_EWMA.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_HBAR_3iq/M/horizon_vol_FIGARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_HBAR_3iq/M/horizon_vol_GARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_HBAR_3iq/Q/horizon_vol_EWMA.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_HBAR_3iq/Q/horizon_vol_FIGARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_HBAR_3iq/Q/horizon_vol_GARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_HBAR_3iq/breakeven.csv,changed,240.0,0.0,2.0,2.0,2.0
+rob_drop_HBAR_3iq/cost_curve.csv,changed,2560.0,0.0,960.0,683.0,209.0
+rob_drop_HBAR_3iq/portfolio_results.csv,changed,960.0,0.0,120.0,85.0,16.0
+rob_drop_HBAR_3iq/tests.csv,changed,600.0,0.0,433.0,221.0,55.0
+rob_drop_LINK_3iq/M/horizon_vol_EWMA.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_LINK_3iq/M/horizon_vol_FIGARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_LINK_3iq/M/horizon_vol_GARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_LINK_3iq/Q/horizon_vol_EWMA.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_LINK_3iq/Q/horizon_vol_FIGARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_LINK_3iq/Q/horizon_vol_GARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_LINK_3iq/breakeven.csv,changed,240.0,0.0,1.0,1.0,1.0
+rob_drop_LINK_3iq/cost_curve.csv,changed,2560.0,0.0,960.0,677.0,129.0
+rob_drop_LINK_3iq/portfolio_results.csv,changed,960.0,0.0,120.0,87.0,13.0
+rob_drop_LINK_3iq/tests.csv,changed,600.0,0.0,430.0,226.0,97.0
+rob_drop_LTC_3iq/M/horizon_vol_EWMA.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_LTC_3iq/M/horizon_vol_FIGARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_LTC_3iq/M/horizon_vol_GARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_LTC_3iq/Q/horizon_vol_EWMA.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_LTC_3iq/Q/horizon_vol_FIGARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_LTC_3iq/Q/horizon_vol_GARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_LTC_3iq/breakeven.csv,changed,240.0,1.0,3.0,3.0,3.0
+rob_drop_LTC_3iq/cost_curve.csv,changed,2560.0,0.0,960.0,628.0,132.0
+rob_drop_LTC_3iq/portfolio_results.csv,changed,960.0,0.0,120.0,80.0,19.0
+rob_drop_LTC_3iq/tests.csv,changed,600.0,0.0,423.0,209.0,83.0
+rob_drop_SOL_3iq/M/horizon_vol_EWMA.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_SOL_3iq/M/horizon_vol_FIGARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_SOL_3iq/M/horizon_vol_GARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_SOL_3iq/Q/horizon_vol_EWMA.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_SOL_3iq/Q/horizon_vol_FIGARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_SOL_3iq/Q/horizon_vol_GARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_SOL_3iq/breakeven.csv,changed,240.0,0.0,2.0,2.0,2.0
+rob_drop_SOL_3iq/cost_curve.csv,changed,2560.0,0.0,960.0,642.0,110.0
+rob_drop_SOL_3iq/portfolio_results.csv,changed,960.0,0.0,120.0,81.0,14.0
+rob_drop_SOL_3iq/tests.csv,changed,600.0,0.0,432.0,224.0,81.0
+rob_drop_SUI_3iq/M/horizon_vol_EWMA.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_SUI_3iq/M/horizon_vol_FIGARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_SUI_3iq/M/horizon_vol_GARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_SUI_3iq/Q/horizon_vol_EWMA.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_SUI_3iq/Q/horizon_vol_FIGARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_SUI_3iq/Q/horizon_vol_GARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_SUI_3iq/breakeven.csv,changed,240.0,1.0,1.0,1.0,1.0
+rob_drop_SUI_3iq/cost_curve.csv,changed,2560.0,0.0,960.0,646.0,113.0
+rob_drop_SUI_3iq/portfolio_results.csv,changed,960.0,0.0,120.0,80.0,9.0
+rob_drop_SUI_3iq/tests.csv,changed,600.0,0.0,431.0,238.0,79.0
+rob_drop_UNI_3iq/M/horizon_vol_EWMA.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_UNI_3iq/M/horizon_vol_FIGARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_UNI_3iq/M/horizon_vol_GARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_UNI_3iq/Q/horizon_vol_EWMA.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_UNI_3iq/Q/horizon_vol_FIGARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_UNI_3iq/Q/horizon_vol_GARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_UNI_3iq/breakeven.csv,changed,240.0,0.0,1.0,1.0,1.0
+rob_drop_UNI_3iq/cost_curve.csv,changed,2560.0,0.0,960.0,651.0,140.0
+rob_drop_UNI_3iq/portfolio_results.csv,changed,960.0,0.0,120.0,79.0,23.0
+rob_drop_UNI_3iq/tests.csv,changed,600.0,0.0,432.0,223.0,84.0
+rob_drop_XLM_3iq/M/horizon_vol_EWMA.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_XLM_3iq/M/horizon_vol_FIGARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_XLM_3iq/M/horizon_vol_GARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_XLM_3iq/Q/horizon_vol_EWMA.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_XLM_3iq/Q/horizon_vol_FIGARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_XLM_3iq/Q/horizon_vol_GARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_XLM_3iq/breakeven.csv,changed,240.0,1.0,1.0,1.0,1.0
+rob_drop_XLM_3iq/cost_curve.csv,changed,2560.0,0.0,960.0,638.0,160.0
+rob_drop_XLM_3iq/portfolio_results.csv,changed,960.0,0.0,120.0,77.0,21.0
+rob_drop_XLM_3iq/tests.csv,changed,600.0,0.0,420.0,215.0,94.0
+rob_drop_XRP_3iq/M/horizon_vol_EWMA.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_XRP_3iq/M/horizon_vol_FIGARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_XRP_3iq/M/horizon_vol_GARCH_t.csv,same,1106.0,0.0,0.0,0.0,0.0
+rob_drop_XRP_3iq/Q/horizon_vol_EWMA.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_XRP_3iq/Q/horizon_vol_FIGARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_XRP_3iq/Q/horizon_vol_GARCH_t.csv,same,364.0,0.0,0.0,0.0,0.0
+rob_drop_XRP_3iq/breakeven.csv,changed,240.0,0.0,6.0,6.0,6.0
+rob_drop_XRP_3iq/cost_curve.csv,changed,2560.0,0.0,960.0,667.0,147.0
+rob_drop_XRP_3iq/portfolio_results.csv,changed,960.0,0.0,120.0,82.0,19.0
+rob_drop_XRP_3iq/tests.csv,changed,600.0,0.0,422.0,223.0,77.0
+rob_excl2022_3iq/M/horizon_vol_EWMA.csv,same,1185.0,0.0,0.0,0.0,0.0
+rob_excl2022_3iq/M/horizon_vol_FIGARCH_t.csv,same,1185.0,0.0,0.0,0.0,0.0
+rob_excl2022_3iq/M/horizon_vol_GARCH_t.csv,same,1185.0,0.0,0.0,0.0,0.0
+rob_excl2022_3iq/Q/horizon_vol_EWMA.csv,same,390.0,0.0,0.0,0.0,0.0
+rob_excl2022_3iq/Q/horizon_vol_FIGARCH_t.csv,same,390.0,0.0,0.0,0.0,0.0
+rob_excl2022_3iq/Q/horizon_vol_GARCH_t.csv,same,390.0,0.0,0.0,0.0,0.0
+rob_excl2022_3iq/breakeven.csv,changed,240.0,0.0,2.0,2.0,2.0
+rob_excl2022_3iq/cost_curve.csv,changed,2560.0,0.0,959.0,652.0,129.0
+rob_excl2022_3iq/portfolio_results.csv,changed,1000.0,0.0,121.0,80.0,20.0
+rob_excl2022_3iq/tests.csv,changed,600.0,0.0,432.0,234.0,96.0
+rob_excl2022_core4/M/horizon_vol_EWMA.csv,same,320.0,0.0,0.0,0.0,0.0
+rob_excl2022_core4/M/horizon_vol_FIGARCH_t.csv,same,320.0,0.0,0.0,0.0,0.0
+rob_excl2022_core4/M/horizon_vol_GARCH_t.csv,same,320.0,0.0,0.0,0.0,0.0
+rob_excl2022_core4/Q/horizon_vol_EWMA.csv,same,105.0,0.0,0.0,0.0,0.0
+rob_excl2022_core4/Q/horizon_vol_FIGARCH_t.csv,same,105.0,0.0,0.0,0.0,0.0
+rob_excl2022_core4/Q/horizon_vol_GARCH_t.csv,same,105.0,0.0,0.0,0.0,0.0
+rob_excl2022_core4/breakeven.csv,changed,240.0,0.0,1.0,1.0,1.0
+rob_excl2022_core4/cost_curve.csv,changed,2560.0,0.0,960.0,659.0,544.0
+rob_excl2022_core4/portfolio_results.csv,changed,600.0,0.0,120.0,81.0,68.0
+rob_excl2022_core4/tests.csv,changed,600.0,0.0,438.0,254.0,84.0
+rob_w1000_3iq/M/horizon_vol_EWMA.csv,same,945.0,0.0,0.0,0.0,0.0
+rob_w1000_3iq/M/horizon_vol_FIGARCH_t.csv,same,945.0,0.0,0.0,0.0,0.0
+rob_w1000_3iq/M/horizon_vol_GARCH_t.csv,same,945.0,0.0,0.0,0.0,0.0
+rob_w1000_3iq/Q/horizon_vol_EWMA.csv,same,315.0,0.0,0.0,0.0,0.0
+rob_w1000_3iq/Q/horizon_vol_FIGARCH_t.csv,same,315.0,0.0,0.0,0.0,0.0
+rob_w1000_3iq/Q/horizon_vol_GARCH_t.csv,same,315.0,0.0,0.0,0.0,0.0
+rob_w1000_3iq/breakeven.csv,changed,240.0,1.0,4.0,4.0,4.0
+rob_w1000_3iq/cost_curve.csv,changed,2560.0,0.0,960.0,693.0,201.0
+rob_w1000_3iq/portfolio_results.csv,changed,1000.0,0.0,120.0,86.0,26.0
+rob_w1000_3iq/tests.csv,changed,600.0,0.0,436.0,261.0,96.0
+rob_w1000_core4/M/horizon_vol_EWMA.csv,same,235.0,0.0,0.0,0.0,0.0
+rob_w1000_core4/M/horizon_vol_FIGARCH_t.csv,same,235.0,0.0,0.0,0.0,0.0
+rob_w1000_core4/M/horizon_vol_GARCH_t.csv,same,235.0,0.0,0.0,0.0,0.0
+rob_w1000_core4/Q/horizon_vol_EWMA.csv,same,75.0,0.0,0.0,0.0,0.0
+rob_w1000_core4/Q/horizon_vol_FIGARCH_t.csv,same,75.0,0.0,0.0,0.0,0.0
+rob_w1000_core4/Q/horizon_vol_GARCH_t.csv,same,75.0,0.0,0.0,0.0,0.0
+rob_w1000_core4/breakeven.csv,changed,240.0,0.0,1.0,1.0,1.0
+rob_w1000_core4/cost_curve.csv,changed,2560.0,0.0,960.0,656.0,613.0
+rob_w1000_core4/portfolio_results.csv,changed,600.0,0.0,120.0,82.0,78.0
+rob_w1000_core4/tests.csv,changed,600.0,0.0,436.0,282.0,121.0
+rob_w750_3iq/M/horizon_vol_EWMA.csv,same,1065.0,0.0,0.0,0.0,0.0
+rob_w750_3iq/M/horizon_vol_FIGARCH_t.csv,same,1065.0,0.0,0.0,0.0,0.0
+rob_w750_3iq/M/horizon_vol_GARCH_t.csv,same,1065.0,0.0,0.0,0.0,0.0
+rob_w750_3iq/Q/horizon_vol_EWMA.csv,same,345.0,0.0,0.0,0.0,0.0
+rob_w750_3iq/Q/horizon_vol_FIGARCH_t.csv,same,345.0,0.0,0.0,0.0,0.0
+rob_w750_3iq/Q/horizon_vol_GARCH_t.csv,same,345.0,0.0,0.0,0.0,0.0
+rob_w750_3iq/breakeven.csv,changed,240.0,2.0,5.0,5.0,5.0
+rob_w750_3iq/cost_curve.csv,changed,2560.0,0.0,960.0,656.0,185.0
+rob_w750_3iq/portfolio_results.csv,changed,1000.0,0.0,120.0,82.0,21.0
+rob_w750_3iq/tests.csv,changed,600.0,0.0,431.0,237.0,101.0
+rob_w750_core4/M/horizon_vol_EWMA.csv,same,275.0,0.0,0.0,0.0,0.0
+rob_w750_core4/M/horizon_vol_FIGARCH_t.csv,same,275.0,0.0,0.0,0.0,0.0
+rob_w750_core4/M/horizon_vol_GARCH_t.csv,same,275.0,0.0,0.0,0.0,0.0
+rob_w750_core4/Q/horizon_vol_EWMA.csv,same,90.0,0.0,0.0,0.0,0.0
+rob_w750_core4/Q/horizon_vol_FIGARCH_t.csv,same,90.0,0.0,0.0,0.0,0.0
+rob_w750_core4/Q/horizon_vol_GARCH_t.csv,same,90.0,0.0,0.0,0.0,0.0
+rob_w750_core4/breakeven.csv,changed,240.0,0.0,1.0,1.0,1.0
+rob_w750_core4/cost_curve.csv,changed,2560.0,0.0,960.0,649.0,561.0
+rob_w750_core4/portfolio_results.csv,changed,600.0,0.0,120.0,81.0,69.0
+rob_w750_core4/tests.csv,changed,600.0,0.0,434.0,271.0,106.0
+robustness_summary.csv,changed,3168.0,0.0,1310.0,779.0,261.0

@@ -41,7 +41,7 @@ def load_prices(universe="core4") -> pd.DataFrame:
     p = raw_dir(universe) / "prices.csv"
     if not p.exists():
         raise FileNotFoundError(f"{p} not found. Run `python run_baseline.py --download --universe {([k for k, v in config.UNIVERSE_ALIASES.items() if v == universe] or [universe])[0]}` first (or use --synthetic).")
-    return pd.read_csv(p, index_col=0, parse_dates=True)
+    return pd.read_csv(p, index_col=0, parse_dates=True).loc[:config.SAMPLE_END]
 
 
 def mask_known_bad(px: pd.DataFrame) -> pd.DataFrame:
@@ -117,4 +117,4 @@ def synthetic_prices(seed=0, start=config.START, end="2026-12-01", universe="cor
 def load_rv(asset, path="data/raw/intraday_rv/rv.csv"):
     """Daily realised variance (sum of squared 5-minute log returns, UTC day, Binance USDT pair) for one coin; NaN if < 95% of intervals."""
     x = pd.read_csv(path, index_col=0, parse_dates=True)
-    return x[asset].dropna()
+    return x[asset].dropna().loc[:config.SAMPLE_END]

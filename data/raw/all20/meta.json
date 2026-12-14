@@ -1,0 +1,34 @@
+{
+ "universe": "all20",
+ "tickers": {
+  "BTC": "BTC-USD",
+  "ETH": "ETH-USD",
+  "XRP": "XRP-USD",
+  "SOL": "SOL-USD",
+  "ADA": "ADA-USD",
+  "LINK": "LINK-USD",
+  "AVAX": "AVAX-USD",
+  "XLM": "XLM-USD",
+  "SUI": "SUI20947-USD",
+  "HBAR": "HBAR-USD",
+  "LTC": "LTC-USD",
+  "BCH": "BCH-USD",
+  "UNI": "UNI7083-USD",
+  "AAVE": "AAVE-USD",
+  "NEAR": "NEAR-USD",
+  "APT": "APT21794-USD",
+  "DOT": "DOT-USD",
+  "ICP": "ICP-USD",
+  "POL": "POL28321-USD",
+  "FIL": "FIL-USD"
+ },
+ "sample_end": "2026-12-05",
+ "sources": {
+  "broad14": "data/raw/3iq/prices.csv (Yahoo, downloaded 2026-12-06)",
+  "new6": "data/raw/all20/new6_prices.csv (Yahoo, downloaded 2026-12-14)"
+ },
+ "masks": {
+  "FIL": "prices before 2020-10-15 ignored (pre-launch)",
+  "POL": "series starts 2024-09-13 (first Binance POLUSDT day, MATIC->POL migration); Yahoo history before is MATIC"
+ }
+}
