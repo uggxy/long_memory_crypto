@@ -8,7 +8,7 @@ authors:
 version: "1.0-submission"
 date-released: "2026-12-14"
 license: MIT
-repository-code: "https://github.com/uggxy/long_memory_crypto_release"
+repository-code: "https://github.com/uggxy/long_memory_crypto"
 keywords:
   - FIGARCH
   - long memory
