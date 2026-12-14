@@ -2,7 +2,7 @@
 
 ## Install and test
     pip install -r requirements.txt
-    python test_backtests.py && python test_portfolio.py && python test_models.py && python test_har.py && python test_hygarch.py
+    python test_backtests.py && python test_portfolio.py && python test_models.py && python test_har.py && python test_hygarch.py   # test_hygarch.py compares with saved forecasts in results/core4_w500, so run it after the main pipeline
 
 Python 3.14; exact package versions in `requirements.lock.txt`.
 
@@ -44,14 +44,18 @@ The download dates, tickers and source versions are in the `meta.json` files und
   The raw 5-minute bars and the daily Binance close series (`close_utc.csv`) are **not** redistributed. Rebuild them with
   `fetch_intraday.py` and `build_rv.py` (all20: `all20_fetch.py binance`); `check_flags.py` and `all20_build.py` read `close_utc.csv`.
   Use of Binance data is subject to the Binance Vision terms of use (non-commercial).
-- **Large result folders** (per-day forecast files for each run) are not in this repository; `REPRODUCE.md` lists the commands that
-  regenerate them. [ARCHIVE LINK: add the Zenodo/Release URL here once uploaded]
+- **Large result folders** (per-day forecast files for each run, about 1 GB) are not in this repository or in the Zenodo record. `REPRODUCE.md`
+  lists the commands that regenerate them (about 3 hours on 10 cores, excluding downloads). The summary tables, figures and the tables in
+  `results/extra/` are included.
+- **Licence of the data-derived files.** The MIT licence covers the code. The daily realised-variance files in `data/raw/intraday_rv/` and
+  `data/raw/all20/intraday_rv/` are derived from Binance Vision public data (data.binance.vision, CC BY-NC-SA 4.0 as published by Binance): please
+  attribute Binance and use them for non-commercial purposes only. Yahoo Finance data is not redistributed.
 
 ## What is reproduced exactly, and what is not
 
 - `results/manifest.json` records the SHA256 of every saved result file (1,521 files, 1,500 CSV, including the supplementary analyses),
-  the raw data files used, package versions, key settings and the logged commands. Most of those result files are in the archive above,
-  not in this repository; the summary tables and figures here are included.
+  the raw data files used, package versions, key settings and the logged commands. Most of those result files are not in this
+  repository (see above); the summary tables and figures here are included.
 - A rerun from the same code and the same downloaded data reproduced the saved forecasts, backtests, MCS sets and DM tables exactly
   (1,209 CSV files compared before the sample end was moved to 5 December 2026). After that change the pipeline and the supplementary
   analyses were rerun; `results/extra/old_vs_new_csv_changes.csv` lists every file that changed.

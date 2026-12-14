@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or the supplementary results, please cite it as below."
+title: "Code and results for: Does Long Memory Pay? Volatility Forecasts and Risk-Based Crypto Portfolios"
+type: software
+authors:
+  - family-names: Tshering
+    given-names: Ugyen Samdrup
+version: "1.0-submission"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/uggxy/long_memory_crypto_release"
+keywords:
+  - FIGARCH
+  - long memory
+  - value at risk
+  - expected shortfall
+  - cryptocurrency
+  - realised volatility
+  - risk-based portfolios
+abstract: "Python pipeline for rolling one-day VaR/ES forecasts (FIGARCH, GARCH-type, HAR-RV), Diebold-Mariano and Model Confidence Set tests, and risk-based crypto portfolios with long-memory volatility scaling."
